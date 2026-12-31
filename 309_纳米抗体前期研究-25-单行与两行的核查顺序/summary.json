@@ -1,0 +1,145 @@
+{
+ "main_raw_mix": {
+  "curves": 36,
+  "split": 5,
+  "at_0_1_pct": 1,
+  "at_1_pct": 0,
+  "labels": [
+   "A_T2a_3_B",
+   "A_T27_1_B",
+   "A_T4_1_B",
+   "A_T4_1_C",
+   "A_G3a_3_B"
+  ]
+ },
+ "main_raw_single": {
+  "curves": 36,
+  "split": 5,
+  "at_0_1_pct": 2,
+  "at_1_pct": 0,
+  "labels": [
+   "A_D12_1_C",
+   "A_T2a_2_B",
+   "A_T27_2_B",
+   "A_T8_1_B",
+   "A_G3a_3_B"
+  ]
+ },
+ "main_mean_mix": {
+  "curves": 36,
+  "split": 9,
+  "at_0_1_pct": 2,
+  "at_1_pct": 1,
+  "labels": [
+   "A_D12_1_B",
+   "A_D12_1_C",
+   "A_D12_3_C",
+   "A_T4_1_B",
+   "A_T4_1_C",
+   "A_T8_1_B",
+   "A_G3a_1_B",
+   "A_G3a_2_B",
+   "A_G3a_3_C"
+  ]
+ },
+ "main_base_mix": {
+  "curves": 36,
+  "split": 4,
+  "at_0_1_pct": 1,
+  "at_1_pct": 0,
+  "labels": [
+   "A_T2a_3_B",
+   "A_T27_1_B",
+   "A_T4_1_C",
+   "A_G3a_3_B"
+  ]
+ },
+ "extra_raw_mix": {
+  "curves": 15,
+  "split": 1,
+  "at_0_1_pct": 0,
+  "at_1_pct": 0,
+  "labels": [
+   "S_T27_1_C"
+  ]
+ },
+ "extra_raw_single": {
+  "curves": 15,
+  "split": 1,
+  "at_0_1_pct": 1,
+  "at_1_pct": 0,
+  "labels": [
+   "S_D12_1_C"
+  ]
+ },
+ "journal_raw_mix": {
+  "curves": 2,
+  "split": 0,
+  "at_0_1_pct": 0,
+  "at_1_pct": 0,
+  "labels": []
+ },
+ "journal_raw_single": {
+  "curves": 2,
+  "split": 0,
+  "at_0_1_pct": 0,
+  "at_1_pct": 0,
+  "labels": []
+ },
+ "shen_raw_mix": {
+  "curves": 4,
+  "split": 0,
+  "at_0_1_pct": 0,
+  "at_1_pct": 0,
+  "labels": []
+ },
+ "shen_raw_single": {
+  "curves": 4,
+  "split": 0,
+  "at_0_1_pct": 0,
+  "at_1_pct": 0,
+  "labels": []
+ },
+ "repo_raw_mix": {
+  "curves": 1,
+  "split": 0,
+  "at_0_1_pct": 0,
+  "at_1_pct": 0,
+  "labels": []
+ },
+ "repo_raw_single": {
+  "curves": 1,
+  "split": 1,
+  "at_0_1_pct": 1,
+  "at_1_pct": 0,
+  "labels": [
+   "MST_B09"
+  ]
+ },
+ "old_raw_mix": {
+  "curves": 13,
+  "split": 5,
+  "at_0_1_pct": 2,
+  "at_1_pct": 0,
+  "labels": [
+   "SPR_1",
+   "SPR_5",
+   "SPR_13",
+   "BLI_6",
+   "BLI_13"
+  ]
+ },
+ "old_raw_single": {
+  "curves": 13,
+  "split": 5,
+  "at_0_1_pct": 2,
+  "at_1_pct": 0,
+  "labels": [
+   "SPR_1",
+   "SPR_5",
+   "SPR_13",
+   "BLI_1",
+   "BLI_13"
+  ]
+ }
+}

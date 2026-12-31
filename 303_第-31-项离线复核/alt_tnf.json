@@ -1,0 +1,1026 @@
+{
+ "workbook": "42003_2026_10706_MOESM3_ESM.xlsx",
+ "sha256": "8cfa67f4c8bf3e0b0e3e02b5fb5c18934d07329c5e80b7e3fab87692c15290de",
+ "sheet": "Figure2g-j",
+ "summary": {
+  "rows": 90,
+  "tolerance_absolute": 1e-07,
+  "mismatch": [
+   {
+    "block": "huNb1-3",
+    "row": 15,
+    "cells": "S15:W15",
+    "three": [
+     1916.33333333333,
+     655.333333333333,
+     805.333333333333
+    ],
+    "reported_mean_sd": [
+     730.333333333333,
+     106.066017177982
+    ],
+    "calculated_mean_sd": [
+     1125.6666666666654,
+     688.8325873050222
+    ],
+    "matching_two": [
+     [
+      "T15",
+      "U15"
+     ]
+    ]
+   }
+  ],
+  "matching": 89,
+  "max_matching_abs_error": [
+   6.912159733474255e-11,
+   5.9117155615240335e-12
+  ],
+  "zero_clusters": [
+   {
+    "triplet": [
+     30464.3333333333,
+     30444.3333333333,
+     29741.3333333333
+    ],
+    "blocks": [
+     "huNb1-1",
+     "huNb1-3",
+     "huNb21-2",
+     "huNb1-huNb1-3",
+     "Adalimumab-1"
+    ]
+   },
+   {
+    "triplet": [
+     24111,
+     25466,
+     24924
+    ],
+    "blocks": [
+     "huNb1-2",
+     "huNb21-1",
+     "huNb1-huNb1-1",
+     "Adalimumab-2"
+    ]
+   },
+   {
+    "triplet": [
+     15731.6666666667,
+     16212.6666666667,
+     17045.6666666667
+    ],
+    "blocks": [
+     "huNb21-3"
+    ]
+   },
+   {
+    "triplet": [
+     24564.6666666667,
+     25678.6666666667,
+     24423.6666666667
+    ],
+    "blocks": [
+     "huNb1-huNb1-2"
+    ]
+   },
+   {
+    "triplet": [
+     25059,
+     26776,
+     22269
+    ],
+    "blocks": [
+     "Adalimumab-3"
+    ]
+   }
+  ]
+ },
+ "within_group": {
+  "huNb1/12": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  "huNb1/13": {
+   "equal": [
+    8,
+    9,
+    11,
+    13,
+    14,
+    15
+   ],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {
+    "12": 2000.0
+   },
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    10
+   ]
+  },
+  "huNb1/23": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  "huNb21/12": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  "huNb21/13": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  "huNb21/23": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ]
+  },
+  "huNb1-huNb1/12": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  "huNb1-huNb1/13": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  "huNb1-huNb1/23": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ]
+  },
+  "Adalimumab/12": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  "Adalimumab/13": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  },
+  "Adalimumab/23": {
+   "equal": [],
+   "equal_after_reordering_only": [],
+   "add_constant_per_row": {},
+   "single_offset_all_rows": false,
+   "single_offset_all_positive_rows": false,
+   "other_rows": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ]
+  }
+ },
+ "nM_row_order": {
+  "huNb1": [
+   0.0,
+   10.0,
+   50.0,
+   100.0,
+   500.0,
+   1000.0,
+   10000.0,
+   20000.0
+  ],
+  "huNb21": [
+   0.0,
+   100.0,
+   500.0,
+   1000.0,
+   10000.0,
+   20000.0,
+   50000.0
+  ],
+  "huNb1-huNb1": [
+   0.0,
+   10.0,
+   50.0,
+   100.0,
+   500.0,
+   1000.0,
+   10000.0
+  ],
+  "Adalimumab": [
+   0.0,
+   5.0,
+   1.0,
+   10.0,
+   50.0,
+   100.0,
+   500.0,
+   1000.0
+  ]
+ },
+ "notes": [
+  "common K, negative direction, printed nM, three displayed readings per row",
+  "matching row vectors use exact ordered equality as read by openpyxl",
+  "add_constant_per_row is second minus first with no column reordering",
+  "LP via SciPy HiGHS dual simplex. Numerical cross-check, not an exact certificate."
+ ],
+ "tests": [
+  {
+   "name": "huNb1",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.3776979276237027,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 168.91164822547896,
+     "amplitudes": [
+      30258.98960541744,
+      29149.610336447982
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.4025080440324461,
+     "max_scaled_error": 2.220446049250313e-16,
+     "K_nM": 180.0070695894056,
+     "amplitudes": [
+      31792.650524972414,
+      35012.74949922409
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.3776979276237027,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 168.91164822547896,
+     "amplitudes": [
+      29149.610336447982,
+      33323.752680574136
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.3776979276237027,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 168.91164822547896,
+     "amplitudes": [
+      30258.98960541744,
+      29149.610336447982,
+      33323.752680574136
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb1",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.04360048515399424,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 93.38145978083043,
+     "amplitudes": [
+      31017.88344099656,
+      20312.28946985119
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.03471522711081707,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 83.32493877683568,
+     "amplitudes": [
+      26105.236115934622,
+      28749.288834140378
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.03471522711081707,
+     "max_scaled_error": 0.0,
+     "K_nM": 83.32493877683568,
+     "amplitudes": [
+      20312.199231851704,
+      28749.288834140378
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.03471522711081707,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 83.32493877683568,
+     "amplitudes": [
+      26105.236115934622,
+      20312.199231851704,
+      28749.288834140378
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb1",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.46394778656719576,
+     "max_scaled_error": 0.0,
+     "K_nM": 207.4837577549627,
+     "amplitudes": [
+      29363.619390214488,
+      30225.673886230026
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.522641710674927,
+     "max_scaled_error": 4.440892098500626e-16,
+     "K_nM": 233.73247858918288,
+     "amplitudes": [
+      32357.041013296177,
+      36329.295713544736
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.46394778656719576,
+     "max_scaled_error": 0.0,
+     "K_nM": 207.4837577549627,
+     "amplitudes": [
+      30225.673886230026,
+      32968.39199878396
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.46394778656719576,
+     "max_scaled_error": 0.0,
+     "K_nM": 207.4837577549627,
+     "amplitudes": [
+      29363.619390214488,
+      30225.673886230026,
+      32968.39199878396
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb1",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.05908760259559105,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 108.70841972505262,
+     "amplitudes": [
+      32655.591700278434,
+      21446.637215306884
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.046601454580090886,
+     "max_scaled_error": 2.220446049250313e-16,
+     "K_nM": 96.54165378746201,
+     "amplitudes": [
+      26959.877125133167,
+      30269.558581618254
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.046601454580090886,
+     "max_scaled_error": 2.220446049250313e-16,
+     "K_nM": 96.54165378746201,
+     "amplitudes": [
+      19302.45641746016,
+      30269.558581618254
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.046601454580090886,
+     "max_scaled_error": 2.220446049250313e-16,
+     "K_nM": 96.54165378746201,
+     "amplitudes": [
+      26959.877125133167,
+      19302.45641746016,
+      30269.558581618254
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb21",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 1.0,
+     "max_scaled_error": 0.0,
+     "K_nM": 2733.137964455072,
+     "amplitudes": [
+      27747.99999999997,
+      27747.99999999997
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.8475300099410733,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 7808.696358023056,
+     "amplitudes": [
+      31033.565791096415,
+      19901.699693436283
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.6833770948086358,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 5080.1495890122715,
+     "amplitudes": [
+      35490.88704366007,
+      18962.34762675001
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.6833770948086358,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 5080.1495890122715,
+     "amplitudes": [
+      21420.731811065372,
+      35490.88704366007,
+      18962.34762675001
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb21",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.6476628148423315,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 1799.5316263438265,
+     "amplitudes": [
+      22656.274336024468,
+      24739.773892279656
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.6199228772178146,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 1799.5316263438262,
+     "amplitudes": [
+      22656.274336024464,
+      14557.029002828722
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.5260756911463907,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 1877.6784590954378,
+     "amplitudes": [
+      26417.157572573968,
+      14597.548277930035
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.5246154318447722,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 1799.5316263438265,
+     "amplitudes": [
+      22656.274336024468,
+      24739.773892279656,
+      14557.029002828724
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb21",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 1.0,
+     "max_scaled_error": 0.0,
+     "K_nM": 2236.06797749979,
+     "amplitudes": [
+      27747.99999999997,
+      27747.99999999997
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.9477784358082926,
+     "max_scaled_error": 0.0,
+     "K_nM": 12423.614757451905,
+     "amplitudes": [
+      34683.66733800865,
+      22255.733229650326
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.7329339126717567,
+     "max_scaled_error": 0.0,
+     "K_nM": 7043.1512583298945,
+     "amplitudes": [
+      38022.01359644423,
+      20337.450208815884
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.7329339126717567,
+     "max_scaled_error": 0.0,
+     "K_nM": 7043.1512583298945,
+     "amplitudes": [
+      21221.188892502756,
+      38022.01359644423,
+      20337.450208815884
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb21",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.8652287727297479,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 2215.6876895053915,
+     "amplitudes": [
+      24008.36798570502,
+      27934.62546376899
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.6805964611037278,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 2936.0993770048813,
+     "amplitudes": [
+      24857.71941195792,
+      15981.766099637738
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.5562812758193529,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 2215.6876895053915,
+     "amplitudes": [
+      27934.62546376899,
+      15435.69284143539
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.5562812758193529,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 2215.6876895053915,
+     "amplitudes": [
+      17391.53163699708,
+      27934.62546376899,
+      15435.69284143539
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb1-huNb1",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.5615368484659353,
+     "max_scaled_error": 0.0,
+     "K_nM": 177.5735431265184,
+     "amplitudes": [
+      27020.350293393745,
+      24433.767232308543
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.4665582461039437,
+     "max_scaled_error": 0.0,
+     "K_nM": 147.53867188218422,
+     "amplitudes": [
+      24096.61075792591,
+      32762.267333525375
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.4665582461039437,
+     "max_scaled_error": 0.0,
+     "K_nM": 147.53867188218422,
+     "amplitudes": [
+      21209.029230016113,
+      32762.267333525375
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.4665582461039437,
+     "max_scaled_error": 0.0,
+     "K_nM": 147.53867188218422,
+     "amplitudes": [
+      24096.61075792591,
+      21209.029230016113,
+      32762.267333525375
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb1-huNb1",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "13": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "23": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "123": {
+     "feasible": false,
+     "reason": "infeasible"
+    }
+   }
+  },
+  {
+   "name": "huNb1-huNb1",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.7966650444827063,
+     "max_scaled_error": 0.0,
+     "K_nM": 251.92760728047105,
+     "amplitudes": [
+      30700.815403320383,
+      25906.61654360064
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.796665044482706,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 251.92760728047097,
+     "amplitudes": [
+      30700.81540332038,
+      33756.91548945733
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.8761228439610584,
+     "max_scaled_error": 2.220446049250313e-16,
+     "K_nM": 277.05436970212423,
+     "amplitudes": [
+      28062.594941545663,
+      36566.2047864228
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.796665044482706,
+     "max_scaled_error": 2.7755575615628914e-17,
+     "K_nM": 251.92760728047097,
+     "amplitudes": [
+      30700.81540332038,
+      25906.616543600638,
+      33756.91548945733
+     ]
+    }
+   }
+  },
+  {
+   "name": "huNb1-huNb1",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.09037467004797906,
+     "max_scaled_error": 0.0,
+     "K_nM": 95.06559317017859,
+     "amplitudes": [
+      19111.11917319752,
+      19799.2317608829
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.026916351982403212,
+     "max_scaled_error": 3.469446951953614e-18,
+     "K_nM": 51.88097144657492,
+     "amplitudes": [
+      19042.795882134087,
+      24991.648839713598
+     ]
+    },
+    "23": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "123": {
+     "feasible": false,
+     "reason": "infeasible"
+    }
+   }
+  },
+  {
+   "name": "Adalimumab",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "13": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "23": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "123": {
+     "feasible": false,
+     "reason": "infeasible"
+    }
+   }
+  },
+  {
+   "name": "Adalimumab",
+   "H": 2.5,
+   "d": 0.17,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.11893240115337228,
+     "max_scaled_error": 1.1102230246251565e-16,
+     "K_nM": 10.905613286439799,
+     "amplitudes": [
+      34133.82364128925,
+      20649.038863181257
+     ]
+    },
+    "23": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "123": {
+     "feasible": false,
+     "reason": "infeasible"
+    }
+   }
+  },
+  {
+   "name": "Adalimumab",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 1,
+   "solutions": {
+    "12": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "13": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "23": {
+     "feasible": false,
+     "reason": "infeasible"
+    },
+    "123": {
+     "feasible": false,
+     "reason": "infeasible"
+    }
+   }
+  },
+  {
+   "name": "Adalimumab",
+   "H": 2.0,
+   "d": 0.21,
+   "h": 2,
+   "solutions": {
+    "12": {
+     "feasible": true,
+     "margin": 0.09906218225549843,
+     "max_scaled_error": 5.551115123125783e-17,
+     "K_nM": 9.952998656460194,
+     "amplitudes": [
+      28679.751200339375,
+      29266.759034186594
+     ]
+    },
+    "13": {
+     "feasible": true,
+     "margin": 0.14588422715709515,
+     "max_scaled_error": 5.551115123125783e-17,
+     "K_nM": 12.078254309174614,
+     "amplitudes": [
+      35425.606104840306,
+      19688.631323725374
+     ]
+    },
+    "23": {
+     "feasible": true,
+     "margin": 0.09906218225549843,
+     "max_scaled_error": 0.0,
+     "K_nM": 9.952998656460194,
+     "amplitudes": [
+      29266.759034186594,
+      19340.21774975696
+     ]
+    },
+    "123": {
+     "feasible": true,
+     "margin": 0.09906218225549843,
+     "max_scaled_error": 5.551115123125783e-17,
+     "K_nM": 9.952998656460194,
+     "amplitudes": [
+      28679.751200339375,
+      29266.759034186594,
+      19340.21774975696
+     ]
+    }
+   }
+  }
+ ]
+}

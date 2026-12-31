@@ -1,0 +1,7 @@
+set,source,movable,original,all_moved,minimum,maximum,min_changes,worst_per_row,still_guaranteed
+free13,core,45,73.28,-46.80,-46.80,73.28,10,-0.357251908397,0
+free13,catalog,62,73.28,-109.19,-109.19,73.28,7,-0.833511450382,0
+free13,additional_missing,118,73.28,-372.12,-372.12,73.28,5,-2.840610687023,0
+free29,core,45,22.18,-97.90,-97.90,22.18,3,-0.747328244275,0
+free29,catalog,62,22.18,-192.23,-193.23,23.18,2,-1.475038167939,0
+free29,additional_missing,102,22.18,-372.12,-372.12,22.18,2,-2.840610687023,0

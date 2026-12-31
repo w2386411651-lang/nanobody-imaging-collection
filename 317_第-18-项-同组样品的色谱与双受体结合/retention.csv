@@ -1,0 +1,10 @@
+sample,day,C,M,comment
+A,0,100,100,common normalization
+A,3,100,92,C reported unchanged
+A,7,88,70,percent of own baseline
+B,0,100,100,common normalization
+B,3,50,42,percent of own baseline
+B,7,25,9,percent of own baseline
+X,0,100,100,control
+X,3,13,,undetectable peak and no paired binding
+X,7,13,,undetectable peak and no paired binding

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>哪些配对影响半高点？｜纳米抗体前期研究 32</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+.sym{display:inline-block;width:12px;height:10px;background:#95b8cd;border:1px solid #386480;margin:0 6px 0 0}
+.sym.green{background:#52ad98;border-color:#086755;margin-left:15px}.sym.rust{background:#fae8db;border-color:#9f5942;margin-left:15px}
+.axis{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:12px}
+.keys{font-size:13px;color:#335058}.fig{margin:7px auto 5px}
+.actions input{width:100%;height:26px;cursor:pointer}.actions label{display:flex;justify-content:space-between;margin:0}.actions p{font-size:14px}
+cite{font-style:normal;color:#36585e}.legend{margin:14px 0;padding:9px 14px;border-left:3px solid #40798e;background:#f0f4f7;font-size:14px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cols p{font-size:14px} 
+nav{margin:18px 0}nav a{display:inline-block;margin-right:15px}
+@media(max-width:580px){.cols{grid-template-columns:auto;gap:0} .keys{font-size:11px} td,th{font-size:11.5px} .axis{display:block} td,th{padding:7px 2px}.ranges td{font-size:11px}.ranges td:first-child{max-width:65px}}
+@media print{.cols p{font-size:14px}.fig{max-height:247px}.trio{margin:14px 0}.trio b{font-size:31px}td,th{padding:8px 8px}body{font-size:15.8px}.legend{margin:10px 0}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期体外研究　32</b><span>2026.12.28　　研究简报</span></header>
+<h1>同一组读数，配成不同的曲线会怎样？</h1>
+<p class="lead">如果每个浓度都有三次读数，却无法核对它们在下一个浓度分别对应哪一项。若允许曲线的陡峭程度变化，半高点的判断还会受这种配对影响吗？</p>
+<div class="note"><strong>两张公开表给出了不同答案。</strong>在选定容差下，抗 TNFR1 的一组功能读数仍然依赖配对。抗 PD-L1 的一组结合读数则可以找到共同的曲线形状，解释一千多万种配对。</div>
+<h2>117 套设置中，有 4 套仍取决于配对</h2>
+<div class="trio"><div><b>101</b><span>每种配对都可以解释</span></div><div><b>4</b><span>只有部分配对可行</span></div><div><b>12</b><span>没有配对能通过</span></div></div>
+<table><thead><tr><th>计算条件</th><th>设置数</th><th>全部</th><th>部分</th><th>无解</th></tr></thead><tbody>
+<tr><td>固定基线，17% 容差，幅度比 ≤ 2.5</td><td>27</td><td>21</td><td><b>2</b></td><td>4</td></tr>
+<tr><td>固定基线，21% 容差，幅度比 ≤ 2</td><td>27</td><td>24</td><td><b>1</b></td><td>2</td></tr>
+<tr><td>自由基线，17% 容差，幅度比不限</td><td>63</td><td>56</td><td><b>1</b></td><td>6</td></tr></tbody></table>
+<p class="small">沿用上项 63 组资料，含背景和常规抗体对照。不同设置可以共用数据，重复矩阵也有标记。4 套涉及 3 组读数，只有一组是本次重点分析的抗 TNFR1 纳米抗体功能读数。不能据此估计行业发生率。</p>
+<h2>如何判断一次配对能否通过</h2>
+<p>每列对应一条曲线。各列共享基线、半高点 K 和指数 h，允许响应幅度不同。半高点是响应从基线走到自身幅度一半的横轴位置，指数决定曲线在这一带有多陡。</p>
+<div class="legend">预测值 = 基线 + 各列幅度 ÷ [1 + (K / 横轴值)<sup>h</sup>]　　1 ≤ h ≤ 2</div>
+<p>拟合时每个正浓度读数的偏差都必须在容差内。百分比以该组最高与最低读数之差为分母。主、次设置以零点均值为基线，自由设置只用正浓度读数约束基线。这个范围用于比较假设，真实仪器误差尚未确定。</p>
+<p class="small">本项使用公开体外数据和数学推导。没有新增实验。读数重排只用于检验结论对身份信息的依赖程度，不据此认定真实实验混淆了配对。K 不代表临床疗效。</p>
+<nav class="web"><a href="#tn">TNFR1</a><a href="#pd">PD-L1</a><a href="#proof">判据与反例</a><a href="研究结果.md">完整报告</a><a href="audit.csv">117 项明细</a></nav>
+<footer><span>六份公开工作簿　·　分析假设与体外证据</span><b>01 / 04</b></footer></article>
+<article id="tn"><header><b>01　/　TNFR1 功能读数</b><span>T32　固定零点均值　·　主设置</span></header>
+<h1>只有 432 种配对通过，容差会改变答案</h1>
+<p>固定零点均值，允许 17% 的误差。把指数放宽到整个 1–2 区间，仍只有 <strong>432 / 7,776</strong> 种配对有解，原表列序无解。可行的指数极接近 1。</p>
+<div class="axis"><b>至少一种配对可行的 K（nM）</b><span class="keys"><i class="sym green"></i>有解范围　·　横轴局部放大</span></div>
+<svg class="fig" role="img" aria-label="T32 半高点的可行范围在指数略高于一时收窄并消失" id="tchart" viewBox="0 0 680 232"></svg>
+<div class="actions"><label for="tslide">拖动改变指数 h <output id="th"></output></label><input type="range" id="tslide" min="0" max="64" value="32" step="1"><p id="tvalue" aria-live="polite"></p></div>
+<p class="small">横轴为指数 h。虚线处 h≈1.00391，K 约为 115.14–116.44 nM。从 1 到 1.00780838 均有解，从 1.00780863 到 2 均无解。两者之间保留窄带。全部可行 K 均落在 115.031–117.882 nM 内。连线仅作示意。</p>
+<h2>结论取决于允许多大偏差</h2>
+<table><tr><th>容差占全距</th><th>通过的配对数</th><th>按原列</th></tr>
+<tr><td>16.95%</td><td>0</td><td>无解</td></tr><tr><td><b>17.00%</b></td><td><b>432</b></td><td>无解</td></tr><tr><td>17.31%</td><td>7,776</td><td>可行</td></tr></table>
+<p>保留原列，容差门槛在 17.2902% 至 17.2903% 之间。实验没有为这条界线提供独立校准。三行读数就决定了 17% 时的计数，分别是工作表第 33、34 和 37 行。</p>
+<div class="note"><strong>只改基线也能改变判断。</strong>原始零点读数最低约 24,423.67。保持 17% 容差和原列，能通过的最高基线约 24,285.45。它低于三个实测值，但若给零点也留同样的误差带，就可容纳这个值。</div>
+<p class="small">来源　<a href="https://www.nature.com/articles/s42003-026-10706-x">Liu 等，图 2G–J</a>。Figure2g-j，G 列与 N:P 第 31–37 行。仅分析第三种条件的第二个编号块。</p>
+<footer><span>这里报告能与读数相容的范围，不给出统计置信度</span><b>02 / 04</b></footer></article><article id="pd"><header><b>02　/　PD-L1 结合读数</b><span>P3_9　自由基线　·　17% 容差</span></header>
+<h1>放开指数后，一千多万种配对都能通过</h1>
+<p>原表有十个浓度，每行三项读数。固定指数为 2，只有第 2 和第 4 行的最低值配在同一列时才有解，恰好占三分之一。指数取 1，<strong>10,077,696 种配对全部可行</strong>。</p>
+<div class="axis"><b>可行的 K（原表横轴数值）</b><span class="keys"><i class="sym"></i>按原列<i class="sym green"></i>所有配对共用参数</span></div>
+<svg class="fig" id="pchart" role="img" aria-label="原列在全段有解。所有配对共用的半高点在指数约一点六三八后消失" viewBox="0 0 680 232"></svg>
+<div class="actions"><label for="pslide">拖动改变指数 h <output id="ph"></output></label><input type="range" id="pslide" min="0" max="64" value="32" step="1"><p id="pvalue" aria-live="polite"></p></div>
+<p class="small">横轴为指数 h。深色虚线处 h=1.5，原列的 K 约为 19.61–74.05，通用 K 约为 43.38–58.20。绿色填色画至 h=1.625 的采样点，竖虚线标记连续计算得到的临界窄带。h≤1.63805428 均有通用解，h≥1.63805458 均无通用解，范围限于 [1,2]。</p>
+<h2>原列能拟合，为什么通用参数仍会消失？</h2>
+<p>从下表每行取加粗的读数排成同一列。这四项分别限制曲线所能经过的最高或最低位置。当指数足够大，曲线无法同时满足四个条件。</p>
+<table><tr><th>行号</th><th>Z</th><th>AA</th><th>AB</th><th>所取读数</th></tr>
+<tr><td>9</td><td>0.05573</td><td>0.04443</td><td><b>0.00573</b></td><td>最小</td></tr>
+<tr><td>5</td><td><b>1.09093</b></td><td>1.02173</td><td>1.00583</td><td>最大</td></tr>
+<tr><td>4</td><td>1.57483</td><td>1.59333</td><td><b>1.03543</b></td><td>最小</td></tr>
+<tr><td>2</td><td><b>1.80793</b></td><td>1.77733</td><td>1.70983</td><td>最大</td></tr></table>
+<p>在整个指数范围内，按原列可行的 K 落在 9.413–116.016 内。若要求一套参数适用所有配对，外界收窄到 18.257–103.712。即使全部配对通过，K 仍有很大不确定性。</p>
+<p class="small">来源　<a href="https://www.nature.com/articles/s42003-025-09222-1">Hu 等，图 2D</a>。Fig 2D PV3 ELISA，PV3-G119，A 列和 Z:AB 第 2–11 行。表格仅展示五位小数，计算保留原表精度。横轴表头未标单位，K 仅描述相对半高位置。</p>
+<footer><span>按原列有解，与对所有配对都有解，是两个不同问题</span><b>03 / 04</b></footer></article>
+<article id="proof"><header><b>03　/　数学结果与反例</b><span>适用前提　·　复核路径</span></header>
+<h1>什么时候只要检查四到五行？</h1>
+<p>假设每行都允许任意重排，每个读数在本行有相同的容差，曲线共享基线、半高点和正指数，每列的幅度为正。基线可以固定，也可以共同估计。</p>
+<div class="note"><strong>若每一种配对各自都能找到解，就能找到一套共同的基线、半高点和指数，适用于所有配对。</strong>每列的幅度仍可以随配对改变。这个等价性允许一次检验覆盖大量排列。</div>
+<h2>每行的误差带都有交集时</h2>
+<p>把一行中每个读数向上、向下各扩展一个误差半径。若这些区间有共同部分，就把它作为这一行必须经过的范围。此时所有配对都能通过，等价于能用一条曲线穿过各行的共同部分。</p>
+<div class="cols"><div><h2>固定基线　<strong>最多 4 行</strong></h2><p>找不到单条曲线时，至多从四个横轴位置各选一项读数，放在同一列，就能证明有一种排列无解。</p></div><div><h2>未知基线　<strong>最多 5 行</strong></h2><p>共同估计基线时多一个自由度。五行足够。两组合成数据说明，少用一行就可能错过冲突。</p></div></div>
+<h2>一行没有交集时，只看两端可能误判</h2>
+<p>下表为合成反例，误差半径 1，幅度比上限 2，基线未知。指数取 1 或 2 都能通过，恰在中间的 1.5 却无解。因此不能只查两端就断言中间都可行。</p>
+<table><tr><th>横轴位置</th><th>0.25</th><th>1</th><th>1.44</th><th>2.25</th></tr><tr><td>第一项读数</td><td>2.8</td><td>2</td><td>4.3</td><td>3.9</td></tr><tr><td>第二项读数</td><td>2.8</td><td>5</td><td>4.3</td><td>3.9</td></tr></table>
+<h2>已经复核了什么</h2>
+<p>用精确分数和向外舍入的区间逐段检验。另一套数值方法对 351 个存在性判断给出相同分类，另作 357 个指定指数的线性规划核查。两种方法使用同一批表格。</p>
+<p class="small">本项目未取得逐列实验编号和仪器误差校准。若每列有不同基线，或只有指定排列被允许，需重新论证。四行和五行的结论限于上述交集条件。推导未经外部同行评议，不能据此认定原论文出错。</p>
+<nav class="web"><a href="theorem.md">完整证明</a><a href="method.md">计算原理</a><a href="sources.md">资料来源</a><a href="README.md">复算说明</a><a href="output/pdf/nanobody_exponent_zh.pdf">四页简报</a></nav>
+<footer><span>本地研究稿　·　完整证明及精确分数随复核包提供</span><b>04 / 04</b></footer></article><script>
+const profiles={"P3_9":{"den":64,"file":[[941306,11601517],[943053,11308963],[944742,11037799],[946376,10785906],[947958,10551427],[949491,10332725],[950977,10128352],[952418,9937028],[981427,9757611],[1018827,9589085],[1056642,9430540],[1094854,9281162],[1133446,9140218],[1172425,9007048],[1211748,8881057],[1251397,8761707],[1291357,8648509],[1331612,8541018],[1372145,8438832],[1412944,8341582],[1453992,8248932],[1495276,8160574],[1536780,8076226],[1578493,7995629],[1620399,7918545],[1662487,7844756],[1704743,7774059],[1747154,7706267],[1789708,7641209],[1832393,7578725],[1875197,7518668],[1918110,7460899],[1961120,7405292],[2004217,7351728],[2047390,7300097],[2090629,7250297],[2133925,7202231],[2177268,7155810],[2220650,7110951],[2264061,7067575],[2307493,7025608],[2350938,6975536],[2394387,6909008],[2437833,6845292],[2481269,6784229],[2524687,6725670],[2568081,6669476],[2611443,6615519],[2654768,6563678],[2703106,6513843],[2759960,6465907],[2819771,6419775],[2878969,6375354],[2937562,6332558],[2995561,6291309],[3052976,6251529],[3109817,6213149],[3166093,6176103],[3221815,6140327],[3276991,6105763],[3331633,6072355],[3385749,6040052],[3439349,6008804],[3492442,5978564],[3545037,5949288]],"all":[[1825791,10371138],[1884085,10136181],[1942589,9917788],[2001280,9712361],[2060136,9401812],[2119133,9117192],[2178251,8855642],[2237469,8614694],[2296766,8392204],[2356125,8186306],[2415525,7995365],[2474948,7817948],[2534377,7652791],[2593795,7498776],[2653185,7354911],[2712532,7220317],[2771820,7094205],[2831036,6975872],[2890165,6864689],[2949194,6760086],[3008110,6661554],[3066901,6568629],[3135041,6480894],[3219077,6397970],[3302182,6319512],[3384353,6245205],[3493090,6174763],[3638788,6107924],[3782595,6044449],[3924469,5984116],[4064375,5926725],[4202289,5872089],[4338191,5820036],[4472067,5770409],[4603909,5723062],[4733715,5677859],[4861485,5634675],[4987224,5593394],[5110941,5553907],[5232648,5516116],[5352358,5479926],null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null]},"T32":{"den":8192,"rank":[[11524607,11788104],[11524267,11783523],[11523926,11778946],[11523586,11774373],[11523246,11769805],[11522907,11765240],[11522567,11760680],[11522228,11756123],[11521889,11751571],[11521550,11747023],[11521211,11742479],[11520872,11737939],[11520534,11733403],[11520195,11728871],[11519857,11724343],[11519519,11719820],[11519181,11715300],[11518844,11710785],[11518506,11706273],[11518169,11701766],[11517832,11697262],[11517495,11692763],[11517158,11688267],[11516822,11683776],[11516485,11679289],[11516149,11674805],[11515813,11670326],[11515477,11665851],[11515141,11661380],[11514806,11656912],[11514470,11652449],[11514135,11647990],[11513800,11643534],[11513465,11639083],[11513130,11634636],[11512796,11630192],[11512461,11625753],[11512127,11621317],[11511793,11616886],[11511459,11612458],[11511126,11608034],[11510792,11603615],[11510459,11599199],[11510126,11594787],[11509792,11590379],[11509460,11585975],[11509127,11581575],[11508794,11577179],[11508462,11572786],[11508130,11568398],[11507798,11564014],[11507466,11559633],[11507134,11555256],[11506803,11550883],[11506472,11546514],[11506140,11542149],[11505809,11537788],[11505478,11533431],[11505148,11529077],[11504817,11524728],[11504487,11520382],[11504157,11516040],[11503827,11511702],[11503497,11507367],null]}};
+const el=id=>document.getElementById(id);
+function draw(key,i) {
+ const T=key==='t',q=T?profiles.T32:profiles.P3_9, x=j=>60+594*j/64,y=v=>190-170*(v-(T?115:0))/(T?3:120);
+ const label=(a,b,s,pos="middle",color='#375661')=>'<text x="'+a+'" y="'+b+'" font-family="Microsoft YaHei,sans-serif" font-size="14" text-anchor="'+pos+'" fill="'+color+'">'+s+'</text>';
+ const line=(a,b,c,d,co,dash='')=>'<line x1="'+a+'" y1="'+b+'" x2="'+c+'" y2="'+d+'" stroke="'+co+'" stroke-width="1.2" stroke-dasharray="'+dash+'"/>';
+ let html='<rect x="60" y="20" width="594" height="170" fill="#f5f9f9"/>';
+ for(let u of T?[115,116,117,118]:[0,30,60,90,120])html+=line(60,y(u),654,y(u),'#cbdcdd')+label(48,y(u)+5,u,'end');
+ for(let j of [0,16,32,48,64])html+=label(x(j),215,(1+j/q.den).toFixed(T?5:2),j===0?'start':j===64?'end':'middle');
+ function band(A,color,stroke){
+  const point=(j,b)=>x(j)+','+y(A[j][b]/1e5),L=A.map((v,j)=>j).filter(j=>A[j]);
+  html+='<polygon points="'+L.map(j=>point(j,0)).concat(L.reverse().map(j=>point(j,1))).join(' ')+'" fill="'+color+'" stroke="'+stroke+'" stroke-width="1.6"/>';
+ }
+ if(!T)band(q.file,'#a8c6d8','#366482');
+ band(T?q.rank:q.all,'#62b7a2','#06695a');
+ if(!T){const a=x(.63805443*64);html+=line(a,17,a,190,'#8f4630','5 4')+label(a+8,41,'h ≈ 1.638','start','#884029')}
+ else html+=label(645,45,'h ≥ 1.00780863 时无解','end','#84452c');
+ html+=line(x(i),15,x(i),190,'#163e49','3 3');
+ for(let A of T?[q.rank]:[q.file,q.all])if(A[i])for(let v of A[i])html+='<circle cx="'+x(i)+'" cy="'+y(v/1e5)+'" r="4.2" fill="white" stroke="#183c48" stroke-width="2"/>';
+ el(key+'chart').innerHTML=html;
+ el(key+'h').textContent=(1+i/q.den).toFixed(T?8:6);
+ const fmt=w=>w?w.map(z=>(z/1e5).toFixed(3)).join(' – '):'无解';
+ el(key+'value').textContent=T?(q.rank[i]?'至少一种配对的 K 约为 '+fmt(q.rank[i])+' nM。原列无解。':'这个指数下没有配对能通过。'):'原列 K 约为 '+fmt(q.file[i])+'。'+(q.all[i]?'通用 K 约为 '+fmt(q.all[i])+'。':'所有配对共用参数时无解。');
+ el(key+'chart').dataset.ok=+(T?!!q.rank[i]:!!q.all[i]);
+}
+for(const k of ['p','t']){el(k+'slide').oninput=e=>draw(k,+e.target.value);draw(k,32)}
+</script></body></html>

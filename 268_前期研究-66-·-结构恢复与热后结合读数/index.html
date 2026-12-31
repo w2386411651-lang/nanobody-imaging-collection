@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>误差降低了，能分清记录吗？｜纳米抗体前期研究 66</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+</style><style>
+.stage{display:flex;gap:26px;background:#123849;color:#eaf6f3;align-items:center;padding:17px 21px;border-radius:5px;margin:18px 0}.stage p{font-size:15.6px;line-height:1.78;margin:0}.stage b{display:block;color:#a9f1d9;font:600 37px/1.32 Arial;white-space:nowrap}.stage span{display:block;font-size:13px;color:#d0e4e5;white-space:nowrap}.stage strong{color:#a9f1d9}
+.zone{background:#f0f6f5;border-radius:4px;padding:15px 18px;margin:15px 0}.zone svg{max-height:214px}.zone p{margin:6px 0 0}
+button{font:inherit;font-size:14px;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 7px;font-size:14px}input[type=range]{width:100%;margin:9px 0;display:block}.zone label{display:block}
+.lbl{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}.lbl b{font-weight:600}.statline{display:flex;gap:9px;margin-top:12px}.statline div{flex:1;background:white;padding:9px 12px;font-size:13px}.statline b{display:block;font:600 23px/1.4 Arial;color:#006658}
+.neg,.statline .neg{color:#a34724}.muted{color:#627982}h1{font-size:30px}.refs{font-size:13.5px;line-height:1.8;margin:10px 0}.refs a{margin-right:10px}.small b{color:#123849}
+svg text{font:15px Arial,'Microsoft YaHei',sans-serif;fill:#415c69}#places text{font-size:16px}#places{max-height:255px}
+.twocol{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;margin:12px 0}.twocol td,.twocol th{text-align:center}.twocol table{margin:0}.twocol p{font-size:14.8px}#tietable th,#tietable td{padding-inline:6px}.hi{background:#d7eee8}.warm{background:#f6e3d4}
+@media(max-width:630px){.stage{display:block;padding:13px}.stage p{margin:8px 0 0;font-size:14px}.stage b{font-size:29px}.small,.lbl,.statline div{font-size:12px}button{padding:5px 8px;font-size:13px}.zone{padding:11px 8px}.statline{gap:5px}.statline div{padding:6px}.statline b{font-size:16px}.lbl{flex-wrap:wrap;gap:6px}.twocol{display:block}.twocol table{margin-top:11px}svg text,#places text{font-size:19px}h1{font-size:24px}.refs{font-size:12.3px}td,th{font-size:11.6px;overflow-wrap:anywhere}.tabs{gap:5px}.note{padding:10px 13px}}
+@media print{.tabs,.web{display:none!important}body{font-size:15.8px;line-height:1.78}h1{font-size:28px}.stage{margin:16px 0}.zone{margin:15px 0}.small{font-size:13.8px}.zone svg{max-height:198px}#places{max-height:248px}td,th{padding:8px 9px}.note{margin:16px 0;padding:13px 15px}h2{margin:19px 0 8px}.stage p{font-size:15.4px}article{padding:37px 49px}.stage b{font-size:35px}}
+@media print{article:first-child .zone{margin:12px 0;padding-block:11px}article:first-child .note{margin:12px 0;padding-block:10px}article:first-child #curve{max-height:161px}article:first-child table td{padding-block:7px}article:first-child .stage{margin:13px 0}article:nth-child(4) td{padding-block:7px}article:nth-child(4) .note{margin-bottom:12px}}svg{display:block;width:100%;height:auto}
+.panelhead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:14px}.badge{border:1px solid #34776b;border-radius:3px;padding:1px 8px;font-size:12px;color:#165c55}.stage div{flex:none}.zone p{font-size:14px}.slim td,.slim th{padding:7px}.statline b{font-size:21px}.key{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px} .key i{display:inline-block;height:3px;width:20px;background:#006f63}.key i.rus{background:#ab4b23}
+@media print{.zone p{font-size:14px}.zone #axis{max-height:207px}.stage{padding:15px 19px}article h1{font-size:27px}article .note{padding-block:11px}article:nth-child(3) .zone svg{max-height:165px}article:nth-child(2) .zone svg{max-height:175px}.slim td{padding-block:6px}}
+@media(max-width:630px){.panelhead{font-size:12px}.badge{font-size:10px;padding:2px 3px}.slim td,.slim th,th,td{padding:6px 3px;font-size:11.5px}.zone p,.statline div{font-size:12px}.statline b{font-size:15px}.key{font-size:11px}.key i{width:11px}.stage b{font-size:27px}.zone svg{max-height:230px}article header{font-size:11px}}
+article h1{letter-spacing:.01em}.zone #points{max-height:206px}.zone #box{max-height:184px}.stage p{font-size:15.8px}.stage span{font-size:13.3px}.stage b{font-size:34px}.aside{background:#f8f0e6;padding:10px 14px;font-size:14px;line-height:1.72}.small{line-height:1.72}.zone p{font-size:14px}.tabs{align-items:center}button{min-width:56px}#challenge{font-size:14px}#plotsummary{min-height:1.75em}article:nth-child(4) .statline div{padding-inline:9px}
+@media print{article .stage p{font-size:15.4px}.zone #bandplot{max-height:155px}.zone #limits{max-height:161px}.stage b{font-size:33px}article h2{margin:16px 0 7px}.zone{margin-block:13px}.statline div{padding:7px 11px}.statline b{font-size:20px}article .note{padding-block:10px;margin-block:13px}article h1{font-size:27px}}
+@media(max-width:630px){.stage b{font-size:27px}.stage p,.stage span{font-size:13px}.badge{white-space:nowrap}.tabs button{font-size:12px;min-width:42px}.key{line-height:1.4}.statline b{font-size:15px}.statline div{min-width:0}.aside,.zone p,#challenge{font-size:12px}.statline{gap:4px}.zone #points,.zone #box{max-height:215px}svg#points text{font-size:19px}}
+</style></head><body><article><header><b>纳米抗体前期研究　/　66</b><span>结构恢复与结合预测　·　2026.12.31</span></header>
+
+<h1>误差降了，为什么四条纳米抗体记录仍分不出高低？</h1>
+<p class="lead">Vincke 等人在两张表中同时报告结构热转变温度（Tm）、冷却后光谱信号的恢复率，以及热后结合活性的恢复率。用第一张表的 8 条完整记录，检验第二张表中 4 条未重复的完整记录。</p>
+<div class="stage"><div><b>39.18 → 23.81</b><span>平均绝对误差，单位为百分点</span></div><p>只看 Tm 时，预测结合恢复率的平均误差为 39.18。加入光谱恢复率后降了 <strong>15.36 个百分点</strong>，四条预测值却全是 <strong>36.525%</strong>。</p></div>
+<div class="zone"><div class="panelhead"><b>同一组记录，三种读数</b><span class="badge">单位为 %</span></div>
+<div class="key"><i style="background:#193c52"></i>论文报告的结合恢复率<i></i>直接使用光谱恢复率<i class="rus"></i>双指标中点</div>
+<svg id="points" viewBox="0 0 640 208" role="img" aria-label="真实的结合恢复率从59.6到0.4，直接使用光谱值保持四行先后次序，双指标中点全部为36.525。"></svg>
+<p class="small">编号按原表行次。橙色虚线是一组固定预测。最右端的深色数字为原文报告的结合恢复百分数。</p></div>
+<h2>误差改善来自整组预测值降低</h2>
+<p>四条新记录的光谱恢复率在 8.1% 到 41.9% 之间，全部低于第一张表的最低值 66.7%。在用来拟合的区域之外，主方法只能给出同一个很宽的范围。即使把四条光谱值都换成 30%，预测也完全不变。</p>
+<div class="note"><b>简单参照更准。</b> 把光谱百分数直接当作结合百分数，平均误差为 15.75 个百分点，六对先后次序都对。但其中一条光谱值为 35.3%，结合值只有 1.5%，相差 33.8 个百分点。</div>
+<p class="small">表 2B 记为 A，表 3B 记为 B。两表来自同一篇体外研究，属于不同系列。共享参照只保留在 A。结构与结合的测量历程有差异，不能据此估算活性分子比例。</p>
+<footer><span>本地审阅　/　误差与区分能力</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　66</b><span>结构恢复与结合预测　·　2026.12.31</span></header>
+
+<h1>同样贴合第一张表，到了第二张表能差多少？</h1>
+<p class="lead">先要求输入越高，给出的结合恢复率不能降低。两项同时使用时，只有两项都不低才能确定先后。把 A 表中最大的一次预测误差压到最低，往往仍有很多条曲线符合要求。</p>
+<div class="stage"><div><b>0 到 48.8</b><span>双指标规则的平均绝对误差范围</span></div><p>所有这些规则在 A 表上的最坏误差都是 <strong>17.55 个百分点</strong>。看过 B 表后，能挑到完全符合它的规则，也能挑到平均误差达 48.8 的规则。</p></div>
+<div class="zone"><div class="panelhead"><b>B 表误差的可行范围</b><span class="badge">单位为百分点</span></div>
+<div class="key"><i></i>同样贴合 A 表的全部规则<i class="rus" style="height:10px;width:10px;border-radius:50%"></i>预先指定的区间中点法</div>
+<svg id="box" viewBox="0 0 640 176" role="img" aria-label="仅温度的误差可从28.16到53.50，仅光谱从0到51.85，双指标从0到48.8。"></svg>
+<p>每条横线要求一条规则能同时解释四行。橙点对应四行分别取预测上下界的中点，再计算平均误差。它无需事先知道 B 表的结合读数。</p></div>
+<h2>怎样判断新增信息有没有帮忙？</h2>
+<table class="slim"><thead><tr><th>比较方法</th><th>平均绝对误差</th><th>判对 / 判反 / 并列</th></tr></thead><tbody>
+<tr><td>只用 A 表结合中位数</td><td>40.90</td><td>0 / 0 / 6</td></tr>
+<tr><td>只用 Tm，取中点</td><td>39.18</td><td>4 / 1 / 1</td></tr>
+<tr><td>只用光谱，取中点</td><td>24.58</td><td>0 / 0 / 6</td></tr>
+<tr class="hi"><td>两项都用，取中点</td><td>23.81</td><td>0 / 0 / 6</td></tr>
+<tr><td>直接用光谱百分数</td><td>15.75</td><td>6 / 0 / 0</td></tr>
+</tbody></table>
+<div class="note">主规则在这组样本中胜过只用温度和训练中位数。若换成其他同样符合训练要求的规则，优劣可以反过来。表中六对比较共用四条记录。</div>
+<footer><span>本地审阅　/　多种最优解</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　66</b><span>结构恢复与结合预测　·　2026.12.31</span></header>
+
+<h1>在同一个允许范围里，选哪个值很重要</h1>
+<p class="lead">B 表四条记录在双指标模型下都允许 0% 至 73.05% 的预测值。取中点是一种对称选择，也可以统一取下端、上端或介于两者之间的位置。这个选择能改变比较结果。</p>
+<div class="zone"><div class="panelhead"><b>在允许范围中选取相同的相对位置</b><span class="badge">纵轴为误差，百分点</span></div>
+<div class="key"><i style="background:#193c52"></i>只用温度<i></i>双指标<i class="rus"></i>直接用光谱</div>
+<svg id="bandplot" viewBox="0 0 640 184" role="img" aria-label="统一从下端移到上端，双指标的平均误差全程低于只用温度，高于直接用光谱。"></svg>
+<label class="web" for="frac">0% 取下端，50% 取中点，100% 取上端</label><input class="web" type="range" id="frac" min="0" max="100" value="50">
+<div class="statline" aria-live="polite"><div>所选位置<b id="fv"></b></div><div>只用温度<b id="tv"></b></div><div>双指标<b id="sv"></b></div><div>直接用光谱<b class="neg">15.75</b></div></div>
+<p>横轴为从下端到上端的相对位置。对任何统一位置，双指标都给出四个相同的值。即使事后挑选最好的常数，平均误差也至少为 23.30 个百分点。</p></div>
+<h2>换一种拟合目标，或者反向检验</h2>
+<table class="slim"><thead><tr><th>拟合与检验方向</th><th>只用温度</th><th>只用光谱</th><th>双指标</th><th>直接用光谱</th></tr></thead>
+<tbody><tr><td>A → B　压低最大误差</td><td>39.18</td><td>24.58</td><td>23.81</td><td>15.75</td></tr>
+<tr><td>A → B　最小二乘</td><td>39.93</td><td>23.30</td><td>21.36</td><td>15.75</td></tr>
+<tr class="hi"><td>B → A　压低最大误差</td><td>28.75</td><td>15.41</td><td>12.17</td><td>18.90</td></tr>
+</tbody></table>
+<p class="small">前三列都要求非降并对未见位置取范围中点。表格统一按留出组的平均绝对误差比较。最小二乘的双指标模型在 B 表判对 4 对、判反 1 对、并列 1 对。</p>
+<div class="note"><b>检验方向能改变赢家。</b> 用 B 表拟合，再检查 A 表，双指标比直接用光谱更准。把 12 条完整记录按 8 条和 4 条分组，全部 495 种分法中，只有原分法把光谱最低的四条全留在检验组。</div>
+<p class="small">这些分组重复使用同一批资料。不能将 495 次计算解释为 495 次独立复验。</p>
+<footer><span>本地审阅　/　反向检验</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　66</b><span>结构恢复与结合预测　·　2026.12.31</span></header>
+
+<h1>两条没测的结合读数，能让结果反过来吗？</h1>
+<p class="lead">B 表去掉共享参照还有六条，其中两条未测结合活性。保持 A 表和预测规则不变，让两项未知结果各自在 0% 至 100% 内任意取值。两种方法必须使用同一份补全结果。</p>
+<div class="stage"><div><b>1.79 至 8.96</b><span>直接用光谱的优势，百分点</span></div><p>按论文印出的温度和百分数，直接用光谱的六行平均误差始终更小。若额外允许温度次序改变、读数有舍入，保证的优势只剩 <strong>0.22 个百分点</strong>。</p></div>
+<div class="zone"><div class="panelhead"><b>改变模型预测上限，会不会推翻比较？</b><span class="badge">纵轴为最小优势</span></div>
+<svg id="limits" viewBox="0 0 640 179" role="img" aria-label="采用温度和百分数的联合余量，预测上限102.65%时优势下界过零，超过后可以反向。"></svg>
+<label class="web" for="cap">调整模型允许输出的最高百分数</label><input class="web" type="range" id="cap" min="100" max="120" step=".05" value="100">
+<div class="statline" aria-live="polite"><div>允许的最高预测值<b id="cv"></b></div><div>优势下界，百分点<b id="gv"></b></div></div>
+<p id="challenge" aria-live="polite"></p></div>
+<p>温度按原表所列余量再加 0.05°C，百分数按显示精度放宽。预测上限到 102.65% 时可以打平。超过后，已有符合约束的反例。这里仅改变模型输出上限，未知结合读数始终限制在 0% 至 100%。</p>
+<div class="note"><b>前期数据能支持的判断</b>　在不同系列间评估模型时，应同时报告组平均误差、区分记录的能力以及新数据有多少落在旧范围之外。当前结果不足以认定任何一种指标普遍更好。</div>
+<div class="refs">原始资料　<a href="https://bib-pubdb1.desy.de/record/92374/files/J.%20Biol.%20Chem.-2009-Vincke-3273-84.pdf#page=5">Vincke 等，2009 年，表 2B 与 3B</a>　方法背景　<a href="https://web.eecs.umich.edu/~qstout/abs/LinfinityIsoReg.html">Stout，非降回归</a></div>
+<p class="web small"><a href="output/pdf/nanobody_increment_zh.pdf">四页简报</a> <a href="研究结果.md">中文全文</a> <a href="sources.md">论文位置</a> <a href="methods.md">计算证明</a> <a href="README.md">离线复算</a></p>
+<footer><span>本地审阅　/　未测记录</span><span>04　/　04</span></footer></article>
+<script>
+const db={"obs":[[59.6,41.9],[35.5,39.3],[1.5,35.3],[0.4,8.1]],"curve":[[33.925,24.25,15.75],[34.03,23.68475,15.75],[34.135,23.3195,15.75],[34.24,23.3,15.75],[34.345,23.3,15.75],[34.45,23.3,15.75],[34.555,23.3,15.75],[34.66,23.3,15.75],[34.765,23.3,15.75],[34.87,23.3,15.75],[34.975,23.3,15.75],[35.08,23.3,15.75],[35.185,23.3,15.75],[35.29,23.3,15.75],[35.395,23.3,15.75],[35.5,23.3,15.75],[35.605,23.3,15.75],[35.71,23.3,15.75],[35.815,23.3,15.75],[35.92,23.3,15.75],[36.025,23.3,15.75],[36.13,23.3,15.75],[36.235,23.3,15.75],[36.34,23.3,15.75],[36.445,23.3,15.75],[36.55,23.3,15.75],[36.655,23.3,15.75],[36.76,23.3,15.75],[36.865,23.3,15.75],[36.97,23.3,15.75],[37.075,23.3,15.75],[37.18,23.3,15.75],[37.285,23.3,15.75],[37.39,23.3,15.75],[37.495,23.3,15.75],[37.6,23.3,15.75],[37.705,23.3,15.75],[37.81,23.3,15.75],[37.915,23.3,15.75],[38.02,23.3,15.75],[38.125,23.3,15.75],[38.23,23.3,15.75],[38.335,23.3,15.75],[38.44,23.3,15.75],[38.545,23.3,15.75],[38.65,23.3,15.75],[38.755,23.3,15.75],[38.86,23.3,15.75],[38.965,23.3,15.75],[39.07,23.44725,15.75],[39.175,23.8125,15.75],[39.28,24.17775,15.75],[39.385,24.543,15.75],[39.49,24.90825,15.75],[39.595,25.2735,15.75],[39.7,25.63875,15.75],[39.816,26.004,15.75],[40.127,26.36925,15.75],[40.438,26.7345,15.75],[40.749,27.09975,15.75],[41.06,27.465,15.75],[41.371,27.83025,15.75],[41.682,28.1955,15.75],[41.993,28.56075,15.75],[42.304,28.926,15.75],[42.615,29.29125,15.75],[42.926,29.6565,15.75],[43.237,30.02175,15.75],[43.548,30.387,15.75],[43.859,30.75225,15.75],[44.17,31.1175,15.75],[44.481,31.48275,15.75],[44.792,31.848,15.75],[45.103,32.21325,15.75],[45.414,32.5785,15.75],[45.725,32.94375,15.75],[46.036,33.309,15.75],[46.347,33.67425,15.75],[46.658,34.0395,15.75],[46.969,34.40475,15.75],[47.28,34.77,15.75],[47.591,35.13525,15.75],[47.902,35.651,15.75],[48.213,36.3815,15.75],[48.524,37.112,15.75],[48.835,37.8425,15.75],[49.146,38.573,15.75],[49.457,39.3035,15.75],[49.768,40.034,15.75],[50.079,40.7645,15.75],[50.39,41.495,15.75],[50.701,42.2255,15.75],[51.012,42.956,15.75],[51.323,43.6865,15.75],[51.634,44.417,15.75],[51.945,45.1475,15.75],[52.256,45.878,15.75],[52.567,46.6085,15.75],[52.878,47.339,15.75],[53.189,48.0695,15.75],[53.5,48.8,15.75]],"opt":[[28.1625,53.5,39.175000000000004],[0.0,51.85,24.575],[0.0,48.8,23.8125]]}, el=k=>document.getElementById(k), put=(k,v)=>el(k).textContent=v, format=x=>(+x>0?'+':+x<0?'−':'')+Math.abs(x).toFixed(4)
+const G='#006f63',B='#193c52',R='#ab4b23',L='#bacfce',f=(x,y,s,a="middle",c=B)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" style="fill:'+c+'">'+s+'</text>',
+ln=(x,y,a,b,c=L,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" '+d+'/>',
+dot=(x,y,c,r=4)=>'<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>',
+path=(a,X,Y,c=G)=>'<polyline fill="none" stroke-width="3" stroke="'+c+'" points="'+a.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'
+
+
+
+const num=(x,n=2)=>((Math.abs(x)<1e-8)?0:x+Math.sign(x)*1e-9).toFixed(n).replace('-','−')
+function draw(){
+ const X=t=>78+7.28*t
+ let o=''
+ for(let t=0;t<=60;t+=10)o+=ln(X(t),12,X(t),176,'#c7d7d6')+f(X(t),199,t)
+ o+=ln(X(36.525),11,X(36.525),176,R,'stroke-width="2.5" stroke-dasharray="5 4"')
+ db.obs.forEach(([a,b],i)=>{
+ let y=30+i*42
+ o+=f(10,y+4,'B'+(i+1),'start')+ln(X(a),y,X(b),y,'#a4bfc2','stroke-width="3"')+dot(X(a),y,B,6)+dot(X(b),y,G,6)+f(622,y+4,num(a,1)+'%','end',B)
+ });el('points').innerHTML=o
+ const Y=t=>128+8.23*t
+ o=''
+ for(let t=0;t<=60;t+=10)o+=ln(Y(t),9,Y(t),140,'#cfdbdc')+f(Y(t),163,t)
+ db.opt.forEach(([l,u,v],i)=>{
+ let y=27+46*i
+ o+=f(7,y+6,['只用温度','只用光谱','双指标'][i],'start')+ln(Y(l),y,Y(u),y,G,'stroke-width="7" stroke-linecap="round"')+dot(Y(v),y,'white',8)+dot(Y(v),y,R,5.8)+f(Y(l)-10,y+5,num(l),'end',G)+f(Y(u)+9,y+5,num(u),'start',G)
+ });el('box').innerHTML=o
+}
+function update(){
+ let j=+el('frac').value,cap=+el('cap').value
+ const x=i=>48+i*5.55,y=v=>151-v*2.29
+ let t=''
+ for(let k=0;k<=60;k+=15)t+=ln(48,y(k),603,y(k),'#c3d4d1')+f(36,y(k)+5,k,'end')
+ for(let i=0;i<=100;i+=20)t+=f(x(i),175,i+'%')
+ t+=ln(x(j),7,x(j),151,B,'stroke-dasharray="4 3"')
+ for(let [key,c] of [[0,B],[1,G],[2,R]]){
+  let a=db.curve.map(r=>r[key])
+  t+=path(a,x,y,c)+dot(x(j),y(a[j]),'white',7)+dot(x(j),y(a[j]),c,4.7)
+ }
+ el('bandplot').innerHTML=t;put('fv',j+'%');put('tv',num(db.curve[j][0]));put('sv',num(db.curve[j][1]))
+ let val=(102.65-cap)/12
+ put('cv',num(cap)+'%');put('gv',(val>1e-8?'+':'')+num(val,3))
+ put('challenge',val>1e-8?'下界为正。即使补上两条最不利的读数，直接用光谱的平均误差仍较小。':val< -1e-8?'下界为负。可以找到某种容许的情形，使双指标中点的平均误差更小。':'下界恰好为零。至少存在一种允许的情形，两种方法打平。')
+ const U=n=>68+(n-100)*26.7,V=z=>43-70*z
+ t=''
+ for(let k=-1.5;k<.26;k+=.5)t+=ln(68,V(k),602,V(k),k===0?B:L)+f(51,V(k)+5,num(k,1),'end')
+ for(let i=100;i<=120;i+=5)t+=f(U(i),171,i+'%')
+ let z=U(102.65)
+ t+=ln(z,8,z,148,B,'stroke-dasharray="3 3"')+f(z+9,23,'102.65%','start',B)+ln(68,V(2.65/12),z,V(0),G,'stroke-width="4"')+ln(z,V(0),602,V(-17.35/12),R,'stroke-width="4"')+dot(U(cap),V(val),'white',8)+dot(U(cap),V(val),val>=0?G:R,5.8)
+ el('limits').innerHTML=t
+}
+draw();update()
+for(let id of ['frac','cap'])el(id).addEventListener('input',update)
+</script></body></html>

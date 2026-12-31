@@ -1,0 +1,161 @@
+sample,level,tolerance,count,removed
+base,id,0,1,J4
+base,id,2.5,1,C2
+base,id,2.5,1,J4
+base,id,5,1,C2
+base,id,5,1,J4
+base,id,10,1,C2
+base,id,10,1,J4
+base,id,15,1,C2
+base,id,15,1,J4
+base,id,20,0,-
+base,paper,0,1,J
+base,paper,2.5,1,C
+base,paper,2.5,1,J
+base,paper,5,1,C
+base,paper,5,1,J
+base,paper,10,1,C
+base,paper,10,1,J
+base,paper,15,1,C
+base,paper,15,1,J
+base,paper,20,0,-
+addY,id,0,2,J4 Y1
+addY,id,2.5,2,C2 J2
+addY,id,2.5,2,C2 Y1
+addY,id,2.5,2,J2 J4
+addY,id,2.5,2,J4 Y1
+addY,id,5,2,C2 J2
+addY,id,5,2,C2 Y1
+addY,id,5,2,J2 J4
+addY,id,5,2,J4 Y1
+addY,id,10,1,C2
+addY,id,10,1,J4
+addY,id,15,1,C2
+addY,id,15,1,J4
+addY,id,20,0,-
+addY,paper,0,2,H J
+addY,paper,0,2,J Y
+addY,paper,2.5,1,J
+addY,paper,5,1,J
+addY,paper,10,1,C
+addY,paper,10,1,J
+addY,paper,15,1,C
+addY,paper,15,1,J
+addY,paper,20,0,-
+five,id,0,2,J4 Y1
+five,id,2.5,2,C2 J2
+five,id,2.5,2,C2 Y1
+five,id,2.5,2,J2 J4
+five,id,2.5,2,J4 Y1
+five,id,5,2,C2 J2
+five,id,5,2,C2 Y1
+five,id,5,2,J2 J4
+five,id,5,2,J4 Y1
+five,id,10,1,C2
+five,id,10,1,J4
+five,id,15,1,C2
+five,id,15,1,J4
+five,id,20,0,-
+five,paper,0,2,H J
+five,paper,0,2,J Y
+five,paper,2.5,1,J
+five,paper,5,1,J
+five,paper,10,1,C
+five,paper,10,1,J
+five,paper,15,1,C
+five,paper,15,1,J
+five,paper,20,0,-
+fusion,id,0,4,F1 F2 J4 Y1
+fusion,id,2.5,4,C2 F1 F2 J2
+fusion,id,2.5,4,C2 F1 F2 Y1
+fusion,id,2.5,4,F1 F2 J2 J4
+fusion,id,2.5,4,F1 F2 J4 Y1
+fusion,id,5,3,F1 J4 Y1
+fusion,id,5,3,H1 J4 Y1
+fusion,id,10,2,C2 Y1
+fusion,id,10,2,J4 Y1
+fusion,id,15,1,C2
+fusion,id,15,1,J4
+fusion,id,20,0,-
+fusion,paper,0,2,H J
+fusion,paper,2.5,2,H J
+fusion,paper,5,2,H J
+fusion,paper,10,2,C H
+fusion,paper,10,2,C Y
+fusion,paper,10,2,H J
+fusion,paper,10,2,J Y
+fusion,paper,15,1,C
+fusion,paper,15,1,J
+fusion,paper,20,0,-
+JY,id,0,1,J2
+JY,id,2.5,1,J2
+JY,id,2.5,1,Y1
+JY,id,5,1,J2
+JY,id,5,1,Y1
+JY,id,10,0,-
+JY,id,15,0,-
+JY,id,20,0,-
+JY,paper,0,1,J
+JY,paper,2.5,1,J
+JY,paper,2.5,1,Y
+JY,paper,5,1,J
+JY,paper,5,1,Y
+JY,paper,10,0,-
+JY,paper,15,0,-
+JY,paper,20,0,-
+JCY,id,0,2,C2 J2
+JCY,id,0,2,J2 J4
+JCY,id,0,2,J4 Y1
+JCY,id,2.5,2,C2 J2
+JCY,id,2.5,2,C2 Y1
+JCY,id,2.5,2,J2 J4
+JCY,id,2.5,2,J4 Y1
+JCY,id,5,2,C2 J2
+JCY,id,5,2,C2 Y1
+JCY,id,5,2,J2 J4
+JCY,id,5,2,J4 Y1
+JCY,id,10,1,C2
+JCY,id,10,1,J4
+JCY,id,15,1,C2
+JCY,id,15,1,J4
+JCY,id,20,0,-
+JCY,paper,0,1,J
+JCY,paper,2.5,1,J
+JCY,paper,5,1,J
+JCY,paper,10,1,C
+JCY,paper,10,1,J
+JCY,paper,15,1,C
+JCY,paper,15,1,J
+JCY,paper,20,0,-
+grid3,id,0,1,C2
+grid3,id,0,1,J4
+grid3,id,2.5,1,C2
+grid3,id,2.5,1,J4
+grid3,id,5,1,C2
+grid3,id,5,1,J4
+grid3,id,10,0,-
+grid3,id,15,0,-
+grid3,id,20,0,-
+grid3,paper,0,1,C
+grid3,paper,0,1,J
+grid3,paper,2.5,1,C
+grid3,paper,2.5,1,J
+grid3,paper,5,1,C
+grid3,paper,5,1,J
+grid3,paper,10,0,-
+grid3,paper,15,0,-
+grid3,paper,20,0,-
+five_no_J,id,0,1,H2
+five_no_J,id,0,1,Y1
+five_no_J,id,2.5,0,-
+five_no_J,id,5,0,-
+five_no_J,id,10,0,-
+five_no_J,id,15,0,-
+five_no_J,id,20,0,-
+five_no_J,paper,0,1,H
+five_no_J,paper,0,1,Y
+five_no_J,paper,2.5,0,-
+five_no_J,paper,5,0,-
+five_no_J,paper,10,0,-
+five_no_J,paper,15,0,-
+five_no_J,paper,20,0,-

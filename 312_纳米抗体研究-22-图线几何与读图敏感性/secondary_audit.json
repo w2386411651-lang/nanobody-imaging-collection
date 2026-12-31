@@ -1,0 +1,64 @@
+{
+  "main_grid_fits": [
+    "FcRn_A",
+    "FcRn_B",
+    "S10_B_Tb",
+    "S10_B_d2",
+    "S10_C_Tb",
+    "S10_C_d2",
+    "BLI_1",
+    "BLI_6",
+    "BLI_7",
+    "BLI_13",
+    "SPR_1",
+    "SPR_5",
+    "SPR_6",
+    "SPR_7",
+    "SPR_13",
+    "ben_C",
+    "c1r_A",
+    "c1r_B",
+    "met_human",
+    "met_LS1"
+  ],
+  "scale_lower": "5105/2048",
+  "swaps": {
+    "210": {
+      "positions": 311,
+      "different": 143,
+      "accepted": 310,
+      "flip": [
+        310
+      ],
+      "boundary": [
+        "324.4090950119727",
+        "324.4093885452051"
+      ]
+    },
+    "150": {
+      "positions": 311,
+      "different": 143,
+      "accepted": 1,
+      "flip": [
+        310
+      ],
+      "boundary": [
+        "324.46809519168943",
+        "324.46838872492185"
+      ]
+    }
+  },
+  "edge": {
+    "checked": 88,
+    "rejected": [
+      "150",
+      "151",
+      "152_pixel"
+    ],
+    "changed": [
+      "1574.00",
+      "1579.00",
+      "2025.00"
+    ]
+  }
+}

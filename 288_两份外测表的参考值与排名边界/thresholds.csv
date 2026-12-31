@@ -1,0 +1,28 @@
+﻿scope,opponent,metric,min_rows,witness_rows,sources,cases,reversed,tied,min_sources,witness_size,witness_sources,fewest_rows_in_bundles
+core45,NanoMelt,r,,,7,128,0,0,,,,
+core45,NanoMelt,mae,,,7,128,0,0,,,,
+core45,NanoMelt,rmse,,,7,128,0,0,,,,
+core45,DeepSTABp,r,,,7,128,0,0,,,,
+core45,DeepSTABp,mae,,,7,128,0,0,,,,
+core45,DeepSTABp,rmse,,,7,128,0,0,,,,
+core45,TEMPRO,r,10,14 16 26 34 35 44 45 46 66 68,7,128,51,0,2,21,10.1016/j.bbagen.2017.06.014 10.1093/protein/gzu001,21
+core45,TEMPRO,mae,28,14 15 16 18 21 22 23 24 26 28 29 34 35 36 38 39 40 43 44 45 46 47 59 64 65 66 67 68,7,128,8,0,4,41,10.1016/j.bbagen.2017.06.014 10.1016/j.btre.2015.01.001 10.1093/protein/gzu001 10.3390/s140610846,41
+core45,TEMPRO,rmse,,,7,128,0,0,,,,
+same51,NanoMelt,r,,,8,256,0,0,,,,
+same51,NanoMelt,mae,,,8,256,0,0,,,,
+same51,NanoMelt,rmse,,,8,256,0,0,,,,
+same51,DeepSTABp,r,,,8,256,0,0,,,,
+same51,DeepSTABp,mae,,,8,256,0,0,,,,
+same51,DeepSTABp,rmse,,,8,256,0,0,,,,
+same51,TEMPRO,r,10,14 16 26 34 35 44 45 46 66 68,8,256,102,0,2,21,10.1016/j.bbagen.2017.06.014 10.1093/protein/gzu001,21
+same51,TEMPRO,mae,28,14 15 16 18 21 22 23 24 26 28 29 34 35 36 38 39 40 43 44 45 46 47 59 64 65 66 67 68,8,256,16,0,4,41,10.1016/j.bbagen.2017.06.014 10.1016/j.btre.2015.01.001 10.1093/protein/gzu001 10.3390/s140610846,41
+same51,TEMPRO,rmse,,,8,256,0,0,,,,
+catalog59,NanoMelt,r,,,11,2048,0,0,,,,
+catalog59,NanoMelt,mae,,,11,2048,0,0,,,,
+catalog59,NanoMelt,rmse,,,11,2048,0,0,,,,
+catalog59,DeepSTABp,r,,,11,2048,0,0,,,,
+catalog59,DeepSTABp,mae,,,11,2048,0,0,,,,
+catalog59,DeepSTABp,rmse,,,11,2048,0,0,,,,
+catalog59,TEMPRO,r,10,14 16 34 35 44 45 46 49 66 68,11,2048,876,0,2,22,10.1016/j.bbagen.2017.06.014 10.1093/protein/gzu001,22
+catalog59,TEMPRO,mae,25,13 14 15 16 18 21 23 24 26 28 29 34 35 36 38 40 43 44 45 46 47 49 65 66 68,11,2048,136,0,4,42,10.1016/j.bbagen.2017.06.014 10.1016/j.btre.2015.01.001 10.1093/protein/gzu001 10.3390/s140610846,42
+catalog59,TEMPRO,rmse,,,11,2048,0,0,,,,

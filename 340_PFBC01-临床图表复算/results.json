@@ -1,0 +1,1305 @@
+{
+  "accuracy": {
+    "ordered_as": "TP,FN,TN,FP",
+    "diagnostic": [
+      [
+        31,
+        1,
+        15,
+        6
+      ],
+      [
+        22,
+        4,
+        9,
+        6
+      ]
+    ],
+    "response": [
+      [
+        11,
+        6,
+        8,
+        0
+      ],
+      [
+        4,
+        6,
+        3,
+        2
+      ]
+    ],
+    "decisions": {
+      "total": 50,
+      "changed": 15
+    },
+    "nested_response_gain": [
+      2,
+      8
+    ],
+    "subsets": {
+      "ref_positive": [
+        25,
+        26
+      ],
+      "correct": [
+        2,
+        10
+      ],
+      "sensitivity": [
+        "2/25",
+        "4/25"
+      ],
+      "specificity": [
+        "-1/14",
+        "3/7"
+      ],
+      "pfbc_only_correct": [
+        2,
+        10
+      ],
+      "fdg_only_correct": [
+        0,
+        7
+      ],
+      "mcnemar_twosided": [
+        "1/512",
+        "26333/32768"
+      ]
+    }
+  },
+  "readers": {
+    "rows": {
+      "Diagnosis": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 10,
+            "majority": 37,
+            "kappa": 0.714234364,
+            "positive_agreement": "97/107",
+            "negative_agreement": "21/26"
+          },
+          {
+            "n": 41,
+            "split": 11,
+            "majority": 28,
+            "kappa": 0.581114551,
+            "positive_agreement": "74/85",
+            "negative_agreement": "27/38"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            5,
+            8,
+            7
+          ],
+          [
+            11,
+            5,
+            6
+          ]
+        ],
+        "gap40": [
+          -11,
+          0
+        ]
+      },
+      "Skull": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 10,
+            "majority": 13,
+            "kappa": 0.647762517,
+            "positive_agreement": "27/37",
+            "negative_agreement": "56/61"
+          },
+          {
+            "n": 41,
+            "split": 14,
+            "majority": 7,
+            "kappa": 0.368305209,
+            "positive_agreement": "15/29",
+            "negative_agreement": "40/47"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            2,
+            9,
+            9
+          ],
+          [
+            12,
+            13,
+            3
+          ]
+        ],
+        "gap40": [
+          -14,
+          -3
+        ]
+      },
+      "Rib": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 13,
+            "majority": 34,
+            "kappa": 0.652020202,
+            "positive_agreement": "86/99",
+            "negative_agreement": "47/60"
+          },
+          {
+            "n": 41,
+            "split": 19,
+            "majority": 22,
+            "kappa": 0.359726027,
+            "positive_agreement": "54/73",
+            "negative_agreement": "31/50"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            8,
+            10,
+            8
+          ],
+          [
+            15,
+            14,
+            9
+          ]
+        ],
+        "gap40": [
+          -19,
+          -5
+        ]
+      },
+      "Sternum": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 11,
+            "majority": 31,
+            "kappa": 0.718357488,
+            "positive_agreement": "79/90",
+            "negative_agreement": "58/69"
+          },
+          {
+            "n": 41,
+            "split": 18,
+            "majority": 15,
+            "kappa": 0.413665254,
+            "positive_agreement": "41/59",
+            "negative_agreement": "23/32"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            3,
+            9,
+            10
+          ],
+          [
+            15,
+            15,
+            6
+          ]
+        ],
+        "gap40": [
+          -18,
+          -6
+        ]
+      },
+      "Scapula": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 6,
+            "majority": 33,
+            "kappa": 0.843092105,
+            "positive_agreement": "89/95",
+            "negative_agreement": "29/32"
+          },
+          {
+            "n": 41,
+            "split": 15,
+            "majority": 21,
+            "kappa": 0.511904762,
+            "positive_agreement": "3/4",
+            "negative_agreement": "16/21"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            3,
+            6,
+            3
+          ],
+          [
+            13,
+            9,
+            8
+          ]
+        ],
+        "gap40": [
+          -15,
+          -8
+        ]
+      },
+      "Spine": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 11,
+            "majority": 37,
+            "kappa": 0.667743161,
+            "positive_agreement": "101/112",
+            "negative_agreement": "36/47"
+          },
+          {
+            "n": 41,
+            "split": 18,
+            "majority": 28,
+            "kappa": 0.341463415,
+            "positive_agreement": "32/41",
+            "negative_agreement": "23/41"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            3,
+            11,
+            8
+          ],
+          [
+            14,
+            10,
+            12
+          ]
+        ],
+        "gap40": [
+          -18,
+          -6
+        ]
+      },
+      "Humeral_head": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 20,
+            "majority": 9,
+            "kappa": 0.362469928,
+            "positive_agreement": "23/43",
+            "negative_agreement": "24/29"
+          },
+          {
+            "n": 41,
+            "split": 9,
+            "majority": 3,
+            "kappa": 0.27457405,
+            "positive_agreement": "5/14",
+            "negative_agreement": "100/109"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            18,
+            19,
+            3
+          ],
+          [
+            5,
+            8,
+            5
+          ]
+        ],
+        "gap40": [
+          -2,
+          12
+        ]
+      },
+      "Humeral_body": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 15,
+            "majority": 18,
+            "kappa": 0.589783282,
+            "positive_agreement": "14/19",
+            "negative_agreement": "29/34"
+          },
+          {
+            "n": 41,
+            "split": 11,
+            "majority": 10,
+            "kappa": 0.525596073,
+            "positive_agreement": "20/31",
+            "negative_agreement": "81/92"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            12,
+            11,
+            7
+          ],
+          [
+            7,
+            8,
+            7
+          ]
+        ],
+        "gap40": [
+          -9,
+          5
+        ]
+      },
+      "Humerus": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 13,
+            "majority": 23,
+            "kappa": 0.668218299,
+            "positive_agreement": "57/70",
+            "negative_agreement": "76/89"
+          },
+          {
+            "n": 41,
+            "split": 14,
+            "majority": 12,
+            "kappa": 0.466873065,
+            "positive_agreement": "12/19",
+            "negative_agreement": "71/85"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            8,
+            11,
+            7
+          ],
+          [
+            11,
+            10,
+            7
+          ]
+        ],
+        "gap40": [
+          -14,
+          0
+        ]
+      },
+      "Femoral_head": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 28,
+            "majority": 10,
+            "kappa": 0.143516737,
+            "positive_agreement": "9/23",
+            "negative_agreement": "85/113"
+          },
+          {
+            "n": 41,
+            "split": 8,
+            "majority": 5,
+            "kappa": 0.502024291,
+            "positive_agreement": "11/19",
+            "negative_agreement": "12/13"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            24,
+            26,
+            6
+          ],
+          [
+            7,
+            7,
+            2
+          ]
+        ],
+        "gap40": [
+          7,
+          21
+        ]
+      },
+      "Femoral_body": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 14,
+            "majority": 24,
+            "kappa": 0.640271493,
+            "positive_agreement": "27/34",
+            "negative_agreement": "11/13"
+          },
+          {
+            "n": 41,
+            "split": 18,
+            "majority": 17,
+            "kappa": 0.403234501,
+            "positive_agreement": "35/53",
+            "negative_agreement": "26/35"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            13,
+            9,
+            6
+          ],
+          [
+            12,
+            11,
+            13
+          ]
+        ],
+        "gap40": [
+          -17,
+          -3
+        ]
+      },
+      "Femur": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 10,
+            "majority": 30,
+            "kappa": 0.746734629,
+            "positive_agreement": "38/43",
+            "negative_agreement": "63/73"
+          },
+          {
+            "n": 41,
+            "split": 19,
+            "majority": 18,
+            "kappa": 0.37513369,
+            "positive_agreement": "36/55",
+            "negative_agreement": "49/68"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            3,
+            10,
+            7
+          ],
+          [
+            14,
+            12,
+            12
+          ]
+        ],
+        "gap40": [
+          -19,
+          -8
+        ]
+      },
+      "Pelvis": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 15,
+            "majority": 37,
+            "kappa": 0.546922492,
+            "positive_agreement": "97/112",
+            "negative_agreement": "32/47"
+          },
+          {
+            "n": 41,
+            "split": 16,
+            "majority": 24,
+            "kappa": 0.439316239,
+            "positive_agreement": "31/39",
+            "negative_agreement": "29/45"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            6,
+            13,
+            11
+          ],
+          [
+            14,
+            12,
+            6
+          ]
+        ],
+        "gap40": [
+          -14,
+          0
+        ]
+      },
+      "EMD": {
+        "raw": [
+          {
+            "n": 53,
+            "split": 1,
+            "majority": 5,
+            "kappa": 0.921674877,
+            "positive_agreement": "13/14",
+            "negative_agreement": "144/145"
+          },
+          {
+            "n": 41,
+            "split": 3,
+            "majority": 4,
+            "kappa": 0.640350877,
+            "positive_agreement": "2/3",
+            "negative_agreement": "37/38"
+          }
+        ],
+        "pairwise_12_13_23": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "gap40": [
+          -3,
+          -1
+        ]
+      }
+    },
+    "bones": {
+      "Femur": {
+        "any_local_split": {
+          "total": [
+            30,
+            19
+          ],
+          "histogram": [
+            {
+              "0": 23,
+              "1": 30
+            },
+            {
+              "0": 22,
+              "1": 19
+            }
+          ],
+          "gap40": [
+            -2,
+            12
+          ],
+          "fewer_per_block": [
+            0,
+            19
+          ],
+          "more_per_block": [
+            0,
+            22
+          ]
+        },
+        "hidden": {
+          "total": [
+            20,
+            0
+          ],
+          "histogram": [
+            {
+              "0": 33,
+              "1": 20
+            },
+            {
+              "0": 41
+            }
+          ],
+          "gap40": [
+            7,
+            20
+          ],
+          "fewer_per_block": [
+            0,
+            0
+          ],
+          "more_per_block": [
+            7,
+            20
+          ]
+        },
+        "no_common_positive_part": {
+          "total": [
+            6,
+            0
+          ],
+          "histogram": [
+            {
+              "0": 47,
+              "1": 6
+            },
+            {
+              "0": 41
+            }
+          ],
+          "gap40": [
+            0,
+            6
+          ],
+          "fewer_per_block": [
+            0,
+            0
+          ],
+          "more_per_block": [
+            0,
+            6
+          ]
+        },
+        "unanimous_positive": {
+          "total": [
+            23,
+            9
+          ],
+          "histogram": [
+            {
+              "0": 30,
+              "1": 23
+            },
+            {
+              "0": 32,
+              "1": 9
+            }
+          ],
+          "gap40": [
+            1,
+            15
+          ],
+          "fewer_per_block": [
+            0,
+            9
+          ],
+          "more_per_block": [
+            1,
+            23
+          ]
+        }
+      },
+      "Humerus": {
+        "any_local_split": {
+          "total": [
+            23,
+            17
+          ],
+          "histogram": [
+            {
+              "0": 30,
+              "1": 23
+            },
+            {
+              "0": 24,
+              "1": 17
+            }
+          ],
+          "gap40": [
+            -7,
+            7
+          ],
+          "fewer_per_block": [
+            0,
+            17
+          ],
+          "more_per_block": [
+            0,
+            23
+          ]
+        },
+        "hidden": {
+          "total": [
+            10,
+            3
+          ],
+          "histogram": [
+            {
+              "0": 43,
+              "1": 10
+            },
+            {
+              "0": 38,
+              "1": 3
+            }
+          ],
+          "gap40": [
+            -3,
+            8
+          ],
+          "fewer_per_block": [
+            0,
+            3
+          ],
+          "more_per_block": [
+            0,
+            10
+          ]
+        },
+        "no_common_positive_part": {
+          "total": [
+            3,
+            1
+          ],
+          "histogram": [
+            {
+              "0": 50,
+              "1": 3
+            },
+            {
+              "0": 40,
+              "1": 1
+            }
+          ],
+          "gap40": [
+            -1,
+            3
+          ],
+          "fewer_per_block": [
+            0,
+            1
+          ],
+          "more_per_block": [
+            0,
+            3
+          ]
+        },
+        "unanimous_positive": {
+          "total": [
+            17,
+            6
+          ],
+          "histogram": [
+            {
+              "0": 36,
+              "1": 17
+            },
+            {
+              "0": 35,
+              "1": 6
+            }
+          ],
+          "gap40": [
+            -2,
+            12
+          ],
+          "fewer_per_block": [
+            0,
+            6
+          ],
+          "more_per_block": [
+            0,
+            17
+          ]
+        }
+      }
+    },
+    "nine": {
+      "total": [
+        90,
+        136
+      ],
+      "histogram": [
+        {
+          "0": 15,
+          "1": 14,
+          "2": 12,
+          "3": 5,
+          "4": 4,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        },
+        {
+          "0": 6,
+          "1": 9,
+          "2": 5,
+          "3": 1,
+          "4": 6,
+          "5": 4,
+          "6": 3,
+          "7": 5,
+          "8": 1,
+          "9": 1
+        }
+      ],
+      "gap40": [
+        -100,
+        -37
+      ],
+      "fewer_per_block": [
+        12,
+        35
+      ],
+      "more_per_block": [
+        0,
+        24
+      ]
+    },
+    "eleven": {
+      "total": [
+        144,
+        149
+      ],
+      "histogram": [
+        {
+          "0": 8,
+          "1": 8,
+          "2": 10,
+          "3": 13,
+          "4": 7,
+          "5": 2,
+          "6": 2,
+          "8": 1,
+          "9": 1,
+          "10": 1
+        },
+        {
+          "0": 5,
+          "1": 9,
+          "2": 5,
+          "3": 2,
+          "4": 4,
+          "5": 5,
+          "6": 4,
+          "7": 3,
+          "8": 1,
+          "9": 1,
+          "10": 1,
+          "11": 1
+        }
+      ],
+      "gap40": [
+        -78,
+        1
+      ],
+      "fewer_per_block": [
+        8,
+        35
+      ],
+      "more_per_block": [
+        0,
+        28
+      ]
+    },
+    "whole_not_any": [
+      14,
+      5
+    ]
+  },
+  "scales": {
+    "68Ga-BCMA": {
+      "totals": {
+        "4 Control": {
+          "n": 21,
+          "sum_units": [
+            131160,
+            142390,
+            118290,
+            391840
+          ],
+          "scale": 1
+        },
+        "4 sMM": {
+          "n": 4,
+          "sum_units": [
+            34690,
+            42620,
+            30490,
+            107800
+          ],
+          "scale": 1
+        },
+        "4 PCL": {
+          "n": 2,
+          "sum_units": [
+            19990,
+            24170,
+            20390,
+            64550
+          ],
+          "scale": 1
+        },
+        "4 MM": {
+          "n": 18,
+          "sum_units": [
+            207140,
+            251030,
+            207530,
+            665700
+          ],
+          "scale": 1
+        },
+        "5 MM": {
+          "n": 18,
+          "sum_units": [
+            207140,
+            251030,
+            207530,
+            332850
+          ],
+          "scale": 2
+        },
+        "5 CR": {
+          "n": 17,
+          "sum_units": [
+            100160,
+            106000,
+            91390,
+            148775
+          ],
+          "scale": 2
+        },
+        "5 PR": {
+          "n": 8,
+          "sum_units": [
+            75260,
+            85180,
+            76190,
+            118315
+          ],
+          "scale": 2
+        }
+      },
+      "counts_3D_pelvis_total": [
+        25,
+        25,
+        0
+      ],
+      "counts_5J_total_twice_total": [
+        43,
+        0,
+        43
+      ],
+      "counts_6E_total": [
+        47,
+        47
+      ]
+    },
+    "18F-FDG": {
+      "totals": {
+        "4 Control": {
+          "n": 14,
+          "sum_units": [
+            165350,
+            200640,
+            156480,
+            522470
+          ],
+          "scale": 1
+        },
+        "4 sMM": {
+          "n": 4,
+          "sum_units": [
+            40350,
+            50070,
+            37440,
+            127860
+          ],
+          "scale": 1
+        },
+        "4 PCL": {
+          "n": 1,
+          "sum_units": [
+            13270,
+            16490,
+            15610,
+            45370
+          ],
+          "scale": 1
+        },
+        "4 MM": {
+          "n": 17,
+          "sum_units": [
+            225810,
+            276490,
+            237110,
+            739410
+          ],
+          "scale": 1
+        },
+        "5 MM": {
+          "n": 17,
+          "sum_units": [
+            225810,
+            276490,
+            237110,
+            369705
+          ],
+          "scale": 2
+        },
+        "5 CR": {
+          "n": 10,
+          "sum_units": [
+            121420,
+            146830,
+            119250,
+            193750
+          ],
+          "scale": 2
+        },
+        "5 PR": {
+          "n": 5,
+          "sum_units": [
+            73610,
+            82370,
+            69640,
+            112810
+          ],
+          "scale": 2
+        }
+      },
+      "counts_3D_pelvis_total": [
+        23,
+        23,
+        0
+      ],
+      "counts_5J_total_twice_total": [
+        32,
+        0,
+        32
+      ],
+      "counts_6E_total": [
+        38,
+        38
+      ]
+    }
+  },
+  "figure6": {
+    "6A 68Ga-BCMA": {
+      "n": 47,
+      "figure": "0.325",
+      "pearson": 0.32456279,
+      "spearman": 0.44162582
+    },
+    "6A 18F-FDG": {
+      "n": 35,
+      "figure": "0.136",
+      "pearson": 0.13599326,
+      "spearman": 0.02518543
+    },
+    "6B 68Ga-BCMA": {
+      "n": 51,
+      "figure": "0.34",
+      "pearson": 0.33998009,
+      "spearman": 0.45455957
+    },
+    "6B 18F-FDG": {
+      "n": 39,
+      "figure": "-0.035",
+      "pearson": -0.03517322,
+      "spearman": -0.34727589
+    },
+    "6C 68Ga-BCMA": {
+      "n": 51,
+      "figure": "0.437",
+      "pearson": 0.43663915,
+      "spearman": 0.56164246
+    },
+    "6C 18F-FDG": {
+      "n": 39,
+      "figure": "0.257",
+      "pearson": 0.25724576,
+      "spearman": 0.01570576
+    },
+    "6D 68Ga-BCMA": {
+      "n": 21,
+      "figure": "0.433",
+      "pearson": 0.43319109,
+      "spearman": 0.52289707
+    },
+    "6D 18F-FDG": {
+      "n": 14,
+      "figure": "0.352",
+      "pearson": 0.35191686,
+      "spearman": 0.44664493
+    },
+    "6E 68Ga-BCMA": {
+      "n": 47,
+      "figure": "0.682",
+      "pearson": 0.68154062,
+      "spearman": 0.67098399
+    },
+    "6E 18F-FDG": {
+      "n": 38,
+      "figure": "0.37",
+      "pearson": 0.36956227,
+      "spearman": 0.3197333
+    },
+    "6F 68Ga-BCMA": {
+      "n": 53,
+      "figure": "0.343",
+      "pearson": 0.34286656,
+      "spearman": 0.21956136
+    },
+    "6F 18F-FDG": {
+      "n": 41,
+      "figure": "0.357",
+      "pearson": 0.35731114,
+      "spearman": 0.31149826
+    }
+  },
+  "original": [
+    [
+      774,
+      1022
+    ],
+    [
+      415,
+      673
+    ]
+  ],
+  "matched_38": {
+    "selections": 2100,
+    "pairs": 673,
+    "PFBC01": [
+      480,
+      557
+    ],
+    "FDG": 415,
+    "pearson": [
+      0.63929981,
+      0.74797785
+    ],
+    "spearman": [
+      0.57530057,
+      0.80531111
+    ],
+    "leave_one_count": 205800,
+    "leave_one_gap": [
+      43,
+      148
+    ],
+    "leave_one_rate": [
+      "43/639",
+      "148/639"
+    ]
+  },
+  "unrestricted": [
+    {
+      "n": 38,
+      "p_min": [
+        437,
+        663
+      ],
+      "f_max": [
+        415,
+        673
+      ],
+      "gap": "18956/446199",
+      "search_nodes": [
+        1725,
+        1
+      ]
+    },
+    {
+      "n": 37,
+      "p_min": [
+        406,
+        628
+      ],
+      "f_max": [
+        407,
+        639
+      ],
+      "gap": "1919/200646",
+      "search_nodes": [
+        2420,
+        1
+      ]
+    },
+    {
+      "n": 36,
+      "p_min": [
+        375,
+        593
+      ],
+      "f_max": [
+        397,
+        605
+      ],
+      "gap": "-8546/358765",
+      "search_nodes": [
+        4345,
+        14
+      ]
+    }
+  ],
+  "matched": [
+    {
+      "n": 38,
+      "histograms": 1,
+      "refined": 1,
+      "worst_gap_pairs": 65,
+      "example_counts_p_f_pairs": [
+        480,
+        415,
+        673
+      ]
+    },
+    {
+      "n": 37,
+      "histograms": 19,
+      "refined": 19,
+      "worst_gap_pairs": 43,
+      "example_counts_p_f_pairs": [
+        450,
+        407,
+        639
+      ]
+    },
+    {
+      "n": 36,
+      "histograms": 182,
+      "refined": 176,
+      "worst_gap_pairs": 29,
+      "example_counts_p_f_pairs": [
+        421,
+        392,
+        606
+      ]
+    },
+    {
+      "n": 35,
+      "histograms": 1172,
+      "refined": 1125,
+      "worst_gap_pairs": 17,
+      "example_counts_p_f_pairs": [
+        399,
+        382,
+        573
+      ]
+    },
+    {
+      "n": 34,
+      "histograms": 5707,
+      "refined": 5491,
+      "worst_gap_pairs": 5,
+      "example_counts_p_f_pairs": [
+        377,
+        372,
+        541
+      ]
+    },
+    {
+      "n": 33,
+      "histograms": 22408,
+      "refined": 21773,
+      "worst_gap_pairs": -6,
+      "example_counts_p_f_pairs": [
+        354,
+        360,
+        509
+      ]
+    }
+  ]
+}

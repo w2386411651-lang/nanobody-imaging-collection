@@ -1,0 +1,5 @@
+method,n,F_min,F_max,reverse_F_min,reverse_F_max,indirect_min,indirect_max,strengthened_min,strengthened_max,direct_min,direct_max
+standard,19,44,180,18,166,0,149,9,149,10,142
+standard_only,18,40,162,6,152,0,133,3,133,3,130
+merged,25,66,312,18,302,0,267,9,267,10,257
+merged_alt,25,66,312,18,302,0,267,9,267,10,257

@@ -1,0 +1,3 @@
+panel,table_n,caption_n,printed_z,printed_error,gm_matches,sd_matches,rounding_overlap
+E,6,4,2.9E-9,0.83E-9,0,1,0
+H,5,3,0.030E-9,0.019E-9,1,1,1

@@ -1,0 +1,25 @@
+{
+ "full": true,
+ "python": "3.12.14",
+ "outputs": {
+  "alt_null.json": "0d7bf395c34303b6203fba97972b9a43ae6dfb7aaf93e1679d0a46e8236c9afc",
+  "alternate_sharp.json": "14bebe65981ac271fc151581ce7870e3ecf75f87f5d1aa90825e674aede0d432",
+  "calibration.csv": "485f31ae53d1710412ac7dde0d71ade397eb140965d2dc5ce5e18324c064d3c7",
+  "comparison.csv": "db967aeb3cede8a827b9a4ed78cdff1a8969aa9fc1eeedbe6e7333cbc15ce336",
+  "controls.csv": "a440b10051d6b6795e0bc90ac809db9deb195d22a5f3711a0126c6f54f7111e2",
+  "cover.json": "fcac5120307e46732fe00aead3991b5d1b81896cea9c35f2f8d484acb46d258d",
+  "crosscheck.json": "e1c7e29437927f3a2c0f50f5b94b239ac08379718290c816b1fc0fd863d8e728",
+  "dashboard.json": "2ccce51ab8521309808348110a4d5543fcc0b0bea24eb5a82bc43440df83f0c9",
+  "difference.csv": "a08f0b8ed2203ae7c74fbe5487b048c2299b1e787fa3eccf301e1a08efa68408",
+  "marks.json": "96875622680dd9b68b588593c233c8f7219234b68252538e8e15166d3f9f526d",
+  "profile.csv": "dcb9b2379653c859bbdbcc0b85dbdcadf7a9288b9e9166268435f1a1c93ade7a",
+  "sharp.json": "4a7d3bdc9a3a36ba7d13e538c25d582ab4de0f3500fb247ca49263acb412d706",
+  "source/coordinates.json": "70cb739aa95bcb1c8a02ae8df8bf2f1d9b7738759b2d16116ed1ed664adfa63f",
+  "source/imaging.json": "1e704cdd2b9721c13d83324ab384d2597a559207536af5ef3608950113957f75",
+  "source/values.json": "a0731c62a6e8734ed81aab07b07aa68ea4e094af7c1e4f5b020f70de78ea9fbe",
+  "summary.csv": "9154df1eb2579bd503dfe09fdabc78c98fa8087e15eeca0ea140dbae9a9c0505",
+  "t4sharp.json": "c9a47afe39ff7511a223edefc1d1eb146033419427c866fbb26f6b6c3730ebf0",
+  "t8.json": "221e205c787a84e98312b104f1bd23713d6f6f6bdfcd3c9b684f1e843c2df4c2",
+  "thresholds.json": "db4f0b528eb9f549952262b2353447cb7749d7f1a082dde345f692a01c61849b"
+ }
+}

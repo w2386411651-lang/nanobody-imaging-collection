@@ -1,0 +1,1103 @@
+{
+  "chart_checks": {
+    "axes": {
+      "3a": {
+        "-20": {
+          "0": [
+            11,
+            11
+          ],
+          "2": [
+            11,
+            11
+          ],
+          "5": [
+            10,
+            11
+          ]
+        },
+        "-25": {
+          "0": [
+            10,
+            10
+          ],
+          "2": [
+            9,
+            10
+          ],
+          "5": [
+            8,
+            11
+          ]
+        }
+      },
+      "3b": {
+        "-20": {
+          "0": [
+            8,
+            8
+          ],
+          "2": [
+            8,
+            8
+          ],
+          "5": [
+            7,
+            8
+          ]
+        },
+        "-25": {
+          "0": [
+            7,
+            7
+          ],
+          "2": [
+            6,
+            8
+          ],
+          "5": [
+            6,
+            8
+          ]
+        }
+      },
+      "S2b": {
+        "-20": {
+          "0": [
+            8,
+            8
+          ],
+          "2": [
+            8,
+            8
+          ],
+          "5": [
+            8,
+            8
+          ]
+        },
+        "-25": {
+          "0": [
+            8,
+            8
+          ],
+          "2": [
+            6,
+            8
+          ],
+          "5": [
+            6,
+            8
+          ]
+        }
+      }
+    },
+    "boxes": {
+      "1": {
+        "imaging": [
+          25,
+          4,
+          1
+        ],
+        "outer_credit_delta": [
+          1,
+          8
+        ],
+        "tps": [
+          18,
+          6,
+          6
+        ]
+      },
+      "2": {
+        "imaging": [
+          25,
+          4,
+          1
+        ],
+        "outer_credit_delta": [
+          1,
+          8
+        ],
+        "tps": [
+          18,
+          6,
+          6
+        ]
+      },
+      "3": {
+        "imaging": [
+          25,
+          4,
+          1
+        ],
+        "outer_credit_delta": [
+          1,
+          12
+        ],
+        "tps": [
+          14,
+          6,
+          10
+        ]
+      },
+      "4": {
+        "imaging": [
+          25,
+          4,
+          1
+        ],
+        "outer_credit_delta": [
+          1,
+          12
+        ],
+        "tps": [
+          14,
+          6,
+          10
+        ]
+      },
+      "5": {
+        "imaging": [
+          25,
+          4,
+          1
+        ],
+        "outer_credit_delta": [
+          1,
+          12
+        ],
+        "tps": [
+          14,
+          6,
+          10
+        ]
+      },
+      "6": {
+        "imaging": [
+          24,
+          4,
+          2
+        ],
+        "outer_credit_delta": [
+          0,
+          12
+        ],
+        "tps": [
+          14,
+          6,
+          10
+        ]
+      },
+      "8": {
+        "imaging": [
+          23,
+          4,
+          3
+        ],
+        "outer_credit_delta": [
+          -1,
+          12
+        ],
+        "tps": [
+          14,
+          6,
+          10
+        ]
+      }
+    },
+    "ranks": {
+      "3b": {
+        "pairs": 78,
+        "r": -0.72602,
+        "tests": [
+          {
+            "credit": [
+              "113/2",
+              "113/2"
+            ],
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "credit": [
+              "53",
+              "63"
+            ],
+            "dx": 0.01,
+            "dy": 2
+          },
+          {
+            "credit": [
+              "49",
+              "65"
+            ],
+            "dx": 0.05,
+            "dy": 5
+          }
+        ]
+      },
+      "S2b": {
+        "pairs": 78,
+        "r": -0.46389,
+        "tests": [
+          {
+            "credit": [
+              "93/2",
+              "93/2"
+            ],
+            "dx": 0,
+            "dy": 0
+          },
+          {
+            "credit": [
+              "91/2",
+              "109/2"
+            ],
+            "dx": 0,
+            "dy": 2
+          },
+          {
+            "credit": [
+              "85/2",
+              "111/2"
+            ],
+            "dx": 0,
+            "dy": 5
+          }
+        ]
+      }
+    },
+    "waterfall_nominal_arms": {
+      "combo_N": 2,
+      "combo_R": 6,
+      "mono_N": 1,
+      "mono_R": 4
+    }
+  },
+  "composite": {
+    "complete_tps_auc": "14/25",
+    "extra_credit_to_tie": [
+      "2",
+      "3",
+      "5/2"
+    ],
+    "possible_difference": [
+      "-3/50",
+      "9/25"
+    ],
+    "possible_image_auc": [
+      "1/2",
+      "23/25"
+    ]
+  },
+  "imaging": {
+    "-1": {
+      "counts": {
+        "R_combo_N_mono": {
+          "auc": "5/6",
+          "credit": "5",
+          "pairs": 6
+        },
+        "R_mono_N_combo": {
+          "auc": "1",
+          "credit": "8",
+          "pairs": 8
+        },
+        "combo": {
+          "auc": "2/3",
+          "credit": "8",
+          "pairs": 12
+        },
+        "cross": {
+          "auc": "13/14",
+          "credit": "13",
+          "pairs": 14
+        },
+        "drop_only_mono_N": {
+          "auc": "4/5",
+          "credit": "16",
+          "pairs": 20
+        },
+        "mono": {
+          "auc": "1",
+          "credit": "4",
+          "pairs": 4
+        },
+        "pooled": {
+          "auc": "5/6",
+          "credit": "25",
+          "pairs": 30
+        },
+        "within": {
+          "auc": "3/4",
+          "credit": "12",
+          "pairs": 16
+        }
+      },
+      "cross_share": "1",
+      "delete_controls": {
+        "fixed_arm_delta": [
+          "-1/20",
+          "7/40",
+          "11/40"
+        ],
+        "unrestricted_worst_deletion_counts": {
+          "-1/20": 4,
+          "1/20": 2
+        }
+      },
+      "delta": {
+        "R_combo_N_mono": {
+          "auc": "2/3",
+          "credit": "4"
+        },
+        "R_mono_N_combo": {
+          "auc": "0",
+          "credit": "0"
+        },
+        "combo": {
+          "auc": "-1/12",
+          "credit": "-1"
+        },
+        "cross": {
+          "auc": "2/7",
+          "credit": "4"
+        },
+        "drop_only_mono_N": {
+          "auc": "-1/20",
+          "credit": "-1"
+        },
+        "mono": {
+          "auc": "1/4",
+          "credit": "1"
+        },
+        "pooled": {
+          "auc": "2/15",
+          "credit": "4"
+        },
+        "within": {
+          "auc": "0",
+          "credit": "0"
+        }
+      },
+      "hypothetical_tps_tie_breaking": {
+        "cross": [
+          "2/7",
+          "2/7"
+        ],
+        "drop_only_mono_N": [
+          "-1/5",
+          "1/10"
+        ],
+        "pooled": [
+          "1/30",
+          "7/30"
+        ],
+        "within": [
+          "-3/16",
+          "3/16"
+        ]
+      },
+      "label_tail": [
+        16,
+        286
+      ],
+      "operating": {
+        "max_responders_at_most_fp": [
+          7,
+          9,
+          9,
+          10
+        ],
+        "top_k_responders": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ]
+      },
+      "paired": {
+        "delete_any_nonresponder": [
+          "-1/20",
+          "11/40"
+        ],
+        "delete_any_responder": [
+          "2/27",
+          "7/27"
+        ],
+        "distinct_rank_tables": 12,
+        "p_negative": [
+          "58250941943/270000000000",
+          "69203336657/270000000000"
+        ],
+        "p_nonpositive": [
+          "14231397109/54000000000",
+          "20337153569/67500000000"
+        ],
+        "samples_per_table": 270000000000
+      }
+    },
+    "0": {
+      "counts": {
+        "R_combo_N_mono": {
+          "auc": "5/6",
+          "credit": "5",
+          "pairs": 6
+        },
+        "R_mono_N_combo": {
+          "auc": "1",
+          "credit": "8",
+          "pairs": 8
+        },
+        "combo": {
+          "auc": "17/24",
+          "credit": "17/2",
+          "pairs": 12
+        },
+        "cross": {
+          "auc": "13/14",
+          "credit": "13",
+          "pairs": 14
+        },
+        "drop_only_mono_N": {
+          "auc": "33/40",
+          "credit": "33/2",
+          "pairs": 20
+        },
+        "mono": {
+          "auc": "1",
+          "credit": "4",
+          "pairs": 4
+        },
+        "pooled": {
+          "auc": "17/20",
+          "credit": "51/2",
+          "pairs": 30
+        },
+        "within": {
+          "auc": "25/32",
+          "credit": "25/2",
+          "pairs": 16
+        }
+      },
+      "cross_share": "8/9",
+      "delete_controls": {
+        "fixed_arm_delta": [
+          "-1/40",
+          "1/5",
+          "11/40"
+        ],
+        "unrestricted_worst_deletion_counts": {
+          "-1/40": 4,
+          "1/20": 2
+        }
+      },
+      "delta": {
+        "R_combo_N_mono": {
+          "auc": "2/3",
+          "credit": "4"
+        },
+        "R_mono_N_combo": {
+          "auc": "0",
+          "credit": "0"
+        },
+        "combo": {
+          "auc": "-1/24",
+          "credit": "-1/2"
+        },
+        "cross": {
+          "auc": "2/7",
+          "credit": "4"
+        },
+        "drop_only_mono_N": {
+          "auc": "-1/40",
+          "credit": "-1/2"
+        },
+        "mono": {
+          "auc": "1/4",
+          "credit": "1"
+        },
+        "pooled": {
+          "auc": "3/20",
+          "credit": "9/2"
+        },
+        "within": {
+          "auc": "1/32",
+          "credit": "1/2"
+        }
+      },
+      "hypothetical_tps_tie_breaking": {
+        "cross": [
+          "2/7",
+          "2/7"
+        ],
+        "drop_only_mono_N": [
+          "-7/40",
+          "1/8"
+        ],
+        "pooled": [
+          "1/20",
+          "1/4"
+        ],
+        "within": [
+          "-5/32",
+          "7/32"
+        ]
+      },
+      "label_tail": [
+        13,
+        286
+      ],
+      "operating": {
+        "max_responders_at_most_fp": [
+          7,
+          9,
+          9,
+          10
+        ],
+        "top_k_responders": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ]
+      },
+      "paired": {
+        "delete_any_nonresponder": [
+          "-1/40",
+          "11/40"
+        ],
+        "delete_any_responder": [
+          "5/54",
+          "5/18"
+        ],
+        "distinct_rank_tables": 19,
+        "p_negative": [
+          "7975713103/45000000000",
+          "30631798621/135000000000"
+        ],
+        "p_nonpositive": [
+          "3365311637/15000000000",
+          "2982919157/11250000000"
+        ],
+        "samples_per_table": 270000000000
+      }
+    },
+    "1": {
+      "counts": {
+        "R_combo_N_mono": {
+          "auc": "5/6",
+          "credit": "5",
+          "pairs": 6
+        },
+        "R_mono_N_combo": {
+          "auc": "1",
+          "credit": "8",
+          "pairs": 8
+        },
+        "combo": {
+          "auc": "3/4",
+          "credit": "9",
+          "pairs": 12
+        },
+        "cross": {
+          "auc": "13/14",
+          "credit": "13",
+          "pairs": 14
+        },
+        "drop_only_mono_N": {
+          "auc": "17/20",
+          "credit": "17",
+          "pairs": 20
+        },
+        "mono": {
+          "auc": "1",
+          "credit": "4",
+          "pairs": 4
+        },
+        "pooled": {
+          "auc": "13/15",
+          "credit": "26",
+          "pairs": 30
+        },
+        "within": {
+          "auc": "13/16",
+          "credit": "13",
+          "pairs": 16
+        }
+      },
+      "cross_share": "4/5",
+      "delete_controls": {
+        "fixed_arm_delta": [
+          "0",
+          "9/40",
+          "11/40"
+        ],
+        "unrestricted_worst_deletion_counts": {
+          "0": 4,
+          "1/20": 2
+        }
+      },
+      "delta": {
+        "R_combo_N_mono": {
+          "auc": "2/3",
+          "credit": "4"
+        },
+        "R_mono_N_combo": {
+          "auc": "0",
+          "credit": "0"
+        },
+        "combo": {
+          "auc": "0",
+          "credit": "0"
+        },
+        "cross": {
+          "auc": "2/7",
+          "credit": "4"
+        },
+        "drop_only_mono_N": {
+          "auc": "0",
+          "credit": "0"
+        },
+        "mono": {
+          "auc": "1/4",
+          "credit": "1"
+        },
+        "pooled": {
+          "auc": "1/6",
+          "credit": "5"
+        },
+        "within": {
+          "auc": "1/16",
+          "credit": "1"
+        }
+      },
+      "hypothetical_tps_tie_breaking": {
+        "cross": [
+          "2/7",
+          "2/7"
+        ],
+        "drop_only_mono_N": [
+          "-3/20",
+          "3/20"
+        ],
+        "pooled": [
+          "1/15",
+          "4/15"
+        ],
+        "within": [
+          "-1/8",
+          "1/4"
+        ]
+      },
+      "label_tail": [
+        11,
+        286
+      ],
+      "operating": {
+        "max_responders_at_most_fp": [
+          8,
+          9,
+          9,
+          10
+        ],
+        "top_k_responders": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ]
+      },
+      "paired": {
+        "delete_any_nonresponder": [
+          "0",
+          "11/40"
+        ],
+        "delete_any_responder": [
+          "1/9",
+          "8/27"
+        ],
+        "distinct_rank_tables": 8,
+        "p_negative": [
+          "6166021547/45000000000",
+          "26168016259/135000000000"
+        ],
+        "p_nonpositive": [
+          "264800099/1406250000",
+          "3533308607/15000000000"
+        ],
+        "samples_per_table": 270000000000
+      }
+    }
+  },
+  "partition_counts": {
+    "0.005": {
+      "compatible_splits": 2,
+      "distinct_margins": 1
+    },
+    "0.01": {
+      "compatible_splits": 2,
+      "distinct_margins": 1
+    },
+    "0.04": {
+      "compatible_splits": 2,
+      "distinct_margins": 1
+    },
+    "0.08": {
+      "compatible_splits": 2,
+      "distinct_margins": 1
+    }
+  },
+  "quartiles": [
+    [
+      2.2257,
+      3.8257
+    ],
+    [
+      1.8694,
+      2.2778
+    ]
+  ],
+  "sensitivity_twice_U": {
+    "0.01": [
+      [
+        50,
+        52
+      ],
+      [
+        24,
+        26
+      ],
+      [
+        32,
+        34
+      ]
+    ],
+    "0.05": [
+      [
+        50,
+        52
+      ],
+      [
+        24,
+        26
+      ],
+      [
+        32,
+        34
+      ]
+    ],
+    "0.075": [
+      [
+        50,
+        52
+      ],
+      [
+        24,
+        26
+      ],
+      [
+        32,
+        34
+      ]
+    ],
+    "0.08": [
+      [
+        48,
+        52
+      ],
+      [
+        24,
+        26
+      ],
+      [
+        32,
+        34
+      ]
+    ],
+    "0.12": [
+      [
+        46,
+        54
+      ],
+      [
+        22,
+        28
+      ],
+      [
+        30,
+        36
+      ]
+    ],
+    "0.16": [
+      [
+        46,
+        56
+      ],
+      [
+        22,
+        30
+      ],
+      [
+        30,
+        38
+      ]
+    ]
+  },
+  "tps": {
+    "counts": {
+      "R_combo_N_mono": {
+        "auc": "1/6",
+        "credit": "1",
+        "pairs": 6
+      },
+      "R_mono_N_combo": {
+        "auc": "1",
+        "credit": "8",
+        "pairs": 8
+      },
+      "combo": {
+        "auc": "3/4",
+        "credit": "9",
+        "pairs": 12
+      },
+      "cross": {
+        "auc": "9/14",
+        "credit": "9",
+        "pairs": 14
+      },
+      "drop_only_mono_N": {
+        "auc": "17/20",
+        "credit": "17",
+        "pairs": 20
+      },
+      "mono": {
+        "auc": "3/4",
+        "credit": "3",
+        "pairs": 4
+      },
+      "pooled": {
+        "auc": "7/10",
+        "credit": "21",
+        "pairs": 30
+      },
+      "within": {
+        "auc": "3/4",
+        "credit": "12",
+        "pairs": 16
+      }
+    },
+    "label_tail": [
+      50,
+      286
+    ],
+    "operating": {
+      "max_responders_at_most_fp": [
+        4,
+        7,
+        7,
+        10
+      ],
+      "top_k_responders": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ]
+    }
+  },
+  "weaker_constraints": {
+    "means_0.005": {
+      "51/2,13,33/2": 2
+    },
+    "means_0.04": {
+      "51/2,13,33/2": 2
+    },
+    "means_0.08": {
+      "27,13,18": 1,
+      "47/2,12,31/2": 2,
+      "51/2,13,33/2": 2
+    },
+    "pooled_only": {
+      "26,11,20": 1,
+      "51/2,13,33/2": 2
+    }
+  }
+}

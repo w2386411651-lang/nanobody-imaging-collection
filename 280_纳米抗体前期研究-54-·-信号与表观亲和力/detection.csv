@@ -1,0 +1,13 @@
+series,subtract,missing,numeric,unknown,cross_pairs,higher,lower,equal,separation,tied_missing,bottom_score
+I,0,NBD,11,7,77,68,9,0,68/77,21,121/153
+I,0,all_unknown,11,9,99,83,16,0,83/99,36,287/380
+I,1,NBD,11,7,77,69,8,0,69/77,21,121/153
+I,1,all_unknown,11,9,99,84,15,0,28/33,36,287/380
+II,0,NBD,4,2,8,6,2,0,3/4,1,7/10
+II,0,text_NBD,4,1,4,2,2,0,1/2,0,3/5
+II,1,NBD,4,2,8,6,2,0,3/4,1,7/10
+II,1,text_NBD,4,1,4,2,2,0,1/2,0,3/5
+II_approx,0,NBD,5,2,10,8,2,0,4/5,1,29/42
+II_approx,0,text_NBD,5,1,5,3,2,0,3/5,0,3/5
+II_approx,1,NBD,5,2,10,8,2,0,4/5,1,29/42
+II_approx,1,text_NBD,5,1,5,3,2,0,3/5,0,3/5

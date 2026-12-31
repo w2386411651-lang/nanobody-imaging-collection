@@ -1,0 +1,128 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>曲线在共同区间内上升了多少？ · 纳米抗体前期研究 28</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+.eq{font:italic 20px/1.7 Georgia,serif;color:#006455;margin:12px 0;padding:8px 15px;border-block:1px solid #a8c4be}.warm{color:#a1441b}#chart{max-width:680px;margin:10px auto}input[type=range]{width:100%;display:block;cursor:ew-resize}.actions b{color:#006455}.legend{font-size:14px;display:flex;gap:15px;flex-wrap:wrap}.legend b{color:#00665e}.legend span{color:#ad4b25}.legend i{font-style:normal;color:#565a8d}nav{display:flex;gap:12px;flex-wrap:wrap}a{overflow-wrap:anywhere}
+@media(max-width:500px){.eq{font-size:16px;padding:6px}.legend{font-size:12px;gap:6px}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期研究　28</b><span>CFTR · 公开体外数据复核　　2026.12.28</span></header>
+<h1>曲线向右移，共同区间里能看到多少上升？</h1>
+<p class="lead">在 T8 第 2 个实验块中，把两条曲线的横轴对齐后，双方都覆盖的浓度范围跨了 <strong>18.18 倍</strong>。同一批原始读数允许两种解释。共同区间内，拟合信号可以完全持平，也可以上升到实测极差的约 2.02%。</p>
+<div class="trio"><div><b>30 / 36</b><span>两种解释都能保留的对照</span></div><div><b>0%</b><span>共同区间可达到的最小上升</span></div><div><b>2.016%</b><span>这组条件下可达到的最大上升</span></div></div>
+<h2>同一组数据的两条可行拟合</h2>
+<div class="legend"><b>━　最大上升</b><span>┅　全段持平</span><i class="web">●　滑块选中的中间解</i></div>
+<svg id="chart" viewBox="0 0 680 270" role="img" aria-label="T8 第二实验块共同区间的两条可行拟合。平坦解两端为 0.679%，最大上升解从 0 到 2.016%。" class="fig"></svg>
+<p class="small">横轴按对数显示，以 B 侧首个正浓度为 1。纵轴扣除零点后，以 B 侧原始极差 0.527 为单位。节点标明来自哪一侧，线段只作示意。两条线都是拟合构造。平坦线高度约为 0.68%，其两端之差为零。</p>
+<div class="actions"><label for="blend">在两种可行拟合之间移动　·　共同上升 <output id="rise"></output></label><input type="range" id="blend" value="50" min="0" max="100" step="1">
+<p class="small">平坦解占 <b id="low"></b>，最大上升解占 <b id="high"></b>。两端的共同信号从 <b id="start"></b> 变到 <b id="end"></b>。所有中间解均保留同样 30 对对照。</p></div>
+<h2>为什么这个数会变？</h2>
+<p>这里把零浓度两孔的均值作为零点。仅将 T8 第 2 块 C 侧改用较低孔，允许的最大上升就变成 <strong>3.44%</strong>。改用较高孔时，这条曲线无法保持非降。第 4 页列出了具体原因。</p>
+<p class="note">原始数据来自 Sigoillot 等发表于 2019 年的体外结合研究。这里的百分数衡量拟合曲线在共同范围内能变化多少。它不能换算成亲和力、疗效或成功概率。</p>
+<p class="small">图示固定尺度换算上限 H=2.5、每端放宽 d=17%、T8 横移倍率 r=1100。倍率只为展示可行性。数值按保存的原始小数计算，图中四舍五入。</p>
+<footer><span>公开数据再分析　·　供本人审阅</span><span>01　/　04</span></footer></article>
+<article><header><b>01　/　同一曲线，始终使用同一组读数</b><span>36 条曲线　·　348 个位置　·　696 个原始读数</span></header>
+<h1>统一每条曲线的取值后，仍可保留 30 对</h1>
+<p>原始表格里有六种纳米抗体，每种有三个实验块。每块内的两个条件是 2PT-NBD1 和 F508del-2PT-NBD1，下面分别记作 B 和 C。同一条件下，三块两两比较，每种纳米抗体可形成六对对照。</p>
+<h2>先检查同条件重复能否容许横轴不移动</h2>
+<p>统一取值后，每个点在所有比较中用同一拟合值，每条曲线也只有一个纵轴换算系数。各对仍可有自己的非降曲线形状。要求 D12、T2a、T27 容许不移，T4、T8、G3a 的三块各自只能共同右移。</p>
+<table><thead><tr><th>纳米抗体</th><th>H=2，d=21%</th><th>H=2.5，d=17%</th><th>后一设置未保留的对照</th></tr></thead><tbody>
+<tr><td>D12</td><td>6</td><td>6</td><td>无</td></tr>
+<tr><td>T2a</td><td>4</td><td>5</td><td>C 侧 2 与 3</td></tr>
+<tr><td>T27</td><td>5</td><td>5</td><td>C 侧 1 与 2</td></tr>
+<tr><td>T4</td><td>4</td><td>4</td><td>C 侧 1 与 2、2 与 3</td></tr>
+<tr><td>T8</td><td>5</td><td>5</td><td>C 侧 2 与 3</td></tr>
+<tr><td>G3a</td><td>5</td><td>5</td><td>C 侧 1 与 3</td></tr>
+<tr><td><b>合计</b></td><td><b>29 / 36</b></td><td><b>30 / 36</b></td><td>六对均在 C 侧</td></tr></tbody></table>
+<p class="small">这是可同时满足的最大对数。同一曲线参与多对，计数不能按相互独立的观测处理。对照不满足判据也无法单独证明实验出错。</p>
+<h2>允许多大幅度的调整</h2>
+<p>每个浓度有两孔读数。先取两孔之间的范围，再向两端各放宽整条曲线原始极差的 d 倍。H 限定两个纵轴单位之间的换算倍数，允许范围为 1/H 到 H。全表使用同一组 H 与 d。</p>
+<p>正向构造将零点固定为两孔均值。排除共同不移或左移时，放开零点，并只用该纳米抗体本身三个实验块来判断。所有入选比较的正浓度共同区间都至少跨两倍。</p>
+<div class="note"><strong>为什么不能再多一对？</strong>　上一项研究允许每次比较分别选值，按换算范围分为 12 段，已证明总数至多 30。增加共享读数和共享换算两个条件后仍有 30 对的完整构造，所以这三种规则的全域上限一致。</div>
+<footer><span>第 27 项上界复算　·　第 28 项共享取值核验</span><span>02　/　04</span></footer></article>
+<article><header><b>02　/　衡量共同区间内的信号变化</b><span>全表共享设置　·　固定两孔均值为零点</span></header>
+<h1>九组都要有上升，最弱一组能有多大？</h1>
+<p>对 T4、T8、G3a 的每一块，计算重叠区间两端的信号差。分别换算成两侧各自实测极差的百分比，取两者中较小的一个，记作 W。九个 W 中最小的一个记作 Q。</p>
+<h2>最大化 Q 的一套可行解　<span class="small">H=2.5，d=17%</span></h2>
+<table><thead><tr><th>标识</th><th>横移倍率示例</th><th>第 1 块 W</th><th>第 2 块 W</th><th>第 3 块 W</th></tr></thead>
+<tbody><tr><td>T4</td><td>3000</td><td>23.04%</td><td>32.19%</td><td>22.16%</td></tr>
+<tr><td>T8</td><td>1100</td><td>22.87%</td><td style="background:#fceee0"><b class="warm">2.02%</b></td><td>2.83%</td></tr>
+<tr><td>G3a</td><td>7</td><td>45.19%</td><td>51.45%</td><td>48.28%</td></tr></tbody></table>
+<p class="small">这些是同一套解里的九个拟合值，未分别最大化每一格。横移倍率用于说明存在性，各项均无统计置信度含义。T8 第 2 块限制了能够同时达到的幅度。</p>
+<p>以标出的格子为例，B 侧变化 0.010625，相当于其极差的 2.016%。换回 C 侧单位，变化 0.00425，相当于其极差的 17%。W 取较小的 2.016%，所以不能说两侧的信号都只变化了约 2%。</p>
+<h2>放开 H 和 d 后，为什么还有上限？</h2>
+<p><strong>第一处限制来自 T8。</strong>　第 2 块 C 侧的原始极差约为 0.025，末行较高孔几乎等于零点。扣除零点后，末行最多只剩放宽量的贡献。相对 B 侧约 0.527 的极差，上升最多约为 H × 0.025 × d ÷ 0.527。</p>
+<p><strong>第二处限制来自 G3a。</strong>　若把范围放得太宽，三个实验块会同时允许向左移，原分组就不能保持。第 1 块第 71 和 80 行给出分界。另两块的可行解也已核实。</p>
+<div class="eq">d &lt; G(H) ≈ (1.778 − 0.325 H) / [2 (1.978 + 0.326 H)]</div>
+<p>两条限制一起用，得到 H 约为 2.29960，d 从下方接近 18.89210% 时的极限。用四个边角上的解构造出任意接近该极限的解，同时保留原分组及 30 对对照。</p>
+<div class="note"><strong>Q 可以取 0，也可以取从 0 到约 2.0609275% 之间的每个值。</strong>　上确界本身不能取得，等号会让 G3a 也容许向左移。这个结果只限制九组中的最小值。</div>
+<p class="small">完整证明使用工作簿的原始小数。第 2 块 C 侧第 62 行还要求 d 至少约为 16%，与 G3a 的排除条件一起限制 H 小于 20/7。</p>
+<footer><span>探索性问题　·　同一公开表内的精确数学结论</span><span>03　/　04</span></footer></article>
+<article><header><b>03　/　更换零点与复核端点</b><span>规则敏感性　·　解读边界</span></header>
+<h1>同一组数据，换一个零点会怎样？</h1>
+<p>单独改变 T8 第 2 块 C 侧的零点，其他 35 条曲线仍用各自零浓度两孔的平均值。取 H=2.5、d=17%、T8 横移倍率 1100。这里的计算允许在同一零点设定下重新选择符合要求的拟合值。</p>
+<table><thead><tr><th>第 57 行的零点选择</th><th>零点读数</th><th>Q 的可行范围</th></tr></thead><tbody>
+<tr><td>较低孔</td><td>0.058</td><td>0 至 3.4393%</td></tr>
+<tr><td><b>两孔均值 · 主分析</b></td><td>0.061</td><td><b>0 至 2.0161%</b></td></tr>
+<tr><td>单调性允许的最高零点</td><td>0.06125</td><td>0 至 1.8975%</td></tr>
+<tr><td>较高孔</td><td>0.064</td><td>不可行</td></tr></tbody></table>
+<p>原因在第 62 行。即使取该行较高孔，再加上允许的放宽量，也只有约 0.057 + 0.17 × 0.025 = 0.06125。若起点高于它，后面的读数就不得不下降。</p>
+<h2>把横移倍率改小，平坦解还在吗？</h2>
+<p>在主分析的 H=2.5、d=17% 下，取 r=450 就不能完全持平，数值优化所得最小上升约为 0.097%。取 r=1100 则可以。改为 H=2.2996、d=18.8921% 后，这两个倍率下都允许持平。</p>
+<p>两种算法分别检查每组设置的 63 个开区间和 63 个端点，共 252 次，分类一致。输入浓度的小数尾差会影响恰好重合的点，例如 r=2000。把块内相对浓度取整后，450 和 1100 两处的判断保持不变。</p>
+<h2>平坦和右移为何可以同时成立？</h2>
+<p>判定方向用到了全部浓度点。两条曲线对齐后，共同区间以外仍能出现上升。这里只要求曲线连续、非降，允许平台，斜率没有上限。加入严格的曲线形状假设后要重新计算。</p>
+<h2>证据范围</h2>
+<p class="note">共用读数是预先写下的问题。重叠区间和零点敏感性来自看过同一张表后的追问。这项再分析没有增加独立实验，也没有估计真实横移倍数。原文还报告了其他类型的证据，本项只检验结合曲线能支持的数学判断。</p>
+<p class="small">来源　Sigoillot 等，<i>Domain-interface dynamics of CFTR revealed by stabilizing nanobodies</i>，Nature Communications 10, 2636 (2019)。<a href="https://www.nature.com/articles/s41467-019-10714-y">原文与图 1</a>　·　<a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC6572788.1/41467_2019_10714_MOESM4_ESM.xlsx">原始工作簿</a>。首表 T8 第 2 块的浓度在 F 列，B 侧在 G、H 列，C 侧在 I、J 列。</p>
+<nav class="actions"><a href="output/pdf/nanobody_shared_zh.pdf">中文 PDF</a><a href="研究结果.md">研究报告</a><a href="theorem.md">数学证明</a><a href="overlap.csv">九组对照表</a><a href="witness.csv">逐点明细</a><a href="source/41467_2019_10714_MOESM4_ESM.xlsx">原表</a><a href="README.md">复算</a></nav>
+<footer><span>离线资料含逐点构造、全部判定及复算记录</span><span>04　/　04</span></footer></article>
+<script>
+const el=id=>document.getElementById(id);
+const xx=[1,5000/1100,10000/1100,10,20000/1100],a=.00358/.527*100;
+const base=xx.map(()=>a),peakCurve=[0,0,0,a,.010625/.527*100];
+const xp=i=>61+558*Math.log(xx[i])/Math.log(xx[4]),yp=v=>205-85*v;
+const label=(x,y,t,align='middle',c='#45646a')=>'<text font-size="14" fill="'+c+'" x="'+x+'" y="'+y+'" text-anchor="'+align+'">'+t+'</text>';
+let bg='<rect x="61" width="558" y="19" height="186" fill="#f2f7f6"/>';
+for(let t of [0,.5,1,1.5,2])bg+='<path stroke="#c8d9d4" d="M61 '+yp(t)+'h558"/>'+label(49,yp(t)+5,t+'%','end');
+for(let i=0;i<5;i++){
+ let x=xp(i);
+ bg+='<path stroke="#c8d9d4" stroke-dasharray="3 4" d="M'+x+' 20V211"/>'+label(x+(i===2?-5:i===3?5:0),234,['B · 1','C · 4.55','C · 9.09','B · 10','C · 18.18'][i],i===2?'end':i===3?'start':'middle')}
+bg+=label(340,263,'对齐后的相对浓度（倍）');
+function line(v,c,kind){
+ let path=v.map((y,i)=>(i?'L':'M')+xp(i)+' '+yp(y)).join(' ');
+ return '<g class="'+(kind===2?'web':'')+'"><path d="'+path+'" fill="none" stroke="'+c+'" stroke-width="'+(kind===2?2:3)+'" stroke-dasharray="'+(kind===1?'8 5':kind===2?'3 4':'none')+'"/>'+v.map((y,i)=>'<circle cx="'+xp(i)+'" cy="'+yp(y)+'" r="'+(kind===2?3:4.4)+'" fill="'+c+'"/>').join('')+'</g>'
+}
+function draw(){
+ let p=+el('blend').value/100, v=base.map((x,i)=>x*(1-p)+peakCurve[i]*p);
+ el('chart').innerHTML=bg+line(peakCurve,'#00675d',0)+line(base,'#b74a20',1)+line(v,'#5e5893',2);
+ for(let [id,y] of [['start',v[0]],['end',v[4]],['rise',v[4]-v[0]]])el(id).textContent=y.toFixed(4)+'%';
+ el('low').textContent=(100-p*100).toFixed(0)+'%';el('high').textContent=(p*100).toFixed(0)+'%';
+ return v[4]-v[0]
+}
+el('blend').addEventListener('input',draw);draw();
+</script></body></html>

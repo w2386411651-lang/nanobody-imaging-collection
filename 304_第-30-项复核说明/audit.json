@@ -1,0 +1,41 @@
+{
+ "exact": 472,
+ "feasible": 420,
+ "inside": 389,
+ "same": 284,
+ "LP": {
+  "readings": 377,
+  "comparisons": 18,
+  "counts": {
+   "H=2.5,h=1": {
+    "any": 16,
+    "same_K": 11,
+    "inside": 14,
+    "half": 14
+   },
+   "H=2.5,h=2": {
+    "any": 16,
+    "same_K": 10,
+    "inside": 15,
+    "half": 15
+   },
+   "H=2.0,h=1": {
+    "any": 16,
+    "same_K": 9,
+    "inside": 13,
+    "half": 13
+   },
+   "H=2.0,h=2": {
+    "any": 16,
+    "same_K": 9,
+    "inside": 13,
+    "half": 13
+   }
+  },
+  "LP_calls": 1824,
+  "max_checked_error": 8.881784197001252e-16,
+  "min_positive_margin": 5.9604648328104516e-06
+ },
+ "LP_cases": 72,
+ "max_bracket_distance": 0
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>纳米抗体前期研究 · 热稳定性读数</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#1b3444;font:16px/1.75 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,960px);margin:30px auto}header,footer,.row,nav,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+header,footer,small,.fine{color:#4d6169;font-size:14px}header{padding:7px 0 14px;border-bottom:1px solid #b1b8b8}
+h1,h2,h3,p{margin:0;text-wrap:pretty}h1{font:700 clamp(26px,4.4vw,44px)/1.35 SimSun,serif;margin:25px 0 10px;text-wrap:balance}
+h2{font-size:22px;margin:0 0 10px}h3{font-size:16px}a{color:#00645d;text-underline-offset:3px}button{font:inherit;color:inherit;border-radius:5px;border:1px solid #abb9c0;background:white;padding:5px 13px;cursor:pointer}
+button[aria-pressed=true]{background:#163f4c;color:white;border-color:#163f4c}button:focus-visible{outline:3px solid #bc6131}
+nav{margin-top:24px;gap:0}nav button{flex:1;border:0;border-radius:6px 6px 0 0;font-weight:bold;padding:11px 1px;background:none}
+article{background:white;border:1px solid #cfd5d5;border-top:4px solid #163f4c;padding:clamp(15px,3.2vw,32px)}
+.controls{justify-content:flex-start;gap:6px;margin:16px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);background:#edf5f2;padding:16px;gap:12px;margin:15px 0}
+output{font-weight:700;color:#007061;font-size:30px;display:block}small{display:block}.stats small{color:#2e5154}
+.grid{display:grid;grid-template-columns:repeat(31,1fr);gap:5px;margin:18px auto 12px}
+i{display:block;border-radius:3px;aspect-ratio:1.4;background:#dfe6ea}i.hot{background:#168678}i.empty{background:white;border:1px dashed #8c9ca6}
+.note{border-left:3px solid #a54d27;background:#fcf5ec;padding:12px 16px;margin:20px 0 4px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}.chart{background:#f3f6f7;padding:12px 10px;text-align:center}
+svg{width:100%;max-width:405px;display:block;margin:auto}footer{margin:20px auto}.pair{display:flex;gap:3px;margin:18px 0}.pair i{height:34px;flex:1;aspect-ratio:auto}
+i.flip{background:#b0542e}.mt{margin-top:16px}.brown{color:#9e4322}
+@media(max-width:600px){main{margin:10px auto}body{font-size:15px}h2{font-size:19px}nav button{font-size:14px}.stats{padding:9px;gap:6px}output{font-size:23px}.stats small{font-size:12px}.charts{grid-template-columns:1fr}.grid{grid-template-columns:repeat(19,1fr);gap:3px}.controls{font-size:14px}.controls button{padding:4px 10px}.row{gap:5px}header,footer{font-size:13px}header{gap:3px}h1{margin-top:16px}.note{padding:10px}}
+</style></head><body>
+<main>
+<header><b>纳米抗体　/　前期物性研究</b><span>公开数据复核　2026.12.26</span></header>
+<h1>更晚熔解，就一定更晚聚集吗？</h1>
+<p>同一批样品中，若甲比乙更晚熔解，却更早出现聚集，就有一对排名相反。两个读数有一个并列时不计入。</p>
+<nav aria-label="研究问题"><button aria-pressed="true">涉及多少样品</button><button>上限的影响</button><button>换测法复核</button></nav>
+<article>
+<h2>按全部配对计算，至少 94 个样品参与过反向比较</h2>
+<p>Fricke 等报告熔解温度与聚集温度的秩相关为 0.29。181 个样品中，两列各有 175 和 179 个读数。若使用全部成对记录，实际配对数只能是以下三种之一。</p>
+<div class="controls" id="pairs"><b>配对数</b><button>173</button><button>174</button><button>175</button></div>
+<div class="stats" aria-live="polite"><div><small>最少涉及样品</small><output id="people"></output></div><div><small>最少反向比较</small><output id="discord"></output></div><div><small>消除逆序至少需单列</small><output id="omit"></output></div></div>
+<div class="grid" id="display" aria-hidden="true"></div>
+<small id="label"></small>
+<div class="note">各色位置只示意数量。一个样品可能参与多次比较。不能据此判断哪些样品有冲突，更不能把冲突数当成实验出错数。</div>
+<p class="fine mt">若相关系数另行排除了成对记录，上述下界需重算。主分析不要求聚集温度最后一档的 81 条记录全部同值。</p>
+</article>
+<article hidden>
+<h2>相同的总体相关，可以隐藏相反的局部排序</h2>
+<p>原文把达到检测上限仍未见聚集的样品记作 95 °C。下面两组数学构造均假设 175 对中有 81 个上限并列值。两图的总体相关系数和边际频数相同。</p>
+<div class="controls" id="show"><button>显示 175 对</button><button>只看 94 对未封顶值</button></div>
+<div class="charts"><div class="chart"><h3>合成例一</h3><div id="a"></div></div><div class="chart"><h3>合成例二</h3><div id="b"></div></div></div>
+<p id="pointnote" class="fine mt" aria-live="polite"></p>
+<div class="note">横轴是熔解温度排名，纵轴是聚集温度排名。两组只匹配指定汇总信息。没有原始配对，不能由图断言真实走势。</div>
+</article>
+<article hidden>
+<h2>同一种物性，换测量方法会怎样？</h2>
+<p>Kunz 等用两种方法测了相同的 8 个样品。我们比较图 3B、3C 的灰圈，并把可见误差棒、重叠墨迹和额外读图误差计入区间。</p>
+<div class="controls" id="pad"><b>额外像素</b><button>2</button><button>9</button><button>16</button><button>23</button><button>30</button></div>
+<div class="pair" id="blocks" aria-hidden="true"></div>
+<div class="row" id="legend"></div>
+<div class="note" aria-live="polite" id="sp"></div>
+<p class="fine mt">每条代表一对样品，按判断分组。2 像素为主分析。若完全无法识别两种标记，能够保证的反向比较降为 0。测量条件也有差别，无法把差异完全归因于仪器。</p>
+</article>
+<footer><a href="研究结果.md">中文报告</a><a href="数学核验.md">推导与反例</a><a href="README.md">复算方法</a><a href="https://doi.org/10.1080/19420862.2026.2755649">Fricke 等原文 ↗</a><a href="https://doi.org/10.1016/j.bbagen.2017.06.014">Kunz 等原文 ↗</a></footer>
+</main><script>
+const data={"q":[{"n":173,"upper_rho":0.295,"top_tie_assumed":0,"orthogonal":true,"locality_min":94,"weight_min":187630.4870466476,"spread_min":92,"discordant_pairs_min":1358,"fraction_min":0.09127570910068558,"at_least_to_omit":14,"max_weight_if_90":180761.0},{"n":174,"upper_rho":0.295,"top_tie_assumed":0,"orthogonal":true,"locality_min":95,"weight_min":192158.98926761397,"spread_min":93,"discordant_pairs_min":1384,"fraction_min":0.09195402298850575,"at_least_to_omit":14,"max_weight_if_90":180761.0},{"n":175,"upper_rho":0.295,"top_tie_assumed":0,"orthogonal":true,"locality_min":96,"weight_min":196747.4209057968,"spread_min":94,"discordant_pairs_min":1410,"fraction_min":0.09261083743842365,"at_least_to_omit":14,"max_weight_if_90":180761.0}],"k":[{"padding_px":2,"individually_forced_reversals":5,"forced_same":14,"undecided":9,"strict_orders":[48,10],"strict_reversal_range":[5,14],"weak_orders_enumerated":[225,33],"reversal_range_ties_allowed":[5,14],"min_omissions_for_common_order":2,"ways_at_minimum":2},{"padding_px":9,"individually_forced_reversals":4,"forced_same":9,"undecided":15,"strict_orders":[204,32],"strict_reversal_range":[5,17],"weak_orders_enumerated":[1315,171],"reversal_range_ties_allowed":[5,17],"min_omissions_for_common_order":1,"ways_at_minimum":1},{"padding_px":16,"individually_forced_reversals":1,"forced_same":7,"undecided":20,"strict_orders":[480,74],"strict_reversal_range":[1,20],"weak_orders_enumerated":null,"reversal_range_ties_allowed":[1,20],"min_omissions_for_common_order":1,"ways_at_minimum":2},{"padding_px":23,"individually_forced_reversals":1,"forced_same":6,"undecided":21,"strict_orders":[480,193],"strict_reversal_range":[1,21],"weak_orders_enumerated":null,"reversal_range_ties_allowed":[1,21],"min_omissions_for_common_order":1,"ways_at_minimum":2},{"padding_px":30,"individually_forced_reversals":0,"forced_same":4,"undecided":24,"strict_orders":[1332,652],"strict_reversal_range":[0,23],"weak_orders_enumerated":null,"reversal_range_ties_allowed":[0,23],"min_omissions_for_common_order":0,"ways_at_minimum":1}]};
+const el=id=>document.getElementById(id),many=q=>Array.from(document.querySelectorAll(q));
+function actions(s,fn){const buttons=many(s+' button');buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach((v,j)=>v.setAttribute('aria-pressed',j===i));fn(i)});buttons[0].click()}
+actions('nav',i=>many('article').forEach((v,j)=>v.hidden=i!==j))
+const make=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+actions('#pairs',i=>{
+ const a=data.q[i],h=a.locality_min
+ el('people').textContent=h+' 个';el('discord').textContent=a.discordant_pairs_min+' 对';el('omit').textContent=a.at_least_to_omit+' 个';
+ el('display').innerHTML=make(181,j=>'<i class="'+(j<h?'hot':j<a.n?'':'empty')+'"></i>')
+ el('label').textContent='绿色为能保证涉及的 '+h+' 个，灰色为未判定的 '+(a.n-h)+' 个，虚线框为缺少配对的 '+(181-a.n)+' 个。'
+})
+actions('#show',partial=>{
+ for(let i=0;i<2;i++){
+   const [base,l,r]=i?[16,27,41]:[32,84,91]
+   const low=Array.from({length:94},(_,u)=>u+1+base+(u>=94-l)+(u>=94-r))
+   if(i)low.reverse()
+   const high=Array.from({length:175},(_,k)=>k+1).filter(x=>!low.includes(x))
+   for(const t of [0,2,4,7]){high[t]+=.5;high[t+1]-=.5}
+   let x=partial?low.map((_,k)=>i?94-k:k+1):low.concat(high)
+   const n=x.length
+   const dots=make(n,k=>'<circle r="2.2" cx="'+(27+300*x[k]/n)+'" cy="'+(227-206*(k>=94?135:k+1)/n)+'" fill="'+(k>=94?'#ac4925':'#007a6f')+'"/>')
+   el(i?'b':'a').innerHTML='<svg viewBox="0 0 350 254" role="img" aria-label="合成排名示意"><path d="M27 16V227H330" fill="none" stroke="#667881"/><g fill="#34545d" font-size="12"><text x="0" y="23">'+n+'</text><text x="14" y="234">1</text><text x="308" y="245">'+n+'</text></g>'+dots+'</svg><b>秩相关 '+(partial?(i?'−1.000':'+1.000'):'+0.2934')+'</b>'
+ }
+ el('pointnote').textContent=partial?'在未封顶的 94 对内重新排名，两组方向完全相反。这里的 94 是构造例的子集大小，和首页的样品下限含义不同。':'橙点是同处上限的样品，绿点为未封顶样品。两例的总体相关系数按论文精度均为 0.29。'
+})
+actions('#pad',i=>{
+ const c=data.k[i],d=c.individually_forced_reversals,g=c.forced_same,range=c.reversal_range_ties_allowed
+ el('blocks').innerHTML=make(28,j=>'<i class="'+(j<d?'flip':j<d+g?'hot':'')+'"></i>')
+ el('legend').innerHTML='<b class="brown">确定反向 '+d+'</b><b style="color:#007061">确定同向 '+g+'</b><b>未确定 '+(28-d-g)+'</b>'
+ el('sp').textContent='所有可行排序中，反向比较最少 '+range[0]+' 对，最多 '+range[1]+' 对。'+(i===1?'逐对判断只锁定 4 对，但三个样品之间的先后约束还迫使至少 1 对反向。':'')
+})
+</script></body></html>

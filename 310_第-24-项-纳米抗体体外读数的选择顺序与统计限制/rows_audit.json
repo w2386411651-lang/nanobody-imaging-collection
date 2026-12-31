@@ -1,0 +1,577 @@
+{
+  "verified_main": {
+    "G1": {
+      "n": 8,
+      "counts": {
+        "four": 18,
+        "reciprocal": 2
+      },
+      "minimum": 2,
+      "pure_minimum": 2,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [
+            3,
+            4
+          ],
+          "kept_rows": 6,
+          "min_margin": "0",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "G2": {
+      "n": 8,
+      "counts": {
+        "four": 8
+      },
+      "minimum": 1,
+      "pure_minimum": 1,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [
+            4
+          ],
+          "kept_rows": 7,
+          "min_margin": "0",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "E1": {
+      "n": 8,
+      "counts": {
+        "four": 14
+      },
+      "minimum": 2,
+      "pure_minimum": 2,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [
+            0,
+            1
+          ],
+          "kept_rows": 6,
+          "min_margin": "55052773463120249744233/129019001063921640000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        },
+        {
+          "omit": [
+            0,
+            2
+          ],
+          "kept_rows": 6,
+          "min_margin": "89727015749983/62710560000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        },
+        {
+          "omit": [
+            1,
+            2
+          ],
+          "kept_rows": 6,
+          "min_margin": "321459652613921902214623/5075086682030960000000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        },
+        {
+          "omit": [
+            4,
+            5
+          ],
+          "kept_rows": 6,
+          "min_margin": "1362737/10000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "E2": {
+      "n": 8,
+      "counts": {
+        "concave": 5,
+        "four": 48,
+        "increasing": 1,
+        "reciprocal": 7
+      },
+      "minimum": 3,
+      "pure_minimum": 4,
+      "increasing_concave_feasible": false,
+      "all_minimum_deletions": [
+        {
+          "omit": [
+            4,
+            5,
+            6
+          ],
+          "kept_rows": 5,
+          "min_margin": "248465423/18690000000",
+          "pure_single": false,
+          "pure_K_obstruction": {
+            "empty": true,
+            "lower": "6843823690216/292810822759",
+            "upper": "236623662/113646157",
+            "lower_proof": {
+              "nodes": [
+                1,
+                2,
+                7
+              ],
+              "difference_sign": -1,
+              "constant": "-855477961277/3611718000000",
+              "K_coefficient": "292810822759/28893744000000"
+            },
+            "upper_proof": {
+              "nodes": [
+                0,
+                1,
+                2
+              ],
+              "difference_sign": 1,
+              "constant": "118311831/34000000",
+              "K_coefficient": "-113646157/68000000"
+            }
+          },
+          "linear_plus_single": {
+            "feasible": false,
+            "K_obstruction": {
+              "empty": true,
+              "lower": "42761691902080/15371313090631",
+              "upper": "2919209500/1900489417",
+              "lower_proof": {
+                "nodes": [
+                  1,
+                  2,
+                  3,
+                  7
+                ],
+                "difference_sign": 1,
+                "constant": "-66815143597/14302403280000",
+                "K_coefficient": "15371313090631/9153538099200000"
+              },
+              "upper_proof": {
+                "nodes": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "difference_sign": -1,
+                "constant": "5838419/10771200",
+                "K_coefficient": "-1900489417/5385600000"
+              }
+            }
+          }
+        },
+        {
+          "omit": [
+            4,
+            5,
+            7
+          ],
+          "kept_rows": 5,
+          "min_margin": "316381/25000000",
+          "pure_single": false,
+          "pure_K_obstruction": {
+            "empty": true,
+            "lower": "27884599949/879426826",
+            "upper": "236623662/113646157",
+            "lower_proof": {
+              "nodes": [
+                1,
+                2,
+                6
+              ],
+              "difference_sign": -1,
+              "constant": "-27884599949/33286000000",
+              "K_coefficient": "439713413/16643000000"
+            },
+            "upper_proof": {
+              "nodes": [
+                0,
+                1,
+                2
+              ],
+              "difference_sign": 1,
+              "constant": "118311831/34000000",
+              "K_coefficient": "-113646157/68000000"
+            }
+          },
+          "linear_plus_single": {
+            "feasible": false,
+            "K_obstruction": {
+              "empty": true,
+              "lower": "6767277761700/4333502617153",
+              "upper": "2919209500/1900489417",
+              "lower_proof": {
+                "nodes": [
+                  1,
+                  2,
+                  3,
+                  6
+                ],
+                "difference_sign": 1,
+                "constant": "-7519197513/902183744000",
+                "K_coefficient": "4333502617153/811965369600000"
+              },
+              "upper_proof": {
+                "nodes": [
+                  0,
+                  1,
+                  2,
+                  3
+                ],
+                "difference_sign": -1,
+                "constant": "5838419/10771200",
+                "K_coefficient": "-1900489417/5385600000"
+              }
+            }
+          }
+        },
+        {
+          "omit": [
+            4,
+            6,
+            7
+          ],
+          "kept_rows": 5,
+          "min_margin": "571381/25000000",
+          "pure_single": false,
+          "pure_K_obstruction": {
+            "empty": true,
+            "lower": "32183065108/202747255",
+            "upper": "236623662/113646157",
+            "lower_proof": {
+              "nodes": [
+                1,
+                3,
+                5
+              ],
+              "difference_sign": -1,
+              "constant": "-8045766277/2851200000",
+              "K_coefficient": "40549451/2280960000"
+            },
+            "upper_proof": {
+              "nodes": [
+                0,
+                1,
+                2
+              ],
+              "difference_sign": 1,
+              "constant": "118311831/34000000",
+              "K_coefficient": "-113646157/68000000"
+            }
+          },
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "29/10",
+            "a_amp_K": [
+              "0",
+              "9/10",
+              "1/100"
+            ],
+            "min_margin": "2472687/100000000"
+          }
+        }
+      ],
+      "pure_example": {
+        "omit": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "kept_rows": 4,
+        "min_margin": "2972687/100000000",
+        "pure_single": true,
+        "linear_plus_single": {
+          "feasible": true,
+          "b": "0"
+        }
+      }
+    },
+    "E3": {
+      "n": 8,
+      "counts": {
+        "four": 28
+      },
+      "minimum": 2,
+      "pure_minimum": 2,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [
+            3,
+            7
+          ],
+          "kept_rows": 6,
+          "min_margin": "87540994913179/830583600000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        },
+        {
+          "omit": [
+            6,
+            7
+          ],
+          "kept_rows": 6,
+          "min_margin": "327573/130000000",
+          "pure_single": false,
+          "pure_K_obstruction": {
+            "empty": true,
+            "lower": "3028804810744/43447114225",
+            "upper": "13469230736/265662785",
+            "lower_proof": {
+              "nodes": [
+                1,
+                3,
+                4
+              ],
+              "difference_sign": -1,
+              "constant": "-378600601343/148104000000",
+              "K_coefficient": "1737884569/47393280000"
+            },
+            "upper_proof": {
+              "nodes": [
+                0,
+                1,
+                3
+              ],
+              "difference_sign": 1,
+              "constant": "841826921/288000000",
+              "K_coefficient": "-53132557/921600000"
+            }
+          },
+          "linear_plus_single": {
+            "feasible": false,
+            "K_obstruction": {
+              "empty": true,
+              "lower": "699008249080/21168635299",
+              "upper": "695153827600/39778286989",
+              "lower_proof": {
+                "nodes": [
+                  1,
+                  3,
+                  4,
+                  5
+                ],
+                "difference_sign": 1,
+                "constant": "-17475206227/938386944000",
+                "K_coefficient": "21168635299/37535477760000"
+              },
+              "upper_proof": {
+                "nodes": [
+                  0,
+                  1,
+                  3,
+                  4
+                ],
+                "difference_sign": -1,
+                "constant": "1737884569/47393280000",
+                "K_coefficient": "-39778286989/18957312000000"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "C1": {
+      "n": 4,
+      "counts": {},
+      "minimum": 0,
+      "pure_minimum": 0,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [],
+          "kept_rows": 4,
+          "min_margin": "2842939287600000257/2570000000000000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "C2": {
+      "n": 4,
+      "counts": {},
+      "minimum": 0,
+      "pure_minimum": 0,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [],
+          "kept_rows": 4,
+          "min_margin": "1127568389799999967/165000000000000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "C3": {
+      "n": 4,
+      "counts": {},
+      "minimum": 0,
+      "pure_minimum": 0,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [],
+          "kept_rows": 4,
+          "min_margin": "12654225383/6450000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "C4": {
+      "n": 4,
+      "counts": {},
+      "minimum": 0,
+      "pure_minimum": 0,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [],
+          "kept_rows": 4,
+          "min_margin": "7/20",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    },
+    "C5": {
+      "n": 4,
+      "counts": {},
+      "minimum": 0,
+      "pure_minimum": 0,
+      "increasing_concave_feasible": true,
+      "all_minimum_deletions": [
+        {
+          "omit": [],
+          "kept_rows": 4,
+          "min_margin": "5408440381/3300000000",
+          "pure_single": true,
+          "linear_plus_single": {
+            "feasible": true,
+            "b": "0"
+          }
+        }
+      ]
+    }
+  },
+  "E1_without_starred_cell": {
+    "n": 8,
+    "counts": {
+      "four": 14
+    },
+    "minimum": 2,
+    "pure_minimum": 2,
+    "increasing_concave_feasible": true,
+    "all_minimum_deletions": [
+      {
+        "omit": [
+          0,
+          1
+        ],
+        "kept_rows": 6,
+        "min_margin": "55052773463120249744233/129019001063921640000000",
+        "pure_single": true,
+        "linear_plus_single": {
+          "feasible": true,
+          "b": "0"
+        }
+      },
+      {
+        "omit": [
+          0,
+          2
+        ],
+        "kept_rows": 6,
+        "min_margin": "89727015749983/62710560000000",
+        "pure_single": true,
+        "linear_plus_single": {
+          "feasible": true,
+          "b": "0"
+        }
+      },
+      {
+        "omit": [
+          1,
+          2
+        ],
+        "kept_rows": 6,
+        "min_margin": "321459652613921902214623/5075086682030960000000000",
+        "pure_single": true,
+        "linear_plus_single": {
+          "feasible": true,
+          "b": "0"
+        }
+      },
+      {
+        "omit": [
+          4,
+          5
+        ],
+        "kept_rows": 6,
+        "min_margin": "1362737/10000000",
+        "pure_single": true,
+        "linear_plus_single": {
+          "feasible": true,
+          "b": "0"
+        }
+      }
+    ]
+  },
+  "sha256": {
+    "source/published.json": "4f163e3da685d11a7cfb7d0071e865ebfb8630506bce1e7f8eda44ec098b89f1",
+    "source/extra.json": "5232baa3eac4e675c62f7c3e9f60eab5d786a2cb1e1d3e13e9e0d64a2f53e8e7",
+    "drop.json": "2f0259de17bd29eb18e4e643784986fa27cf73b005723606d8ff4e95e4f7a64e",
+    "drop_missing.json": "54c926b70f2ecd05f096f814e5aacaec75913254cb35f472bddc47353f9cecc5"
+  },
+  "main_summary": {
+    "panels": 10,
+    "all_minimal_sets": 16,
+    "no_pure_term": 4,
+    "no_linear_plus_term": 3
+  }
+}

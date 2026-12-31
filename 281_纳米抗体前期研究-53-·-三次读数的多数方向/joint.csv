@@ -1,0 +1,9 @@
+panel,scope,eps,total,guaranteed_by_pair,undecided,max_failed,guaranteed_joint,max_agree,via_conflicts,minimum_positive_times_1e8
+DC,all,0,190,175,15,14,176,190,176,34043
+DC,adjacent,0,19,8,11,10,9,19,9,11108946
+DC,all,1/1000000,190,175,15,14,176,190,176,33743
+DC,adjacent,1/1000000,19,8,11,10,9,19,9,11108646
+DE,all,0,190,171,19,13,177,190,177,30415251
+DE,adjacent,0,19,10,9,7,12,19,11,30752946
+DE,all,1/1000000,190,171,19,13,177,190,177,30414951
+DE,adjacent,1/1000000,19,10,9,7,12,19,11,30752646

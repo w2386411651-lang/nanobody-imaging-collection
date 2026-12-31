@@ -1,0 +1,5 @@
+method,kd_orders,first_orders,second_recorded_orders,first_min,first_max,second_min,second_max,second_minus_first_min,second_minus_first_max,first_subset_min,second_observed_max,attain_both
+standard,2,102,2,133,138,10,143,-255/2,19/2,7/2,13/2,1
+standard_only,2,36,1,241/2,249/2,3,261/2,-121,19/2,2,3,1
+merged,10,3060,2,499/2,517/2,10,259,-497/2,9,15/2,15/2,1
+merged_alt,10,3060,2,499/2,517/2,10,259,-497/2,9,15/2,15/2,1

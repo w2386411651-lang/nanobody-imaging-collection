@@ -1,0 +1,148 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>两两能对上，三组能否共用一个半高点？</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+button{font:inherit;padding:3px 12px;background:white;border:1px solid #91aca7;border-radius:5px;color:#155049;cursor:pointer}button:hover{background:#dcf2e8}
+input[type=range]{vertical-align:middle;width:min(320px,60vw)}.hot{color:#a74123}.m{font-variant-numeric:tabular-nums}
+@media(max-width:560px){.fig{margin:16px -8px;width:calc(100% + 16px)}.trio b{font-size:18px}th,td{font-size:11.5px;padding:6px 2px}.trio>div{font-size:13px}table{line-height:1.55}article{overflow-wrap:anywhere}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期研究　30</b><span>01　重复数据　 ·　 2026.12.28</span></header>
+<h1>两两能对上，三组能共用一个半高点吗？</h1>
+<p class="lead">在已发表的 T27 纳米抗体数据中，三组同条件读数，两两都能用相同的半高点解释。把三组放在一起，结论取决于对曲线形状的假设。</p>
+<div class="actions"><label for="h">共同指数 h　<output id="read"></output></label><input type="range" min="100" max="200" value="200" step="1" id="h" aria-label="共同指数乘一百"><p><button onclick="setH(100)">1.00</button> <button onclick="setH(158)">1.58</button> <button onclick="setH(159)">1.59</button> <button onclick="setH(200)">2.00</button>　下页曲线同步变化</p></div>
+<div class="trio" aria-live="polite"><div><b>3 / 3</b>两两比较通过<br><span>共同指数从 1 到 2</span></div><div><b id="decision"></b>三组共用半高点<br><span>当前指数下的结论</span></div><div><b id="factor"></b>最大值除以最小值<br><span>允许分开时的最低倍数</span></div></div>
+<svg class="fig" id="bars" viewBox="0 0 680 244" role="img" aria-label="各对可用半高点范围和三组交集"></svg>
+<p class="small">绿色实线为每对曲线允许的范围。下排深色实线表示共同范围，橙色虚线表示两端之间的缺口。每条曲线的半高点是其净响应达到自身平台一半时的模型浓度。</p>
+<h2>为什么两两通过仍然不够</h2>
+<p>例如指数取 2 时，第 1 和第 2 组要求共同半高点至少为 <strong>1.412 nM</strong>，第 1 和第 3 组则要求至多为 <strong>1.018&nbsp;nM</strong>。单独比较时，第 1 组可以采用不同的解释。若要同时解释全部读数，就得给第 1 组一个固定的半高点。</p>
+<div class="note">这里用原表零浓度平均值固定基线。每点取两次读数之间的区间，再向两侧各扩展该组全距的 21%。各组净平台之比最多为 2。以上均为研究设定，未估计实验误差概率。</div>
+<p>固定指数为 2、平台之比最多为 2 时，放宽量达到全距的约 <strong>17.04%</strong>，三对就能各自通过。直到放宽至约 <strong>23.37%</strong>，三组才有共同解。21% 落在两者之间。</p>
+<p class="small">原始数据见 <a href="https://www.nature.com/articles/s41467-019-10714-y">Sigoillot 等，2019</a> 图 1 源表，T27 与 Biot-2PT-NBD1 的三个数据块。这里只检验指定模型能否同时容纳这些读数，不据此认定试验失败或原文结论错误。</p>
+<footer><span>公开体外数据二次分析　 ·　 本地审阅稿</span><b>01　/　04</b></footer></article>
+<article><header><b>纳米抗体　/　前期研究　30</b><span>02　共同解释　 ·　 2026.12.28</span></header>
+<h1>多大的差距才足以解释这三组读数？</h1>
+<p>允许每组有自己的半高点 K，其他条件保持不变。将最大 K 除以最小 K，在所有可行组合中求最小值。最小值等于 1 就说明三组有可能共用一个 K。</p>
+<svg class="fig" id="curve" viewBox="0 0 680 300" role="img" aria-label="指数 1 至 2 连续变化时半高点最小跨度"></svg>
+<p class="small">临界指数来自两条约束相交。用向外取整的区间运算检查整段，覆盖了图上各取样点之间的指数。图形按近似小数显示。<span class="web"><a href="#h">返回滑块</a></span></p>
+<h2>在指数取 2 时，确实能达到这个下限</h2>
+<table><thead><tr><th>数据块</th><th>半高点 K（nM）</th><th>净平台幅度（原表单位）</th></tr></thead><tbody>
+<tr><td>Data1</td><td>1.411407</td><td>0.886622</td></tr><tr><td>Data2</td><td>1.017533</td><td>1.773244</td></tr><tr><td>Data3</td><td>1.017533</td><td>1.513431</td></tr></tbody></table>
+<p>这组数经四舍五入，精确值可代回全部 26 个正浓度位置。第一组的半高点略低于上一页的 1.412，因为现在允许第一、二组各取自己的值。直接用上一页两个端点相除会高估最小差距。</p>
+<div class="note"><strong>指数不确定，结论也会变。</strong> 若只知道共同指数在 1 和 2 之间，则三组仍可能共用一个 K。1.3871 倍只适用于指数为 2 及第一页列出的限制，不能解释成测得的亲和力差异。</div>
+<h2>从三组推广到更多组</h2>
+<p>固定指数、基线和统一的倍数限制，要求所有配对横向重叠至少跨两倍。每条曲线的限制可以投影到同一个二维平面。由平面 Helly 定理，<strong>每三条都能同时解释，整组就有共同解。</strong> 这一结论也覆盖允许不同 K 的情形，前提是每条曲线全程只使用一组参数。</p>
+<footer><span>数学结果　 ·　 指数与最小跨度属于看到固定指数结果后的追查</span><b>02　/　04</b></footer></article>
+<article><header><b>纳米抗体　/　前期研究　30</b><span>03　覆盖范围　 ·　 2026.12.28</span></header>
+<h1>曲线很平滑，也可能没测到半高</h1>
+<p>回到另一个问题。同一个 NbE 在 μOR 与三种背景细胞上的读数，如果把它们解释为同一形状的横向平移，并允许有限纵向换算，最高浓度最多能覆盖各自净平台的多少？下表取两侧中较小的比例。</p>
+<h2>同一组原始数据，改变曲线形状假设</h2>
+<table><thead><tr><th>与 μOR 比较</th><th>非降曲线上限</th><th>Hill 指数 1</th><th>Hill 指数 2</th></tr></thead><tbody>
+<tr><td>δOR</td><td>50.077%</td><td class="hot">49.688%</td><td>50.073%</td></tr>
+<tr><td>κOR</td><td class="hot"><b class="hot">31.303%</b></td><td class="hot">31.060%</td><td class="hot">31.300%</td></tr>
+<tr><td>NOPR</td><td>50.826%</td><td>50.431%</td><td>50.822%</td></tr></tbody></table>
+<p class="small">本页用主设置。纵向换算最多 2.5 倍，每侧按全距的 17% 放宽，固定零点，要求正浓度交集至少跨两倍。表列各自能达到的最大值。不同列允许使用不同参数。</p>
+<div class="note"><strong>κOR 这一对只用末点就能排除半高。</strong> μOR 的末点净信号至少 76.695，κOR 的末点至多 9.603。两边平台比例最多为 2.5，所以覆盖率不超过 2.5 × 9.603 ÷ 76.695，约为 31.3%。这里需要假设存在有限正平台。</div>
+<h2>共同浓度区间里，净响应最少上升多少？</h2>
+<table><thead><tr><th>与 μOR 比较</th><th>严格递增且平滑</th><th>双对数凹</th><th>Hill 1</th><th>Hill 2</th></tr></thead><tbody>
+<tr><td>δOR</td><td>可逼近 0</td><td>0.561%</td><td>1.196%</td><td>2.204%</td></tr>
+<tr><td>κOR</td><td>可逼近 0</td><td>0.271%</td><td>0.415%</td><td>0.824%</td></tr>
+<tr><td>NOPR</td><td>可逼近 0</td><td>0.264%</td><td>0.402%</td><td>0.798%</td></tr></tbody></table>
+<p class="small">分母为 μOR 实测全距。双对数凹指把正浓度和正净响应都取对数后曲线向下弯或为直线。这一表优化上升量，与上表的最大覆盖是两个不同问题。</p>
+<p>即使把每十倍浓度的最大斜率限制到 μOR 数据自身所需的最低水平，仍能同时构造三条在共同区间几乎不升的平滑曲线。增加表列的形状条件后，这三个例子都出现了严格正的下限。</p>
+<p>改用次设置，三对的覆盖上限依次降到 43.75%、27.42% 和 44.41%。此时即使不指定 Hill 形状，也都无法让两侧同时达到各自净平台的一半。</p>
+<p class="small"><a href="https://www.nature.com/articles/s41467-024-52947-6">Yu 等，2024</a> 图 1b 报告三种背景未见高于对照细胞的结合。这里使用背景做压力测试。模型允许某种平台，不表示该平台具有真实的特异结合意义。</p>
+<footer><span>覆盖率的分母是模型净平台　 ·　 上升幅度的分母是实测极差</span><b>03　/　04</b></footer></article>
+<article><header><b>纳米抗体　/　前期研究　30</b><span>04　全体检查　 ·　 2026.12.28</span></header>
+<h1>把能解释和不能解释的都列出来</h1>
+<p>按计算前确定的范围，取四份已发表工作簿中的 118 对比较。下表列出主设置的结果。每格两个数分别对应 Hill 指数 1 和 2。各行存在读数复用，不能当作独立样本计算成功率。</p>
+<table><thead><tr><th>来源及比较</th><th>对数</th><th>存在解</th><th>同 K 可行</th><th>均含半高点</th></tr></thead><tbody>
+<tr><td>结合及背景</td><td>18</td><td>16 / 16</td><td>11 / 10</td><td>14 / 15</td></tr>
+<tr><td>同条件列间</td><td>31</td><td>25 / 23</td><td>25 / 23</td><td>25 / 23</td></tr>
+<tr><td>功能读数</td><td>15</td><td>15 / 15</td><td>6 / 1</td><td>15 / 15</td></tr>
+<tr><td>CFTR 不同状态</td><td>18</td><td>16 / 17</td><td>11 / 7</td><td>13 / 15</td></tr>
+<tr><td>CFTR 同状态</td><td>36</td><td>34 / 30</td><td>25 / 17</td><td>29 / 28</td></tr>
+</tbody></table>
+<p class="small">同 K 可行与两组正浓度范围均包含各自 K 分开检验。主设置 H=2.5、d=0.17，次设置 H=2、d=0.21。前两页的 T27 用次设置，在主设置下，指数为 2 时，第一组与第三组单独比较就已无法共用 K。</p>
+<h2>哪些结果经得起核查</h2>
+<p>两种不同的精确消元方法核对了全部 472 项配对计算。独立读表与数值求解复核了 18 对直接比较的 72 项结果。T27 的三组数据另用第二种读表方法核对了 29 个横坐标位置，包括三个零点。</p>
+<p>27 个允许重叠的分组中，要求同 K 时，按三条曲线、设置和指数去重，共有 <strong>8 种</strong>两两通过而三条合并失败的组合，都在 CFTR 工作簿。放开 K 后，真实数据中没有这种组合。合成例子仅用于说明数学上仍可能发生。</p>
+<div class="note"><strong>证据边界。</strong> 同一份公开数据可以检验逻辑能否成立。它无法决定哪种指数最接近实际，也无法证明所用容差是实验误差的正确范围。尚无新实验、独立盲测或临床结论。</div>
+<h2>复核时先看哪几格</h2><p>在第一张表中，第 2 组第 37 行与第 1 组第 34 行共同限制 K 的下界。第 3 组的第 33、40 行限制上界。先检查这四行，再由其余所有读数确认对应配对的界限可以达到。</p>
+<h2>原始资料与复核入口</h2>
+<p class="small"><a href="https://www.nature.com/articles/s41467-019-10714-y">Sigoillot 等 · CFTR</a>　<a href="https://www.nature.com/articles/s41467-024-52947-6">Yu 等 · NbE</a>　<a href="https://www.nature.com/articles/s41467-026-72093-5">Harvey 等 · 结合对照</a>　<a href="https://www.nature.com/articles/s41467-024-49000-x">Schlimgen 等 · 功能对照</a>　<a href="https://encyclopediaofmath.org/wiki/Helly_theorem">Helly 定理</a></p>
+<p class="web"><a href="output/pdf/nanobody_coverage_zh.pdf">保存四页简报</a>　<a href="研究结果.md">完整报告</a>　<a href="theorem.md">联合证明</a>　<a href="shape_notes.md">覆盖与形状</a>　<a href="pairs.csv">全部配对</a>　<a href="README.md">复算</a></p>
+<p class="small">原表归原作者。二次分析、推导、图表及文稿全部结果仅供本地查看。</p>
+<footer><span>同一研究的多种检验　 ·　 本次分析未对外发布</span><b>04　/　04</b></footer></article>
+<script>const data=[[[0.06309148264984227,0.009500000000000001,0.027500000000000004,1.044,32],[0.6309148264984227,0.0645,0.0865,1.044,33],[3.154574132492114,0.49050000000000005,0.5195,1.044,34],[6.309148264984228,0.6055,0.6305000000000001,1.044,35],[31.545741324921135,0.7165,0.8055,1.044,36],[63.09148264984227,0.9305,1.0295,1.044,37],[315.45741324921136,0.7065,0.8475,1.044,38],[630.9148264984227,0.7745,1.0135,1.044,39],[1261.8296529968454,0.8785000000000001,1.0435,1.044,40]],[[0.0062914844757620565,0.04,0.04600000000000001,2.482,32],[0.06291484475762056,0.04600000000000001,0.05000000000000001,2.482,33],[0.6291484475762056,0.318,0.321,2.482,34],[6.291484475762057,1.678,1.719,2.482,35],[31.45742237881028,2.103,2.236,2.482,36],[62.91484475762056,2.294,2.341,2.482,37],[314.5742237881028,2.203,2.437,2.482,38],[629.1484475762056,2.261,2.476,2.482,39]],[[0.06291484475762056,0.07950000000000002,0.0925,1.633,32],[0.6291484475762056,0.7615,0.7735,1.633,33],[3.1457422378810285,1.0815,1.2054999999999998,1.633,34],[6.291484475762057,1.2165,1.2705000000000002,1.633,35],[31.45742237881028,1.3555000000000001,1.5995000000000001,1.633,36],[62.91484475762056,1.5015,1.6295000000000002,1.633,37],[314.5742237881028,1.2535,1.2765000000000002,1.633,38],[629.1484475762056,1.0895,1.2675,1.633,39],[1258.2968951524113,1.0964999999999998,1.1705,1.633,40]]],el=id=>document.getElementById(id),crit=1.588641362564;
+const ink="#173c49",teal="#00695f",rust="#ac492b",grey="#60747c",rule="#cfdddc";
+const line=(x,y,u,v,c=rule,w=1,extra="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+c+'" stroke-width="'+w+'" '+extra+'/>';
+const text=(x,y,t,c=ink,size=15,anc="start")=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+c+'" text-anchor="'+anc+'">'+t+'</text>';
+const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>';
+function fit(keys,h){
+ let lo=0,hi=Infinity;
+ for(let i of keys)for(let [x,l,z,d]of data[i])for(let j of keys)for(let [y,q,u,e]of data[j]){
+  let a=l-.21*d,b=(u+.21*e)*(i===j?1:2);
+  if(a<=0)continue;
+  let slope=a*x**(-h)-b*y**(-h),right=b-a;
+  if(slope>0)hi=Math.min(hi,right/slope);else if(slope<0)lo=Math.max(lo,right/slope);else if(right<0)hi=-1;
+ }
+ return [lo**(1/h),hi**(1/h)]
+}
+function spread(h){
+ let [i,j,m,n]=[data[1][5],data[0][2],data[2][1],data[2][8]],
+ a=i[1]-.21*i[3],b=2*(j[2]+.21*j[3]),c=m[1]-.21*m[3],d=n[2]+.21*n[3],
+ U=(d-c)/(c*m[0]**(-h)-d*n[0]**(-h));
+ return Math.max(1,((a-b)/U+a*i[0]**(-h))/(b*j[0]**(-h)))**(1/h)
+}
+function draw(){
+ let h=+el('h').value/100,levels=[[0,1],[0,2],[1,2],[0,1,2]].map(p=>fit(p,h)),join=h<=crit;
+ el('read').textContent=h.toFixed(2);
+ el('factor').textContent=spread(h).toFixed(4)+' 倍';
+ el('decision').textContent=join?'有共同解':'没有共同解';
+ el('decision').style.color=join?teal:rust;
+ let s='',X=x=>105+Math.log(x/.55)/Math.log(6/.55)*385;
+ for(let x of [.6,1,1.5,2,3,4,5,6])s+=line(X(x),22,X(x),211)+text(X(x),234,x,grey,14,'middle');
+ s+=text(105,14,'同一半高点的允许区间',grey,14)+text(670,14,'nM  ·  对数轴',grey,14,'end');
+ levels.forEach(([l,r],i)=>{
+  let y=49+45*i,c=r>=l?(i===3?ink:teal):rust;
+  s+=text(5,y+5,['1 与 2','1 与 3','2 与 3','三组一起'][i],ink,17);
+  s+=line(X(l),y,X(r),y,c,r>=l?7:2,r>=l?'':'stroke-dasharray="4 3"')+dot(X(l),y,5,c)+dot(X(r),y,5,c);
+  s+=text(670,y+5,l<=r?l.toFixed(3)+' – '+r.toFixed(3):'无交集',c,17,'end')
+ });
+ el('bars').innerHTML=s;
+ let Y=y=>242-(y-1)*475,F=x=>59+(x-1)*576;
+ s='';
+ for(let i=0;i<=4;i++){let y=1+i/10;s+=line(59,Y(y),635,Y(y))+text(49,Y(y)+5,y.toFixed(1),grey,15,'end')}
+ for(let i=0;i<=5;i++){let x=1+i/5;s+=text(F(x),267,x.toFixed(1),grey,15,'middle')}
+ s+=text(59,25,'所需最小倍数',ink,16)+text(635,293,'共同指数 h',grey,14,'end');
+ s+=line(F(crit),40,F(crit),244,rust,1.6,'stroke-dasharray="5 4"')+text(F(crit)-10,69,'临界指数 1.58864',rust,16,'end');
+ for(let i=0;i<400;i++){let x=1+i/400,u=1+(i+1)/400;s+=line(F(x),Y(spread(x)),F(u),Y(spread(u)),x<crit?teal:rust,4,'stroke-linecap="round"')}
+ s+='<rect x="60" y="86" width="180" height="59" fill="white"/>'+dot(F(h),Y(spread(h)),7,ink)+text(73,108,'h = '+h.toFixed(2),grey,16)+text(73,138,spread(h).toFixed(4)+' 倍',ink,26);
+ el('curve').innerHTML=s;
+}
+el('h').oninput=draw;
+function setH(x){el('h').value=x;draw()}
+draw();</script></body></html>

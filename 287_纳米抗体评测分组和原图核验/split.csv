@@ -1,0 +1,13 @@
+﻿mode,tolerance,max_match,key16_min,key16_max,core45_min,core45_max,both51_min,both51_max,trace59_min,trace59_max,panel57_min,panel57_max,agree57_min,agree57_max
+actual,0,110,,,,,,,,,,,,
+actual,0.00001,114,1,12,3,27,3,33,3,36,3,34,3,34
+actual,0.0001,114,1,12,3,27,3,33,3,36,3,34,3,34
+actual,0.005,114,1,12,3,27,3,33,3,36,3,34,3,34
+actual,0.05,114,1,12,3,28,3,34,3,37,3,35,3,35
+actual,0.5,114,0,15,0,37,0,43,0,47,0,47,0,46
+actual_archived,0,94,,,,,,,,,,,,
+actual_archived,0.00001,114,4,4,11,11,13,13,15,15,13,13,14,14
+actual_archived,0.0001,114,4,4,11,11,13,13,15,15,13,13,14,14
+actual_archived,0.005,114,4,4,11,11,13,13,15,15,13,13,14,14
+actual_archived,0.05,114,3,5,9,13,11,15,13,17,11,15,12,16
+actual_archived,0.5,114,2,7,6,19,7,21,8,24,7,23,8,23

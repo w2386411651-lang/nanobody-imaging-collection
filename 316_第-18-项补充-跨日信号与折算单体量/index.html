@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' file:">
+<title>单体更少，图上信号为什么更高？｜第 18 项复查</title><style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+.plots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0 6px}
+figure{margin:0;padding:0 6px;border:1px solid #cbdcda}
+figcaption{padding:8px 4px 2px;font-size:14px;font-weight:bold;color:#214c53}
+svg{display:block;width:100%;height:auto}
+.red{color:#a73a1e}figure rect{fill:#ffedbb;fill-opacity:.21;stroke:#b34b21;stroke-width:3}
+article{font-variant-numeric:tabular-nums}
+.actions h2{margin:0 0 8px}.actions output{min-width:50px;display:inline-block}input{vertical-align:middle}
+.grid{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.grid div{line-height:1.67;padding:10px 15px;background:#f0f7f6;border-top:2px solid #5d9185}
+.grid b{display:block;color:#006655;font-size:19px}
+@media(max-width:565px){.grid,.plots{grid-template-columns:1fr}.wide{letter-spacing:-.05em}input{max-width:44vw}.actions{padding:10px}}
+@media print{h1{margin:18px 0 9px;font-size:30px}h2{margin:17px 0 7px}.small{font-size:13px;line-height:1.6}.lead{font-size:16px}header,footer{font-size:12.8px}tr td,tr th{padding:8px 9px}.note{margin:13px 0;padding:11px 15px}.web{display:none}}
+</style></head><body>
+<article>
+<header><b>纳米抗体　/　第 18 项复查</b><span>体外数据再分析　·　2026.12.28</span></header>
+<h1>单体更少，图上信号为什么更高？</h1>
+<p class="lead">按公开的单体峰和可溶浓度折算，同一种双特异性纳米抗体在第 7 天的单体输入量低于第 3 天，图上结合信号却更高。<strong>这个差异能排除一种简单解释，还不足以说明单体活性增强。</strong></p>
+<h2>先看两条清楚分开的线</h2>
+<p>取原文图 5C 右侧 S5 同一受体的两天读数。第 3 天看深绿线，第 7 天看蓝线。方框标出<span id="time">约 147 秒</span>处的读图范围，纵轴均为响应单位（RU）。</p>
+<div class="plots">
+<figure><figcaption>第 3 天　深绿线 · 第 2 档</figcaption>
+<svg viewBox="2677 1697 556 339" role="img" aria-label="第3天图形局部和截面位置"><image href="source/inputs/mdpi.png" width="4053" height="2501"/><rect id="mark3" x="2938" y="1853" width="18" height="27" rx="2"/></svg></figure>
+<figure><figcaption>第 7 天　蓝线 · 第 3 档</figcaption>
+<svg viewBox="2677 2037 556 339" role="img" aria-label="第7天图形局部和截面位置"><image href="source/inputs/mdpi.png" width="4053" height="2501"/><rect id="mark7" x="2938" y="2148" width="18" height="29" rx="2"/></svg></figure>
+</div>
+<p class="small">局部取自 <a href="https://www.mdpi.com/2073-4468/14/3/74">Trenker 等，2025，图 5C</a>，© 原作者，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。标注及下表为本次复读，横向框宽为方便观察而放大。</p>
+<table><thead><tr><th>同一受体 α</th><th>名义档位</th><th>折算输入¹</th><th>信号范围（RU）</th></tr></thead>
+<tbody><tr><td>第 3 天</td><td>6.3</td><td>≥ 5.177</td><td id="day3">46.66 – 60.09</td></tr>
+<tr><td>第 7 天</td><td>13</td><td>≤ 5.041</td><td id="day7">67.80 – 82.16</td></tr></tbody></table>
+<p class="small">¹ 名义档位以 nM 标示。用档位乘以单体峰保留率与可溶浓度保留率之比，得到条件性输入估计。各百分数均给末位半格余量。信号区间覆盖两种图像版本及读图余量。</p>
+<div class="note" id="ratioMsg">第 7 天信号下界仍比第 3 天上界高 <strong>12.83%</strong>。若信号标尺不变，任何随输入不下降的同一条曲线都无法同时穿过这两个区间。</div>
+<div class="actions"><label for="where">切换截面　<select id="where"></select></label><p class="small">表中信号及方框随截面移动。打印时默认展示偏移 +23 处。<a href="source/inputs/mdpi.png">查看完整原图</a></p></div>
+<h2>换档位、换时间，差异还在吗？</h2>
+<p>蓝线与深绿线在原有 37 处中有 <strong>35 处</strong>反序，改看深绿线与红线则有 <strong>31 处</strong>。另取更晚的 12 个互不重叠窗口，两种比较均为 <strong>12/12</strong>。它们来自同一张图，不能按独立样本计数。</p>
+<p>即使不让两天的时刻一一对齐，用约 120 至 180 秒内第 7 天最低的蓝线下界与第 3 天最高的深绿线上界比较，前者仍高 <strong>9.37%</strong>。在追加的晚段窗口，这个差距为 <strong>6.23%</strong>。</p>
+<footer><span>图中右侧组 S5　·　不使用最高档、另一受体或起点</span><b>01 / 02</b></footer></article>
+<article>
+<header><b>能从图中推断什么</b><span>跨日标尺、舍入误差与相容反例</span></header>
+<h1>两种读数给出的范围没有重叠</h1>
+<p>记 q 为单体峰保留率 M 除以可溶浓度保留率 C。只有在两天按相同可溶总量基准换算、峰面积与单体量成比例时，q 才能用来缩放图中的输入。两天之比记为 r。</p>
+<div class="grid"><div>由浓度和单体峰推算<b>0.3882 ≤ r ≤ 0.4718</b>第 3 天 M/C 为 42/50，第 7 天为 9/25。四数分别允许 ±0.5 个百分点。</div>
+<div>由三档信号反推<b>0.4921 &lt; r &lt; 2.0323</b>若跨日标尺相同，只要求相同输入对应相同信号，且信号随输入不下降。</div></div>
+<p class="small">端点显示到四位小数。推算须用未舍入值。以第 7 天深绿线高于第 3 天红线为例，必须有 6.3 × r &gt; 3.1。上界来自反方向比较。不同时间允许使用不同的响应曲线。</p>
+<h2>哪些变化能让两者相容？</h2>
+<table class="wide"><thead><tr><th>三档联合检验</th><th>图上要求的 r 下界</th><th>四数各自总余量²</th></tr></thead>
+<tbody><tr><td>印刷值，只要求非降</td><td>&gt; 0.4921</td><td>&gt; 0.7220 个百分点</td></tr>
+<tr><td>精确二倍，只要求非降</td><td>&gt; 0.5000</td><td>&gt; 0.8073 个百分点</td></tr>
+<tr><td>印刷值，单位输入响应不增</td><td>≥ 0.5468</td><td>≥ 1.2899 个百分点</td></tr></tbody></table>
+<p class="small">² 固定纵轴，每项百分数可分别往最有利方向偏移。最后一行还要求总体响应非降。阈值针对第 3、7 天三档数据。末位半格只是舍入假设，原文没有提供对应的实际误差。</p>
+<div class="actions">
+<h2>调节四个百分数的允许误差</h2>
+<label>档位　<select id="spacing"><option value="print">按印刷值</option><option value="strict">精确二倍</option><option value="loose">舍入边界示例</option></select></label>
+<label>曲线　<select id="shape"><option value="None">非降</option><option value="1">非降且单位响应不增</option></select></label><br>
+<label>总余量　<input id="err" type="range" min="0" max="1.6" step=".001" value=".5"> <output id="pct"></output> 个百分点</label>
+<p id="live" aria-live="polite"></p><p class="small">这里只看两天的低三档。两天共用档位。舍入边界示例取 3.05、6.35、13.5。按所选余量把 r 调到最大，再求能解释 49 个截面的最小跨日标尺比。</p></div>
+<p><strong>四个数的各自余量再增加 0.23 个百分点，就可能改变结论。</strong>按印刷值、只要求非降时，如果四项都能在半格之外再偏这么多，而且方向刚好有利，就能同时解释两天的三档曲线。跨日不变的乘法偏差会在比值中抵消。</p>
+<h2>反例显示，单靠这张图无法确定原因</h2>
+<p>保留原文四个百分数的中心值，让第 7 天的纵向乘数为第 3 天的 <strong>1.1283 倍</strong>，就可以同时容纳右侧组所选的 516 处读数或上界，包含对照和另一受体。这个比例给出一种可能解释，无法证明仪器漂移或活性改变。</p>
+<div class="note"><b>对上一版的修正</b>　原图中间组 S4 去掉最高档后，只要求非降就能相容。即使再要求单位输入响应不增，两图外包的微小冲突也会在去掉约 90 秒的一处截面后消失。中间组的证据较弱。</div>
+<p class="small">资料来自同一篇文章。右侧组跨日比较及追加读图属于事后分析。缺少原始信号和逐日校准记录。图形复读、数学计算和文稿均有 详见随附的中文报告、推导与逐点构造。</p>
+<p class="web"><a href="研究结果.md">中文报告</a>　<a href="证据与计算.md">推导与限制</a>　<a href="pairs.csv">逐点比较</a>　<a href="README.md">复算说明</a></p>
+<footer><span>第 18 项补充　·　探索性复查　·　仅供本地审阅</span><b>02 / 02</b></footer></article>
+<script>
+const data={"print":[[1.0,0.7530426772414569],[0.4920634920634921,0.2958255514235399],[0.23846153846153847,0.20328147561382962],[2.032258064516129,1.0652001431752196],[0.4846153846153846,0.44115114354750473],[4.193548387096774,1.8219906548814846],[2.0634920634920637,1.128258051677774]],"strict":[[1.0,0.7530426772414569],[0.5,0.44115114354750473],[0.25,0.20328147561382962],[2.0,1.128258051677774],[4.0,1.8219906548814846]],"loose":[[1.0,0.7530426772414569],[0.48031496062992124,0.2958255514235399],[0.22592592592592592,0.20328147561382962],[2.081967213114754,1.0652001431752196],[0.4703703703703703,0.44115114354750473],[4.426229508196721,1.8219906548814846],[2.125984251968504,1.128258051677774]],"read":[[-10,37.709843934344555,59.09844461598434,58.88561369231702,79.19221765747366,[1866.0,1887.0],[2165.0,2184.0]],[-9,38.704662570699895,60.093263252339675,59.876179739397834,80.18278370455448,[1864.0,1885.0],[2163.0,2182.0]],[-8,39.699481207055236,61.088081888695015,61.362028810019055,81.17334975163529,[1862.0,1883.0],[2161.0,2179.0]],[-7,40.694299843410576,61.088081888695015,62.35259485709987,82.1639157987161,[1862.0,1881.0],[2159.0,2177.0]],[-6,41.68911847976591,61.088081888695015,63.34316090418068,82.84909983274706,[1862.0,1879.0],[2158.0,2175.0]],[-5,42.68393711612125,61.088081888695015,63.83844392772108,83.15448184579691,[1862.0,1877.0],[2157.0,2174.0]],[0,46.663211661542604,61.088081888695015,68.29599113958474,83.15448184579691,[1862.0,1869.0],[2157.0,2165.0]],[10,46.663211661542604,61.088081888695015,67.80070811604433,82.84909983274706,[1862.0,1869.0],[2158.0,2166.0]],[11,46.663211661542604,61.088081888695015,67.80070811604433,82.84909983274706,[1862.0,1869.0],[2158.0,2166.0]],[12,46.663211661542604,61.088081888695015,67.80070811604433,82.84909983274706,[1862.0,1869.0],[2158.0,2166.0]],[13,46.663211661542604,61.088081888695015,67.80070811604433,82.84909983274706,[1862.0,1869.0],[2158.0,2166.0]],[14,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[15,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[16,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[17,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[18,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[19,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[20,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[21,46.663211661542604,61.088081888695015,67.80070811604433,82.1639157987161,[1862.0,1869.0],[2159.0,2166.0]],[22,46.663211661542604,60.59067257051735,67.80070811604433,82.1639157987161,[1863.0,1869.0],[2159.0,2166.0]],[23,46.663211661542604,60.093263252339675,67.80070811604433,82.1639157987161,[1864.0,1869.0],[2159.0,2166.0]],[24,46.663211661542604,60.093263252339675,67.80070811604433,82.1639157987161,[1864.0,1869.0],[2159.0,2166.0]],[25,46.663211661542604,60.093263252339675,67.80070811604433,82.1639157987161,[1864.0,1869.0],[2159.0,2166.0]],[26,46.663211661542604,60.093263252339675,67.80070811604433,82.1639157987161,[1864.0,1869.0],[2159.0,2166.0]],[27,46.663211661542604,60.093263252339675,67.80070811604433,82.1639157987161,[1864.0,1869.0],[2159.0,2166.0]],[28,46.663211661542604,60.093263252339675,67.30542509250392,82.1639157987161,[1864.0,1869.0],[2159.0,2167.0]],[29,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[30,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[31,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[32,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[33,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[34,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[35,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[36,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[37,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[38,46.663211661542604,60.093263252339675,66.81014206896351,82.1639157987161,[1864.0,1869.0],[2159.0,2168.0]],[39,46.663211661542604,60.093263252339675,66.81014206896351,81.85295392127853,[1864.0,1869.0],[2160.0,2168.0]],[50,45.668393025187264,60.093263252339675,65.81957602188271,81.85295392127853,[1864.0,1871.0],[2160.0,2170.0]],[55,45.668393025187264,60.093263252339675,65.81957602188271,80.85680800981001,[1864.0,1871.0],[2162.0,2170.0]],[60,45.668393025187264,60.093263252339675,65.81957602188271,80.85680800981001,[1864.0,1871.0],[2162.0,2170.0]],[65,45.668393025187264,60.093263252339675,65.81957602188271,80.85680800981001,[1864.0,1871.0],[2162.0,2170.0]],[70,45.668393025187264,60.093263252339675,65.81957602188271,81.17334975163529,[1864.0,1871.0],[2161.0,2170.0]],[75,44.67357438883193,59.59585393416201,65.3242929983423,80.18278370455448,[1865.0,1873.0],[2163.0,2171.0]],[80,44.67357438883193,59.59585393416201,65.3242929983423,80.18278370455448,[1865.0,1873.0],[2163.0,2171.0]],[85,44.67357438883193,59.59585393416201,65.3242929983423,79.86066209834148,[1865.0,1873.0],[2164.0,2171.0]],[90,44.67357438883193,59.59585393416201,65.3242929983423,80.18278370455448,[1865.0,1873.0],[2163.0,2171.0]],[95,44.67357438883193,59.59585393416201,63.83844392772108,79.86066209834148,[1865.0,1873.0],[2164.0,2174.0]],[100,44.67357438883193,59.59585393416201,63.83844392772108,79.19221765747366,[1865.0,1873.0],[2165.0,2174.0]],[105,44.67357438883193,59.09844461598434,63.83844392772108,79.19221765747366,[1866.0,1873.0],[2165.0,2174.0]]]};
+const by=id=>document.getElementById(id);
+for(const [d]of data.read){
+ const el=document.createElement('option');el.value=d;el.textContent='约 '+Math.round(100+d*2/.973)+' 秒　'+(d>=0?'+':'')+d;by('where').append(el)
+}
+by('where').value='23';
+function section(){
+ const [d,a,b,c,h,m,n]=data.read.find(v=>v[0]==+by('where').value);
+ by('time').textContent='约 '+Math.round(100+d*2/.973)+' 秒';
+ for(const [i,l,u,v]of [[3,a,b,m],[7,c,h,n]]){
+ by('day'+i).textContent=l.toFixed(2)+' – '+u.toFixed(2);
+ const rect=by('mark'+i);rect.setAttribute('x',2901+2*d-9);rect.setAttribute('y',v[0]-11);rect.setAttribute('height',v[1]-v[0]+22)
+ }
+ by('ratioMsg').innerHTML=c>b?'第 7 天信号下界仍比第 3 天上界高 <strong>'+((c/b-1)*100).toFixed(2)+'%</strong>。若信号标尺不变，任何随输入不下降的同一条曲线都无法同时穿过这两个区间。':'这处的两条信号区间重叠。只看这一处，无法确认两天信号的高低。';
+}
+function inspect(){
+ const w=+by('err').value, r=(9+w)*(50+w)/((25-w)*(42-w)), p=by('shape').value==='1';
+ by('pct').textContent=w.toFixed(3);
+ const g=Math.max(...data[by('spacing').value].map(([t,y])=>p?y/Math.max(1,r*t):r*t<=1+1e-12?y:0));
+ by('live').innerHTML='r 最高可到 <b>'+r.toFixed(5)+'</b>。'+(g>1?'<strong class="red">固定标尺不能解释。</strong> 第 7 天与第 3 天的标尺之比至少要达到 '+g.toFixed(5)+'。':'<strong>固定标尺可相容。</strong> 在此 r 下纵向乘数之比的下界为 '+g.toFixed(5)+'。')
+}
+by('where').onchange=section;for(const name of ['shape','err','spacing'])by(name).oninput=inspect;
+window.addEventListener('beforeprint',()=>{by('where').value='23';section()});inspect();section();
+</script></body></html>

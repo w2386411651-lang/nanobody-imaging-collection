@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self' file:;style-src 'unsafe-inline'">
+<title>高清原图 · 四处读数复核</title><style>
+*{box-sizing:border-box}body{margin:0;color:#193c43;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;background:#f4f6f3}
+main{max-width:1160px;margin:auto;padding:24px}h1{font:700 clamp(26px,3vw,38px)/1.5 SimSun,serif;margin:16px 0 7px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #175356;padding-bottom:10px}
+a{color:#08634f;text-underline-offset:4px}p{margin:4px 0 10px}label{display:inline-block;background:#dceee9;padding:7px 15px;border-radius:4px;margin:7px 16px 9px 0;cursor:pointer}input{accent-color:#006a52}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:10px 0 24px}section{background:#fff;padding:16px;border:1px solid #d0ddd8}
+h2{margin:0;color:#006659;font-size:20px}.crop{position:relative;width:100%;aspect-ratio:546 / 348;overflow:hidden}
+img{position:absolute;width:742.3076923076923%;height:auto}i{display:block;position:absolute;width:1.6483516483516483%;outline:2px solid #cf4605}
+i:before,i:after{position:absolute;content:"";top:50%;left:50%;height:2px;width:29px;background:#cf4605;transform:translateX(-145%)}i:after{transform:translateX(45%)}
+main:has(input:not(:checked)) i{display:none}small,footer{font-size:14px;color:#466369}footer{border-top:1px solid #97afad;padding-top:12px}@media(max-width:720px){.grid{grid-template-columns:1fr;gap:12px}main{padding:13px}section{padding:9px}body{font-size:15px}}
+</style></head><body><main>
+<nav><a href="index.html">返回交互图</a><a href="inputs/mdpi.png">打开完整版原图</a></nav>
+<h1>原图的哪四处决定了结论？</h1>
+<p>下图展示原论文图 5C 中间组。横坐标取 100 秒附近的 9 列，橙框指向读到的线带。图例按从低到高编号。计算边界另向上下各留 11 个高清像素，包含坐标与读图余量。</p>
+<label><input type="checkbox" checked> 显示定位框</label><small>像素坐标以原图左上角为零点。框外图线保留用于核对。</small>
+<div class="grid"><section><h2>α · 对照第 3 档</h2><p>用信号上界 97.230 RU</p><div class="crop"><img src="inputs/mdpi.png" alt="图 5C α · 对照第 3 档的曲线" style="left:-291.2087912087912%;top:-388.2183908045977%"><i style="left:38.27838827838828%;top:27.873563218390803%;height:2.2988505747126435%"></i></div>
+<small>中心列 1803　·　像素行 1448–1455</small></section>
+<section><h2>α · 第 7 天第 3 档</h2><p>用信号下界 77.725 RU</p><div class="crop"><img src="inputs/mdpi.png" alt="图 5C α · 第 7 天第 3 档的曲线" style="left:-291.2087912087912%;top:-583.3333333333334%"><i style="left:38.27838827838828%;top:30.74712643678161%;height:2.2988505747126435%"></i></div>
+<small>中心列 1803　·　像素行 2137–2144</small></section>
+<section><h2>β · 对照第 7 档</h2><p>用信号下界 23.834 RU</p><div class="crop"><img src="inputs/mdpi.png" alt="图 5C β · 对照第 7 档的曲线" style="left:-392.3076923076923%;top:-388.2183908045977%"><i style="left:38.27838827838828%;top:61.49425287356322%;height:2.8735632183908044%"></i></div>
+<small>中心列 2355　·　像素行 1565–1574</small></section>
+<section><h2>β · 第 7 天可见上缘</h2><p>用信号上界 15.118 RU</p><div class="crop"><img src="inputs/mdpi.png" alt="图 5C β · 第 7 天可见上缘的曲线" style="left:-392.3076923076923%;top:-583.3333333333334%"><i style="left:38.27838827838828%;top:75.28735632183908%;height:2.2988505747126435%"></i></div>
+<small>中心列 2355　·　像素行 2292–2299</small></section></div>
+<p><strong>关键限制</strong>　β 右下图只提供可见信号的上界。如果最高档曲线没有显示，不能将它限定在这个框下。删去任意一处 β 约束，其他选点即可相容。</p>
+<footer>© 2025 Trenker 等，<a href="https://doi.org/10.3390/antib14030074">Antibodies 14(3), 74，图 5</a>　·　<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　·　<a href="https://mdpi-res.com/antibodies/antibodies-14-00074/article_deploy/html/images/antibodies-14-00074-g005.png">期刊原图</a>。原图文件未更动，网页以局部视窗呈现，中文说明及定位框为本次添加。</footer>
+</main></body></html>

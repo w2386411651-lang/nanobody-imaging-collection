@@ -1,0 +1,145 @@
+{
+  "FcRn_A": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "FcRn_B": {
+    "infimum": 0.008468531164368187,
+    "pair": [
+      262,
+      265
+    ],
+    "origin": 0.0
+  },
+  "S10_B_Tb": {
+    "infimum": 7.519105338360532e-09,
+    "pair": [
+      286,
+      287
+    ],
+    "origin": 0.0
+  },
+  "S10_B_d2": {
+    "infimum": 7.519076916651102e-09,
+    "pair": [
+      257,
+      258
+    ],
+    "origin": 0.0
+  },
+  "S10_C_Tb": {
+    "infimum": 7.931907930469606e-07,
+    "pair": null,
+    "origin": 7.931907930469606e-07
+  },
+  "S10_C_d2": {
+    "infimum": 7.931907930469606e-07,
+    "pair": null,
+    "origin": 7.931907930469606e-07
+  },
+  "BLI_1": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "BLI_6": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "BLI_7": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "BLI_13": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "SPR_1": {
+    "infimum": 1.0994999968261254e-05,
+    "pair": [
+      26,
+      27
+    ],
+    "origin": 0.0
+  },
+  "SPR_5": {
+    "infimum": 0.0005002000000047246,
+    "pair": [
+      42,
+      43
+    ],
+    "origin": 0.0
+  },
+  "SPR_6": {
+    "infimum": 1.1680000028047033e-05,
+    "pair": [
+      372,
+      374
+    ],
+    "origin": 0.0
+  },
+  "SPR_7": {
+    "infimum": 0.0005042500000058681,
+    "pair": [
+      107,
+      108
+    ],
+    "origin": 0.0
+  },
+  "SPR_13": {
+    "infimum": 9.295000012343735e-06,
+    "pair": [
+      150,
+      151
+    ],
+    "origin": 0.0
+  },
+  "ben_A": {
+    "infimum": 5.822787264999988,
+    "pair": [
+      206,
+      244
+    ],
+    "origin": 0.0
+  },
+  "ben_B": {
+    "infimum": 5.859657344999988,
+    "pair": [
+      211,
+      253
+    ],
+    "origin": 0.0
+  },
+  "ben_C": {
+    "infimum": 0.12110136000001148,
+    "pair": [
+      299,
+      310
+    ],
+    "origin": 0.0
+  },
+  "c1r_A": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "c1r_B": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "met_human": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  },
+  "met_LS1": {
+    "infimum": 0.0,
+    "pair": null,
+    "origin": 0.0
+  }
+}

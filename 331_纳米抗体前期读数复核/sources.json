@@ -1,0 +1,14 @@
+{
+  "2026.xml": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13617156.1/PMC13617156.1.xml",
+    "b0ba8cbbbc6ccc7e3c120665cb51ffb5467985ead893619c4b76f1fadf972f0a"
+  ],
+  "2026.docx": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13617156.1/41181_2026_469_MOESM1_ESM.docx",
+    "f13a4a45f11b557e79111a833a15b5245aba10849281d4460ba8a41d566b66e0"
+  ],
+  "2026.pdf": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13617156.1/PMC13617156.1.pdf",
+    "663748fee48c4a73607f66bcf923834fb1441dd0761acd1838097865e7303505"
+  ]
+}

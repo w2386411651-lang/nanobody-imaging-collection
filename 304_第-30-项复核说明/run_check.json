@@ -1,0 +1,19 @@
+{
+ "full": true,
+ "python": "3.12.14",
+ "outputs": {
+  "alt_hill.json": "f370555994dc9ca94d5267ed68605112b63df876461e89c4a3bfba7639152964",
+  "audit.json": "387439958e17bb07891b72007175ab8d29d091c6fdd6f5b6a8dfbead4428e5a5",
+  "cohort.json": "22b7d01b6806cc40d617310c08aeed195d6395bf1ed64dea9010bfb6a30d88b7",
+  "counts.csv": "1c945225b69192cadd3ee3c40d34aa9203a75b45baa05cd674f0c0704c5e5492",
+  "exponent.json": "8201e88daa2c09f2c459d16f6d3c175a66ca72f46b2f13b92aa42bd3386b1034",
+  "groups.csv": "3340ff0a7a12e05bef8402ed7aae2dabf842e422df6916a2c785e1875ac13d46",
+  "groups.json": "b432605e4ca207cc7c3c72580f0de78da6f923522b7bc1eefaf5726cdbe3fec8",
+  "hill.json": "f20872c1c5f2338f6d4ba593da312e7f66fe4d337ef19f0169a4bcbd5fc8b067",
+  "pairs.csv": "053a06f49ab96ebdc07cd093c8cc8aae3e8c47a35d25a8831c64ecf5e14a060e",
+  "shape.json": "ad743036b482217e2dd0d211ab8f0338d0262d3952a8bf457ad2381fb93c1ef0",
+  "source_check.json": "32ec89bc0af737ddc50d10430aa47d77743183315d879e7c1b604f0e22ff90fb",
+  "spread.json": "2f209ff2c6cd7c86a09eb6a8e389afc6098e1ff90dd2b5e3179c478e19a2c50e",
+  "triples.json": "0f1b1b02e8ae253c21a685ae8f0834fb5ae36464613f027099f62e403fd8107a"
+ }
+}

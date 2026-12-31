@@ -1,0 +1,143 @@
+{
+ "results": {
+  "G1": [
+   {
+    "sets": 1,
+    "omit": [],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     1.516322442,
+     1.5163224420023882
+    ]
+   },
+   {
+    "sets": 8,
+    "omit": [
+     6
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     0.843387096,
+     0.8433870960633615
+    ]
+   }
+  ],
+  "G2": [
+   {
+    "sets": 1,
+    "omit": [],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     2.816564989,
+     2.8165649898963765
+    ]
+   }
+  ],
+  "E1": [
+   {
+    "sets": 1,
+    "omit": [],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     5.195877274,
+     5.1958772745287485
+    ]
+   },
+   {
+    "sets": 8,
+    "omit": [
+     4
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     1.203301307,
+     1.2033013072769096
+    ]
+   }
+  ],
+  "E2": [
+   {
+    "sets": 1,
+    "omit": [],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     11.294597801,
+     11.294597801280384
+    ]
+   },
+   {
+    "sets": 8,
+    "omit": [
+     3
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     7.486625635,
+     7.486625635220682
+    ]
+   },
+   {
+    "sets": 28,
+    "omit": [
+     4,
+     5
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     3.292288661,
+     3.292288661579768
+    ]
+   }
+  ],
+  "E3": [
+   {
+    "sets": 1,
+    "omit": [],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     2.411101779,
+     2.4111017791068274
+    ]
+   },
+   {
+    "sets": 8,
+    "omit": [
+     7
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     0.498295146,
+     0.49829514654076573
+    ]
+   }
+  ],
+  "retain_first_omission": [
+   {
+    "sets": 7,
+    "omit": [
+     3,
+     5
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     4.254463102,
+     4.254463102344701
+    ]
+   },
+   {
+    "sets": 21,
+    "omit": [
+     2,
+     3,
+     5
+    ],
+    "others_not_excluded": [],
+    "bracket_pp": [
+     1.184423812,
+     1.1844238122007118
+    ]
+   }
+  ]
+ },
+ "rejected_variants": 5
+}

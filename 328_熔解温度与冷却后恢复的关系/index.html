@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>熔解温度能代表冷却后的恢复程度吗？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#14333f;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1060px;margin:auto;padding:26px 32px}header,nav,.row{display:flex;justify-content:space-between;align-items:center;gap:6px 15px;flex-wrap:wrap}
+header,footer{color:#376456;font-size:14px;padding-bottom:13px;border-bottom:1px solid #65817a}
+h1{font:700 clamp(29px,4.1vw,44px)/1.28 Georgia,SimSun,serif;margin:23px 0 8px}
+h2{font-size:20px;margin:0 0 12px;line-height:1.42}p{margin:6px 0 12px}
+nav{justify-content:start;gap:6px;margin:14px 0}button{font:inherit;font-size:15px;color:#125449;background:#fff;border:1px solid #abc2bc;padding:7px 15px;border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#075b4f;border-color:#075b4f}button:hover{border-color:#a3471e}input:focus-visible,button:focus-visible{outline:3px solid #cc763a;outline-offset:3px}
+section{display:grid;grid-template-columns:.94fr 1.25fr;gap:18px}
+article{background:white;border:1px solid #c4d4cc;padding:20px 22px;border-radius:6px;min-width:0}
+.big{font:600 33px/1.3 Georgia,serif;color:#096054}
+.tag,small{font-size:14px;color:#486271;display:block}
+#meter{display:flex;height:21px;background:repeating-linear-gradient(130deg,#e3e6e6 0 4px,#bac7ca 4px 6px);margin:12px 0 6px}
+#meter div{background:#0d7062}
+#count{font-size:30px}.minor{border-top:1px solid #d0dcd7;margin-top:15px;padding-top:12px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:right;padding:8px 2px;border-bottom:1px solid #d0dcd7}td:first-child,th:first-child{text-align:left}
+td,output,strong{font-variant-numeric:tabular-nums}#pop{color:#98411f}
+#s{width:100%;accent-color:#106359;margin:10px 0 0;cursor:pointer}
+aside{background:#f6ebdf;padding:10px 14px;border-left:3px solid #a54c26;margin:12px 0}
+svg{width:100%;height:auto;display:block}svg text{font:14px system-ui;fill:#24485b}
+footer{border-bottom:0;border-top:1px solid #65817a;padding-top:12px;margin-top:18px}
+a{color:#035a50;display:inline-block;margin-right:15px;text-underline-offset:3px}
+@media(max-width:760px){main{padding:14px}article{padding:16px}section{grid-template-columns:1fr;gap:12px}
+header{font-size:13px}button{font-size:14px;padding:7px 9px}table{font-size:14px}.big{font-size:28px}}
+</style></head>
+<body><main>
+<header><b>纳米抗体　/　早期物性研究</b><span>NbThermo　·　2026.12.27</span></header>
+<h1>熔解温度能代表冷却后的恢复程度吗？</h1>
+<p>熔解温度描述升温时的结构变化。复性率描述冷却后恢复的结构信号。先看看两项都有读数的部分，再试算缺失记录对整体判断的影响。</p>
+<nav id="scopes" aria-label="记录范围"><button>骆驼科</button><button>仅大羊驼</button><button>数据库全体</button></nav>
+<section>
+<article><h2>已发表记录能告诉我们什么？</h2>
+<div class="tag" id="label"></div>
+<div class="row"><b id="count" class="big"></b><strong id="pct"></strong></div>
+<div id="meter"><div></div></div><div class="row"><small id="known"></small><small id="unknown"></small></div>
+<div class="minor">有两项读数时的相关系数</div>
+<div class="row"><b id="r" class="big"></b><span id="sign"></span></div>
+<p id="omit"></p>
+<table><thead><tr><th>来源的复性记录</th><th>来源数</th><th>有温度</th><th>有复性</th></tr></thead><tbody id="body"></tbody></table>
+<aside id="key"></aside>
+<small>按论文来源分组。缺少复性率指数据库该字段为空，不能由此判断原作者有无测量。蓝绿实色表示成对记录，斜纹表示缺失。</small>
+</article>
+<article><h2>如果缺失组的关系不同呢？</h2>
+<p>让缺失组的复性率分布与已知组完全相同。只改变它和温度的对应关系，观察全体相关系数能变到哪里。</p>
+<label class="row" for="s">假设缺失组的相关系数<output id="miss" class="big"></output></label>
+<input type="range" id="s" min="-1000" max="1000" step="1" value="0">
+<div class="row"><small id="lo"></small><small id="hi"></small></div>
+<div class="row minor">全体记录的相关系数<output id="pop" class="big"></output></div>
+<svg id="plot" viewBox="0 0 458 183" role="img" aria-label="缺失组相关性与全体相关性之间的关系。蓝绿线代表可行范围，橙点代表当前假设。"></svg>
+<div class="row"><button id="zero">缺失组无相关</button><button id="cut">让整体相关为零</button></div>
+<aside id="result"></aside>
+<small id="bounds"></small>
+</article>
+</section>
+<p class="minor">这是对公开记录的敏感性分析。相关系数用 Pearson 计算。试算允许每条缺失记录分配权重，保持复性率分布不变。范围表示数学上可能出现的结果，不能作为置信区间或样品预测。</p>
+<footer><a href="研究结果.md">中文报告</a><a href="方法与复算.md">推导与对照</a><a href="bounds.csv">结果表</a><a href="README.md">复算说明</a><a href="https://doi.org/10.1093/database/baad021">数据库原论文</a></footer>
+</main>
+<script type="application/json" id="data">{"database":{"n":304,"valid":107,"missing":197,"coverage":0.3519736842105263,"source_table":[[15,102,102],[2,12,5],[18,190,0]],"n_source":35,"paired_source":17,"known":{"pearson":0.5796960618758834,"spearman":0.5940943768323415},"all_pairs":[3947,1518,206],"within":{"centered":0.619351621199535,"pairs":[414,109,58],"equal_mean_direction":0.3052018249420579,"eligible":11,"source_direction_counts":[8,3,0]},"leave_one":{"pearson":[0.4890927673272632,0.612771396800468],"spearman":[0.5292149424585879,0.6222021171529456],"centered":[0.44508669711000964,0.6701251144371192]},"tm_mean":[68.24299065420561,69.29619289340101],"tm_median":[67.5,69.5],"unknown_cov":[-199.2538405687329,307.4299046701867],"completion":{"fractional_spearman":{"full_range":[-0.40455082649316465,0.8434329094708883],"zero_missing":0.2194252049980166,"required_missing":-0.35116554273860295,"missing_range":[-0.998603974217369,0.9986546632884152],"blend":0.3241635406255145},"fractional_pearson":{"full_range":[-0.3860778138318324,0.8191007982080405],"zero_missing":0.21644317737913504,"required_missing":-0.34669518448802017,"missing_range":[-0.9651083888862189,0.965327240000729],"blend":0.32034904202154824},"integer_spearman":{"full_range":[-0.40427345812306636,0.8435548378145842],"zero_missing":0.21961440107093863,"required_missing":-0.35152214015080807,"missing_range":[-0.9986157301548828,0.998699887535653],"blend":0.32398164029393545},"integer_pearson":{"full_range":[-0.38624695257887054,0.8193093468276347],"zero_missing":0.216470170041674,"required_missing":-0.3467492229241766,"missing_range":[-0.9654526250500715,0.9656481355308207],"blend":0.32038897956820406}},"restricted":{"pearson":{"within_only":[-0.20947814539636522,0.6453915443761981],"between_only":[-0.16715534625147302,0.5588900353298624]},"spearman":{"within_only":[-0.21385567445540912,0.6527558283119632],"between_only":[-0.1614095257337338,0.6005255589300986]}}},"camelids":{"n":279,"valid":88,"missing":191,"coverage":0.3154121863799283,"source_table":[[14,86,86],[1,7,2],[16,186,0]],"n_source":31,"paired_source":15,"known":{"pearson":0.5999797479492596,"spearman":0.6019459585568685},"all_pairs":[2679,1029,120],"within":{"centered":0.6798805733109089,"pairs":[353,78,27],"equal_mean_direction":0.3713598667727108,"eligible":9,"source_direction_counts":[7,2,0]},"leave_one":{"pearson":[0.46665528001247714,0.6392275190875504],"spearman":[0.5080295712215287,0.6367048404534047],"centered":[0.48000596770835835,0.7436454822047727]},"tm_mean":[69.25,69.33429319371727],"tm_median":[68.5,70],"unknown_cov":[-216.74755084081653,325.2995708559757],"completion":{"fractional_spearman":{"full_range":[-0.4592355389248059,0.8614689553037777],"zero_missing":0.2010938996871692,"required_missing":-0.30411789793570265,"missing_range":[-0.9986280097414096,0.9986969971526678],"blend":0.3477201303786302},"fractional_pearson":{"full_range":[-0.42672504655082616,0.8330695072625041],"zero_missing":0.20201098493050815,"required_missing":-0.30505464006232863,"missing_range":[-0.9494475948609142,0.9529547635960222],"blend":0.33872590198072566},"integer_spearman":{"full_range":[-0.459242967543506,0.8615075996336596],"zero_missing":0.2011059664048823,"required_missing":-0.3041269598598164,"missing_range":[-0.9986273272671956,0.9987070229232621],"blend":0.3477136250829284},"integer_pearson":{"full_range":[-0.4264037593983745,0.832847694286654],"zero_missing":0.20203577355811395,"required_missing":-0.30510782174270656,"missing_range":[-0.9490488422942834,0.9526315447667814],"blend":0.3386168490419938}},"restricted":{"pearson":{"within_only":[-0.24604676370035503,0.6539865249551929],"between_only":[-0.2047281451157182,0.5505108754543317]},"spearman":{"within_only":[-0.2607807024762111,0.6629371277098084],"between_only":[-0.2037191223640157,0.605692770163596]}}},"llama":{"n":205,"valid":70,"missing":135,"coverage":0.34146341463414637,"source_table":[[12,68,68],[1,7,2],[12,130,0]],"n_source":25,"paired_source":13,"known":{"pearson":0.6341116679585108,"spearman":0.6459355371112642},"all_pairs":[1726,591,98],"within":{"centered":0.6943646900735723,"pairs":[283,57,26],"equal_mean_direction":0.3893915717310213,"eligible":8,"source_direction_counts":[6,2,0]},"leave_one":{"pearson":[0.49569938366407357,0.6871531966116606],"spearman":[0.5059281133477059,0.6850800780425927],"centered":[0.40053760124776727,0.7749990316947778]},"tm_mean":[67.91285714285715,69.52518518518518],"tm_median":[66.5,69.6],"unknown_cov":[-198.09489827483614,318.7481713265916],"completion":{"fractional_spearman":{"full_range":[-0.3833056941271432,0.8519063762854038],"zero_missing":0.23430839832145073,"required_missing":-0.3781979378587845,"missing_range":[-0.9968928891576945,0.9968668787163083],"blend":0.3103156966391394},"fractional_pearson":{"full_range":[-0.3393166935137871,0.8340340829989839],"zero_missing":0.2398911586762134,"required_missing":-0.3897325696138953,"missing_range":[-0.9409940984079177,0.9652579523648265],"blend":0.2891860646500317},"integer_spearman":{"full_range":[-0.38341786391635624,0.852077808528269],"zero_missing":0.23439146104841052,"required_missing":-0.37828388996848955,"missing_range":[-0.9970811806075539,0.996882707501232],"blend":0.3103352544794453},"integer_pearson":{"full_range":[-0.3397145410215548,0.8341485619637178],"zero_missing":0.23978198961239758,"required_missing":-0.3894925449910649,"missing_range":[-0.9413116426924532,0.9654659605458631],"blend":0.28939877244426593}},"restricted":{"pearson":{"within_only":[-0.14825248210435535,0.6432228015903241],"between_only":[-0.15748793194328084,0.587600988044626]},"spearman":{"within_only":[-0.1759354641573522,0.6446112646055542],"between_only":[-0.1670650737121458,0.6354081057342214]}}}}</script>
+<script>
+const el=id=>document.getElementById(id),put=(id,t)=>el(id).textContent=t,all=JSON.parse(el('data').textContent)
+let group='camelids',slider=el('s')
+function fmt(x){return Math.abs(x)<.0005?'0.000':(x<0?'−':'+')+Math.abs(x).toFixed(3)}
+const interval=z=>z.map(fmt).join(' 至 ')
+function select(i){
+ group=['camelids','llama','database'][i]
+ document.querySelectorAll('#scopes button').forEach((b,k)=>{b.setAttribute('aria-pressed',i===k);b.onclick=()=>select(k)})
+ const a=all[group],m=a.completion.fractional_pearson
+ put('label',['骆驼科三类来源，按库内标签统计','仅保留 Llama 标签','所有有圆二色谱温度的记录，含非骆驼科'][i])
+ put('count',a.valid+' / '+a.n);put('pct',(100*a.coverage).toFixed(1)+'% 有配对')
+ el('meter').firstElementChild.style.width=(a.coverage*100)+'%'
+ put('known',a.valid+' 条有复性率');put('unknown',a.missing+' 条缺失')
+ put('r',fmt(a.known.pearson));put('sign','同文内中心化后 '+fmt(a.within.centered))
+ put('omit','轮流去掉一篇有配对的来源，相关系数为 '+interval(a.leave_one.pearson)+'。')
+ el('body').innerHTML=a.source_table.map((row,k)=>'<tr><td>'+['全部有','部分有','全部缺失'][k]+'</td>'+row.map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('')
+ put('key',a.missing+' 条缺失记录中，有 '+a.source_table[2][1]+' 条来自整篇都没有录入复性率的来源。')
+ put('lo',fmt(m.missing_range[0]));put('hi',fmt(m.missing_range[1]))
+ put('bounds','即使让每个来源的缺失部分内部都与温度独立，仅通过不同来源之间的差异，整体相关仍可为 '+interval(a.restricted.pearson.between_only)+'。')
+ slider.min=Math.ceil(m.missing_range[0]*1000);slider.max=Math.floor(m.missing_range[1]*1000)
+ move(0)
+}
+function move(x){
+ const z=all[group].completion.fractional_pearson
+ slider.value=Math.round(x*1000)
+ const v=z.zero_missing*(1-x/z.required_missing)
+ put('miss',fmt(x));put('pop',fmt(v))
+ put('result','缺失组相关约为 '+fmt(z.required_missing)+' 时，全体相关为零。允许的全体范围是 '+interval(z.full_range)+'。')
+ const X=n=>240+n*196,Y=n=>95-n*79
+ const lines=['<path d="M44 95H436M240 16V150" stroke="#849590" stroke-dasharray="4 4"/>',
+ '<text x="4" y="22">+1</text><text x="12" y="100">0</text><text x="6" y="144">−0.5</text><text x="43" y="176">−1</text><text x="427" y="176">+1</text><text x="240" y="176" text-anchor="middle">缺失组相关系数</text>']
+ const [a,b]=z.missing_range,[c,d]=z.full_range
+ lines.push('<path d="M'+X(a)+' '+Y(c)+'L'+X(b)+' '+Y(d)+'" stroke="#0c6b5d" stroke-width="4"/>')
+ lines.push('<path d="M44 '+Y(v)+'H'+X(x)+'V153" stroke="#a84b1c" stroke-dasharray="3 4" fill="none"/><circle r="6" cx="'+X(x)+'" cy="'+Y(v)+'" fill="#ad481a"/>')
+ el('plot').innerHTML=lines.join('')
+}
+slider.oninput=()=>move(slider.value/1000)
+el('zero').onclick=()=>move(0)
+el('cut').onclick=()=>move(all[group].completion.fractional_pearson.required_missing)
+select(0)
+</script></body></html>

@@ -1,0 +1,786 @@
+{
+  "gap": {
+    "n": 9,
+    "mean": 12.566666666666666,
+    "med": 11.5,
+    "mae": 17.144444444444446,
+    "above": 7,
+    "below": 2,
+    "r": 0.39037450473602486
+  },
+  "rounded": {
+    "med": [
+      11.4,
+      11.6
+    ],
+    "mean": [
+      12.366666666666667,
+      12.766666666666666
+    ],
+    "mae": [
+      16.944444444444446,
+      17.344444444444445
+    ]
+  },
+  "gap_common": {
+    "n": 8,
+    "mean": 13.75,
+    "med": 13.85,
+    "mae": 18.9,
+    "above": 6,
+    "below": 2,
+    "r": 0.16722273086766845
+  },
+  "gap_loo": {
+    "mean": [
+      9.8625,
+      15.7875
+    ],
+    "med": [
+      9.0,
+      13.85
+    ],
+    "mae": [
+      15.0125,
+      18.9
+    ],
+    "r": [
+      0.16722273086766845,
+      0.5963741838286558
+    ]
+  },
+  "nd": {
+    "unknown_cd": 93.4,
+    "mean": [
+      10.65,
+      20.65
+    ],
+    "median": [
+      9.0,
+      13.85
+    ],
+    "median_unrestricted": [
+      9.0,
+      13.85
+    ],
+    "zero_mean_at": 206.5,
+    "reverse_count": [
+      14,
+      20
+    ],
+    "possible_rank_counts": [
+      [
+        24,
+        19,
+        2
+      ],
+      [
+        24,
+        20,
+        1
+      ],
+      [
+        25,
+        18,
+        2
+      ],
+      [
+        25,
+        19,
+        1
+      ],
+      [
+        26,
+        17,
+        2
+      ],
+      [
+        26,
+        18,
+        1
+      ],
+      [
+        27,
+        16,
+        2
+      ],
+      [
+        27,
+        17,
+        1
+      ],
+      [
+        28,
+        14,
+        3
+      ],
+      [
+        28,
+        15,
+        2
+      ],
+      [
+        28,
+        16,
+        1
+      ],
+      [
+        29,
+        15,
+        1
+      ]
+    ]
+  },
+  "correlations": {
+    "T_CD": {
+      "rows": 9,
+      "ordering": [
+        26,
+        10,
+        0
+      ],
+      "r": 0.5687531569836762,
+      "common_order": [
+        19,
+        9,
+        0
+      ],
+      "common_r": 0.5258449772306341
+    },
+    "T_A": {
+      "rows": 8,
+      "ordering": [
+        16,
+        12,
+        0
+      ],
+      "r": 0.34435195861787615,
+      "common_order": [
+        16,
+        12,
+        0
+      ],
+      "common_r": 0.34435195861787615
+    },
+    "CD_A": {
+      "rows": 9,
+      "ordering": [
+        22,
+        13,
+        1
+      ],
+      "r": 0.39037450473602486,
+      "common_order": [
+        15,
+        13,
+        0
+      ],
+      "common_r": 0.16722273086766845
+    }
+  },
+  "central": {
+    "T": {
+      "n": 8,
+      "comparable": 28,
+      "reverse": 12,
+      "edge": [
+        [
+          4,
+          10
+        ]
+      ],
+      "radius": 22.25
+    },
+    "CD": {
+      "n": 8,
+      "comparable": 28,
+      "reverse": 13,
+      "edge": [
+        [
+          4,
+          3
+        ]
+      ],
+      "radius": 20.6
+    },
+    "both": {
+      "n": 8,
+      "comparable": 19,
+      "reverse": 8,
+      "edge": [
+        [
+          4,
+          5
+        ]
+      ],
+      "radius": 17.55
+    }
+  },
+  "CD_only_available": {
+    "n": 9,
+    "comparable": 36,
+    "reverse": 13,
+    "edge": [
+      [
+        4,
+        3
+      ]
+    ],
+    "radius": 20.6
+  },
+  "delete": {
+    "1": {
+      "12.2": 2,
+      "17.55": 6
+    },
+    "2": {
+      "6.6": 2,
+      "10.95": 2,
+      "12.2": 9,
+      "17.55": 15
+    },
+    "3": {
+      "0.0": 2,
+      "4.95": 3,
+      "6.6": 7,
+      "7.5": 1,
+      "10.95": 7,
+      "12.2": 16,
+      "17.55": 20
+    }
+  },
+  "stress": [
+    {
+      "cd": 0.0,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.05,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.15,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.16,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.2,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.21,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.35,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.36,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 0.5,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.0,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.5,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.51,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.6,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.61,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.65,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.66,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.85,
+      "orders": 12,
+      "forced": 17.55,
+      "exact": 17.55,
+      "activity5": 12.55,
+      "disjoint": 5.625
+    },
+    {
+      "cd": 1.86,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 3.1125
+    },
+    {
+      "cd": 2.0,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 3.1125
+    },
+    {
+      "cd": 2.35,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 3.1125
+    },
+    {
+      "cd": 2.36,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.0,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.15,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.16,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.35,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.36,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.5,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 3.51,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.0,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.01,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.5,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.51,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.7,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.71,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.85,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 5.86,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 7.35,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 7.36,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 7.45,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 7.46,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 8.2,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 2.2375
+    },
+    {
+      "cd": 8.21,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 9.8,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 9.81,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 10.0,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 11.35,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 11.36,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 11.55,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 11.56,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 11.7,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 11.71,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 12.95,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 12.96,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 13.15,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 13.16,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 13.2,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 13.21,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 13.3,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 13.31,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 14.8,
+      "orders": 12,
+      "forced": 7.5,
+      "exact": 7.5,
+      "activity5": 2.5,
+      "disjoint": 1.875
+    },
+    {
+      "cd": 14.81,
+      "orders": 12,
+      "forced": 0,
+      "exact": 0.0,
+      "activity5": 0,
+      "disjoint": 0.0
+    },
+    {
+      "cd": 15.0,
+      "orders": 12,
+      "forced": 0,
+      "exact": 0.0,
+      "activity5": 0,
+      "disjoint": 0.0
+    },
+    {
+      "cd": 20.0,
+      "orders": 12,
+      "forced": 0,
+      "exact": 0.0,
+      "activity5": 0,
+      "disjoint": 0.0
+    }
+  ],
+  "guaranteed_mae": {
+    "sum_bound": 59.5,
+    "mean_bound": 7.4375,
+    "disjoint_edges": [
+      [
+        8,
+        10
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  "guaranteed_mae_stress": {
+    "sum_bound": 25.1,
+    "mean_bound": 3.1375,
+    "disjoint_edges": [
+      [
+        9,
+        10
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  }
+}

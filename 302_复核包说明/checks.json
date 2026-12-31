@@ -1,0 +1,11 @@
+{
+ "endpoint_bits": 702,
+ "continuous_against_scan": 351,
+ "finite_endpoint_values": 1113,
+ "max_scaled_error": 3.808228749746935e-15,
+ "LP_at_PD_grid": 56,
+ "max_absolute_PD_error": 4.938613898275435e-06,
+ "infinite": 31,
+ "LP_checks": 357,
+ "LP_err": 1.0486076408742422e-09
+}

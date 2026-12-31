@@ -1,0 +1,545 @@
+{
+  "overlap": {
+    "all": {
+      "1": {
+        "id": {
+          "pairs": 183,
+          "components": [
+            20,
+            5,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_disjoint": 8,
+          "last_author": [
+            13,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 19
+        },
+        "names": {
+          "pairs": 183,
+          "components": [
+            20,
+            5,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_disjoint": 8,
+          "last_author": [
+            13,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 19
+        },
+        "different_edges": 0
+      },
+      "2": {
+        "id": {
+          "pairs": 182,
+          "components": [
+            20,
+            5,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_disjoint": 9,
+          "last_author": [
+            13,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 19
+        },
+        "names": {
+          "pairs": 182,
+          "components": [
+            20,
+            5,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_disjoint": 9,
+          "last_author": [
+            13,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 19
+        },
+        "different_edges": 0
+      },
+      "3": {
+        "id": {
+          "pairs": 140,
+          "components": [
+            19,
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_disjoint": 14,
+          "last_author": [
+            13,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 19
+        },
+        "names": {
+          "pairs": 139,
+          "components": [
+            19,
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "largest_disjoint": 14,
+          "last_author": [
+            13,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 19
+        },
+        "different_edges": 1
+      }
+    },
+    "paired": {
+      "1": {
+        "id": {
+          "pairs": 78,
+          "components": [
+            13,
+            1,
+            1
+          ],
+          "largest_disjoint": 3,
+          "last_author": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 13
+        },
+        "names": {
+          "pairs": 78,
+          "components": [
+            13,
+            1,
+            1
+          ],
+          "largest_disjoint": 3,
+          "last_author": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 13
+        },
+        "different_edges": 0
+      },
+      "2": {
+        "id": {
+          "pairs": 78,
+          "components": [
+            13,
+            1,
+            1
+          ],
+          "largest_disjoint": 3,
+          "last_author": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 13
+        },
+        "names": {
+          "pairs": 78,
+          "components": [
+            13,
+            1,
+            1
+          ],
+          "largest_disjoint": 3,
+          "last_author": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 13
+        },
+        "different_edges": 0
+      },
+      "3": {
+        "id": {
+          "pairs": 65,
+          "components": [
+            13,
+            1,
+            1
+          ],
+          "largest_disjoint": 5,
+          "last_author": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 13
+        },
+        "names": {
+          "pairs": 65,
+          "components": [
+            13,
+            1,
+            1
+          ],
+          "largest_disjoint": 5,
+          "last_author": [
+            9,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "max_shared": 13
+        },
+        "different_edges": 0
+      }
+    },
+    "informative": {
+      "1": {
+        "id": {
+          "pairs": 28,
+          "components": [
+            8,
+            1
+          ],
+          "largest_disjoint": 2,
+          "last_author": [
+            6,
+            2,
+            1
+          ],
+          "max_shared": 8
+        },
+        "names": {
+          "pairs": 28,
+          "components": [
+            8,
+            1
+          ],
+          "largest_disjoint": 2,
+          "last_author": [
+            6,
+            2,
+            1
+          ],
+          "max_shared": 8
+        },
+        "different_edges": 0
+      },
+      "2": {
+        "id": {
+          "pairs": 28,
+          "components": [
+            8,
+            1
+          ],
+          "largest_disjoint": 2,
+          "last_author": [
+            6,
+            2,
+            1
+          ],
+          "max_shared": 8
+        },
+        "names": {
+          "pairs": 28,
+          "components": [
+            8,
+            1
+          ],
+          "largest_disjoint": 2,
+          "last_author": [
+            6,
+            2,
+            1
+          ],
+          "max_shared": 8
+        },
+        "different_edges": 0
+      },
+      "3": {
+        "id": {
+          "pairs": 26,
+          "components": [
+            8,
+            1
+          ],
+          "largest_disjoint": 3,
+          "last_author": [
+            6,
+            2,
+            1
+          ],
+          "max_shared": 8
+        },
+        "names": {
+          "pairs": 26,
+          "components": [
+            8,
+            1
+          ],
+          "largest_disjoint": 3,
+          "last_author": [
+            6,
+            2,
+            1
+          ],
+          "max_shared": 8
+        },
+        "different_edges": 0
+      }
+    }
+  },
+  "cohorts": {
+    "shared": {
+      "papers": 19,
+      "paired_papers": 13,
+      "eligible": 8,
+      "cd": 145,
+      "paired": 74,
+      "coverage": 0.5103448275862069,
+      "raw_r": 0.6333452278864641,
+      "directions": [
+        294,
+        59,
+        27
+      ],
+      "pair_rate": 0.8328611898016998,
+      "equal_rate": 0.6768386430083677,
+      "more_same": 6
+    },
+    "other": {
+      "papers": 12,
+      "paired_papers": 2,
+      "eligible": 1,
+      "cd": 134,
+      "paired": 14,
+      "coverage": 0.1044776119402985,
+      "raw_r": 0.5073582584778518,
+      "directions": [
+        59,
+        19,
+        0
+      ],
+      "pair_rate": 0.7564102564102564,
+      "equal_rate": 0.7564102564102564,
+      "more_same": 1
+    },
+    "all": {
+      "papers": 31,
+      "paired_papers": 15,
+      "eligible": 9,
+      "cd": 279,
+      "paired": 88,
+      "coverage": 0.3154121863799283,
+      "raw_r": 0.5999797479492595,
+      "directions": [
+        353,
+        78,
+        27
+      ],
+      "pair_rate": 0.8190255220417634,
+      "equal_rate": 0.6856799333863554,
+      "more_same": 7
+    }
+  },
+  "delete": {
+    "1": {
+      "count": 9,
+      "limits": [
+        [
+          0.704225352112676,
+          0.854320987654321
+        ],
+        [
+          0.6463899250596498,
+          0.7713899250596498
+        ]
+      ]
+    },
+    "2": {
+      "count": 36,
+      "limits": [
+        [
+          0.674074074074074,
+          0.8776758409785933
+        ],
+        [
+          0.6057038199895343,
+          0.8431269473209184
+        ]
+      ]
+    }
+  },
+  "aux_author_overlap": {
+    "10.1002/1873-3468.15064": [
+      0,
+      0
+    ],
+    "10.1038/s41598-018-26338-z": [
+      1,
+      1
+    ],
+    "10.1093/protein/gzaf010": [
+      0,
+      0
+    ],
+    "10.1110/ps.34602": [
+      2,
+      2
+    ],
+    "10.3389/fbioe.2024.1440150": [
+      0,
+      0
+    ]
+  },
+  "cross_study_exact_repeats": 0,
+  "external_table_numeric_matches": 9,
+  "group_equal_then_paper": 0.716624449709312
+}

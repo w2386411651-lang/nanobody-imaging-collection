@@ -1,0 +1,33 @@
+{
+ "full": true,
+ "python": "3.12.14",
+ "outputs": {
+  "bounds.json": "5704ce8979846590d97a4a8c162a43f4052d9940e76e784099d584881553541b",
+  "column_audit.csv": "d5c7640f4e9104a60f38560c8c335c54d10501896655c3aaba554e83a27160e1",
+  "comparisons.csv": "3481915dc5ee4f028b034961765f4b17c9d3651c1f61849ee67d268338d6147b",
+  "compressed.json": "fc0381ef6c633950604b331f332563f42152daabf6c6abf2c74b24539da39639",
+  "decisions.json": "63042e8d813be17fc01df953a307a904587a9d2acda3aa28769409402d784341",
+  "example.json": "a7f92b7f2d54c12a07e8224b624a1933551ef938d4bc4ca9bba808fa2bb5bb4e",
+  "examples.csv": "89ec50522ec9da9449259c450499af548532a12e368ffd5ad7c55c5f4b2b04aa",
+  "examples.json": "2dace0bdfa29737cb1377cdaf1c7f27450680fe41f8045a3678c4c5dc44c4a92",
+  "external.json": "0ab6b875b494e2bb25f11739705d65db4c6acda59f2cb814252c21154bd4d06e",
+  "external_matrices.json": "b897464c47de5af14931bd3cab08756366527c4f8d1f5b62af5bc0f17881dda9",
+  "external_precision.csv": "6297efd9807011f502f21a8b48ef968674bffe45b39beff8da06635117a07267",
+  "external_summaries.json": "e9e1fbd8ed54d57e2ece9cb44fb241d41b95015cc242cfe48026a233f7b5b571",
+  "external_survey.csv": "45380dbe50cfd85f19383a9123c7dfc455daf5d8a8355211363cd1ad8fb6bf13",
+  "external_survey.json": "dbad1ebc45c7cd68a5e00a38b9b18b5d9ab378abd4563a68b92bc113b8d83c2e",
+  "independent.json": "a606a6428f518bd7be2d3f5c40a5673c21f1806bd0d2c9cefda1556849441c42",
+  "matrices.json": "a014265caf0120a404a87a9f4e82af196d5a83b8ecf3ef2461b79291901b2b45",
+  "panels.json": "d89d3582eb63eceeebb22901ae7dbac12aaabb9a206efb8cabeddbf4578d3deb",
+  "precision.csv": "846b0f74ec1475474279ef6414612ddea4bd0a8eb3300224a689f0f462d0647f",
+  "relations.json": "ded9c023155b9db23fe2ee2deda267a8dcf227aa496be7181b3f7d8485d2a8e9",
+  "robust.csv": "820cfef790916b2667c9989d09d3b1cf5470a17533403c50bccab5c37a1ffd63",
+  "robust.json": "768f94fff42dd80507278ed2d2f753d6410f0c7d65aca6c71da7652b5eea9bd7",
+  "same_shift.csv": "a02274ffe52d8fe3b056b4bc7b9a8e7dbd4897d91325d99ab8e2ef4942134fb1",
+  "summaries.json": "c0344e74f2c94a02d2ce935af2aee8d07e7b696370d0a7dce1c0ac63aa5acbf0",
+  "summary_check.csv": "cbff6a6f314ee411e1006ab74b71709f98047bc507608b1930f3c276de37f3a6",
+  "survey.csv": "04ebb9eb96d49391e254428f659b17cc808db16b4913df7fc3103880a08e4007",
+  "survey.json": "597218e3d3281d7a7307ec445e093e82de9b0dc1b98068172fed393fb78e71a8",
+  "totals.json": "41d7e64394883f213149a26b662c3ead9608319ad02495716bcc6ffd0b1def10"
+ }
+}

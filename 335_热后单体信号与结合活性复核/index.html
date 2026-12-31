@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>检测到单体，结合活性还剩多少？</title>
+<style>
+:root{--ink:#16333c;--teal:#05695c;--hot:#af491b;--line:#c6d5d2;--paper:#f7f6f1;--note:#4b6169}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.64 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;padding:26px 30px 40px;margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:9px;font-size:14px}
+h1{font:700 clamp(29px,4.3vw,46px)/1.35 Georgia,"Songti SC",SimSun,serif;letter-spacing:-.02em;margin:26px 0 10px}
+h2,h3{margin:0;line-height:1.36}h2{font-size:22px}h3{font-size:16px}
+p{margin:8px 0 14px}
+a{color:var(--teal);text-underline-offset:3px}
+nav,.buttons{display:flex;gap:7px;flex-wrap:wrap}
+nav{margin:22px 0;border-bottom:1px solid var(--line);gap:22px}
+button{background:transparent;color:var(--ink);border-radius:5px;padding:7px 12px;border:1px solid #91a29f;cursor:pointer;font:inherit;font-size:15px}
+button:hover{background:#e0ebe8}button:focus-visible{outline:3px solid #4386df;outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:white}
+nav button{font-weight:700;font-size:17px;border:0;border-radius:0;border-bottom:3px solid transparent;padding:9px 0}
+nav button[aria-pressed=true]{background:transparent;color:var(--teal);border-bottom-color:var(--teal)}
+.buttons{margin:11px 0}
+.cols{display:grid;grid-template-columns:.89fr 1.31fr;gap:31px;margin:20px 0 24px;align-items:start}
+figure{background:white;border:1px solid var(--line);border-radius:9px;margin:0;padding:23px;min-width:0}
+small,.note,footer{font-size:14px;color:var(--note)}
+.range{height:22px;background:linear-gradient(90deg,#f3f5f3,#e1e8e4);position:relative;overflow:hidden;margin:5px 0 13px;border-radius:3px}
+.range .whisker{position:absolute;top:3px;height:16px;border-radius:2px}
+.range i{display:block;position:absolute;top:0;bottom:0;width:3px}
+.ticks{display:flex;justify-content:space-between;color:var(--note);font-size:13px;margin:7px 0}
+.metric{display:flex;gap:5px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.metric strong{font-size:15px}.metric b{font-size:16px}
+.key{margin-top:14px;border-top:1px solid var(--line);padding-top:16px}
+.callout{background:#e1eeea;padding:16px 20px 12px;margin:21px 0;border-radius:6px}
+.strong{font-weight:700;color:var(--teal)}
+#verdict{font-size:19px;font-weight:650;color:var(--teal)}
+#chart h3{font-size:15px;margin:17px 0 8px;border-top:1px solid var(--line);padding-top:13px}
+#chart h3:first-child{margin:8px 0;border:none;padding-top:4px}
+footer{padding-top:16px;margin-top:24px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media(max-width:755px){main{padding:20px 15px}.cols{grid-template-columns:1fr;gap:13px}button{font-size:14px;padding:7px 10px}nav{gap:13px}nav button{font-size:15px}h2{font-size:20px}figure{padding:15px}.metric strong{font-size:14px}.metric b{font-size:15px}}
+</style></head>
+<body><main>
+<header><span>纳米抗体　/　早期物性与功能</span><span>2026.12.26　·　本地审阅</span></header>
+<h1>检测到单体，结合活性还剩多少？</h1>
+<p>同一篇研究里的两种物理信号，给出了相反的偏差方向。下图按各自未处理读数归一，选择峰高或局部面积，看看差距是否还在。</p>
+<nav id="tab"><button>01　单体色谱</button><button>02　热吸收信号</button></nav>
+<div class="cols">
+<section>
+<h2 id="question"></h2><p id="intro"></p>
+<h3>物理信号的读法</h3>
+<div class="buttons" id="metric"><button>峰高</button><button>局部面积</button></div>
+<h3>额外读图容差</h3>
+<div class="buttons" id="pad"><button>±2 像素</button><button>±4 像素</button><button>±8 像素</button></div>
+<div id="matchbox"><h3>比对哪一项功能读数？</h3>
+<div class="buttons" id="match"><button>名义条件最近</button><button>全图九点范围</button></div></div>
+<div id="formbox" hidden><h3>能否共用一条换算关系？</h3>
+<div class="buttons" id="form"><button>同一倍数</button><button>允许截距</button><button>经过未处理点</button></div></div>
+<p class="note" id="caution"></p>
+</section>
+<figure aria-live="polite"><h3>相对于各自未处理读数</h3><div id="ticks" class="ticks"></div><div id="chart"></div>
+<div class="key"><div id="verdict"></div><p id="explain"></p><small>色带表示判读范围，深色竖线代表中心值。局部面积与全图九点范围不指定唯一中心时，只显示色带。这里的范围不代表统计置信区间。</small></div>
+</figure>
+</div>
+<section class="callout"><h2 id="bottomhead"></h2><p id="bottomtext"></p></section>
+<footer>Akazawa-Ogawa 等，2014，同一篇论文的两个观测组，不能跨组合并。<br>
+<a href="研究结果.md">中文报告</a>　<a href="核查方法.md">核查方法</a>　<a href="README.md">复算说明</a>　<a href="https://ir.library.osaka-u.ac.jp/repo/ouka/all/71278/JBC_15666-79.pdf#page=7">原始图 4</a>　<a href="https://ir.library.osaka-u.ac.jp/repo/ouka/all/71278/JBC_15666-79.pdf#page=11">原始图 10</a></footer>
+<script id="local" type="application/json">{"binding4":{"n":9,"ordinal":7,"log_axis_offset_px":1.6331149775431868,"center":0.29547325102880656,"all_centers_range":[0.2674897119341564,0.460082304526749],"scenarios":{"0":{"visible_bars":[0.28888888888888886,0.30205761316872426],"marker":[0.2740740740740741,0.3168724279835391],"all_lower":0.24609053497942388,"all_upper":0.48148148148148145},"2":{"visible_bars":[0.2823045267489712,0.30864197530864196],"marker":[0.2674897119341564,0.3234567901234568],"all_lower":0.23950617283950618,"all_upper":0.48806584362139915},"4":{"visible_bars":[0.2757201646090535,0.31522633744855966],"marker":[0.2609053497942387,0.3300411522633745],"all_lower":0.23292181069958848,"all_upper":0.49465020576131685},"8":{"visible_bars":[0.2625514403292181,0.32839506172839505],"marker":[0.24773662551440329,0.3432098765432099],"all_lower":0.21975308641975308,"all_upper":0.5078189300411523}}},"monomer4":{"central":{"height":0.5949571700333187,"window_area":0.662571978557476,"width_ratio":1.03125,"reference_width_px":32,"second_width_px":33,"reference_height_px":238.06544502617794,"second_height_px":141.63874345549743},"ranges":{"centers":{"scenarios":120,"height":[0.5827933997140395,0.6041827442506558],"window_area":[0.6148458065278739,0.69653584799421],"height_excess_min":0.26592097173050044,"window_excess_min":0.2979733785443348,"gap_all_height":0.10131191823255808,"gap_all_area":0.13336432504639245,"height_over_binding":[1.8392051445520987,2.2044505533469874],"area_over_binding":[1.9403575452762774,2.541414580519415]},"0":{"scenarios":120,"height":[0.5635488553311774,0.6208551709823051],"window_area":[0.48261086991112223,0.8911621003650366],"height_excess_min":0.24667642734763828,"window_excess_min":0.16573844192758314,"gap_all_height":0.08206737384969592,"gap_all_area":0.0011293884296407763,"height_over_binding":[1.7784723616295597,2.2652823806111133],"area_over_binding":[1.5230446933558792,3.2515373932237823]},"2":{"scenarios":120,"height":[0.5378584846587352,0.6492687047890596],"window_area":[0.4131051739102672,1.0372708428903952],"height_excess_min":0.2144016945352784,"window_excess_min":0.08964838378681039,"gap_all_height":0.04979264103733605,"gap_all_area":-0.07496066971113197,"height_over_binding":[1.6628449334869295,2.427266080980638],"area_over_binding":[1.277157217050826,3.8777971511133233]},"4":{"scenarios":120,"height":[0.5129986939700847,0.6786961896060623],"window_area":[0.3550427034947713,1.2060337432084645],"height_excess_min":0.1829575417067102,"window_excess_min":0.0250015512313968,"gap_all_height":0.018348488208767832,"gap_all_area":-0.13960750226654556,"height_over_binding":[1.5543476637746954,2.60131189391598],"area_over_binding":[1.0757528297908905,4.62249526182424]},"8":{"scenarios":120,"height":[0.4656147805122575,0.740818146352338],"window_area":[0.26688261264177654,1.5843316519546027],"height_excess_min":0.12240490396904763,"window_excess_min":-0.07632726390143335,"gap_all_height":-0.042204149528894785,"gap_all_area":-0.24093631739937577,"height_over_binding":[1.3566473820680884,2.9903456738142546],"area_over_binding":[0.7776076123735215,6.395225771178878]}}},"bars10":{"center":[{"binding":0.6350093109869647,"thermal":0.41247672253258844,"binding_over_peak":1.5395033860045149,"difference":0.22253258845437623,"square_error":-0.009239897492448801},{"binding":0.4171322160148976,"thermal":0.17970204841713222,"binding_over_peak":2.321243523316062,"difference":0.23743016759776536,"square_error":-0.005702762779633053},{"binding":0.1266294227188082,"thermal":0.0223463687150838,"binding_over_peak":5.666666666666667,"difference":0.1042830540037244,"square_error":-0.00631135801698518}],"readings_px":[[335.5,216.0,4.0],[460.5,333.0,4.0],[545.0,489.0,5.0]],"cases":{"0":{"bounds":[[[0.41247672253258844,0.41247672253258844],[0.62756052141527,0.6424581005586593]],[[0.17970204841713222,0.17970204841713222],[0.409683426443203,0.4245810055865922]],[[0.0223463687150838,0.0223463687150838],[0.11731843575418995,0.13594040968342644]]],"min_differences":[0.21508379888268153,0.22998137802607077,0.09497206703910614],"possible":{"same":false,"gain":false,"affine":false,"anchored":false,"square":false},"extra_sensor_halfwidth":{"same":0.22998137802607074,"gain":0.050880835846475826,"affine":0.028055181486469044,"anchored":0.15648879470879073,"square":0.003866573730185978},"gain_required":[5.25,1.5575620767494358]},"2":{"bounds":[[[0.40502793296089384,0.419925512104283],[0.6201117318435754,0.6499068901303539]],[[0.17225325884543763,0.1871508379888268],[0.4022346368715084,0.43202979515828677]],[[0.0148975791433892,0.0297951582867784],[0.10986964618249534,0.14338919925512103]]],"min_differences":[0.20018621973929235,0.2150837988826816,0.08007448789571694],"possible":{"same":false,"gain":false,"affine":false,"anchored":false,"square":true},"extra_sensor_halfwidth":{"same":0.21508379888268156,"gain":0.03923963019726109,"affine":0.013557413188739181,"anchored":0.13659622702615173,"square":0.0},"gain_required":[3.6875,1.6045977011494255]},"4":{"bounds":[[[0.39757914338919925,0.4273743016759777],[0.6126629422718808,0.6573556797020484]],[[0.164804469273743,0.1945996275605214],[0.3947858472998138,0.43947858472998136]],[[0.0074487895716946,0.037243947858473],[0.10242085661080075,0.15083798882681565]]],"min_differences":[0.1852886405959031,0.2001862197392924,0.06517690875232775],"possible":{"same":false,"gain":false,"affine":false,"anchored":false,"square":true},"extra_sensor_halfwidth":{"same":0.20018621973929238,"gain":0.027598424548046327,"affine":0.0003714125314930529,"anchored":0.11648534744682933,"square":0.0},"gain_required":[2.75,1.6533957845433256]},"8":{"bounds":[[[0.38268156424581007,0.44227188081936686],[0.5977653631284916,0.6722532588454376]],[[0.14990689013035383,0.20949720670391062],[0.37988826815642457,0.4543761638733706]],[[0,0.0521415270018622],[0.08752327746741155,0.16573556797020483]]],"min_differences":[0.15549348230912474,0.17039106145251395,0.03538175046554935],"possible":{"same":false,"gain":false,"affine":true,"anchored":false,"square":true},"extra_sensor_halfwidth":{"same":0.17039106145251395,"gain":0.0043160132496168485,"affine":0.0,"anchored":0.075585262037776,"square":0.0},"gain_required":[1.8133333333333332,1.75669099756691]}}},"shape10":{"center":{"peak":[[0.4150566152023341,0.41674941897891815],[0.18087324981494957,0.18226141987607908],[0.02704219274837642,0.029213922036710638]],"window":[[0.423084865755483,0.4383826925454187],[0.18422339749122668,0.19515424104080925],[0.022746305886013857,0.025459246098585492]]},"2":{"peak":[[0.38342813209451826,0.4484187749051151],[0.15480663133556558,0.20834908927532772],[0.006636873312001382,0.05281101244946779]],"window":[[0.365771091888793,0.5217086950894697],[0.14720680923116647,0.2508203128958447],[0.0013815187812685923,0.06438302643295969]],"peak_test":{"min_differences":[0.17169295693846026,0.19388554759618068,0.05705863373302755],"gain_required":[2.080430597455864,1.6949901056559573],"possible":{"same":false,"gain":false,"affine":true,"anchored":false,"square":true}},"window_test":{"min_differences":[0.09840303675410567,0.15141432397566368,0.04548661974953565],"gain_required":[1.7065001797779673,1.7768131614073754],"possible":{"same":false,"gain":true,"affine":true,"anchored":false,"square":true}}},"4":{"peak":[[0.36186522837065976,0.4729027677577946],[0.1368071533478931,0.22877495710992338],[0.0,0.07060767302211442]],"window":[[0.33468056060436463,0.5640061754647989],[0.12114459606025271,0.28558816814205823],[0.0,0.09396866284133587]],"peak_test":{"min_differences":[0.13976017451408618,0.16601089018989043,0.03181318358868633],"gain_required":[1.7256514973801278,1.8165759740494238],"possible":{"same":false,"gain":true,"affine":true,"anchored":false,"square":true}},"window_test":{"min_differences":[0.048656766807081864,0.10919767915775558,0.008452193769464877],"gain_required":[1.382360655443674,1.964128656038458],"possible":{"same":false,"gain":true,"affine":true,"anchored":false,"square":true}}},"8":{"peak":[[0.3206950097196213,0.5244409013124517],[0.10244061098202903,0.27177084878344837],[0.0,0.10806915550737765]],"window":[[0.2765610674621747,0.6560705944915254],[0.07589403988358515,0.36126365438012153],[0.0,0.15836456546493094]],"peak_test":{"min_differences":[0.07332446181603991,0.1081174193729762,-0.020545878039966103],"gain_required":[1.3978256676790453,2.096238602007491],"possible":{"same":false,"gain":true,"affine":true,"anchored":true,"square":true}},"window_test":{"min_differences":[-0.05830523136303378,0.018624613776303034,-0.07084128799751939],"gain_required":[1.0515540756743444,2.430758837512015],"possible":{"same":false,"gain":true,"affine":true,"anchored":true,"square":true}}}}}</script>
+<script>
+const get=x=>document.getElementById(x),txt=(id,s)=>get(id).textContent=s,D=JSON.parse(get('local').textContent)
+const select={tab:0,metric:0,pad:1,match:0,form:0}
+const fmt=x=>(x*100).toFixed(1)+'%',pp=x=>(100*x).toFixed(1)+' 个百分点'
+const pct=(x,lim)=>(x/lim*100).toFixed(4)+'%'
+function bar(label,band,c,lim,hot){
+ const [l,h]=band
+ const color=hot?'#a0441d':'#05695c'
+ return '<div class="metric"><strong style="color:'+color+'">'+label+(c===null?'':'　'+fmt(c))+'</strong><b>'+fmt(l)+' – '+fmt(h)+'</b></div><div class="range"><span class="whisker" style="background:'+(hot?'#edbe9e':'#88ccba')+';left:'+pct(l,lim)+';width:'+pct(h-l,lim)+'"></span>'+(c===null?'':'<i style="background:'+color+';left:'+pct(c,lim)+'"></i>')+'</div>'
+}
+function render(){
+ for(const k of Object.keys(select))Array.from(get(k).children).forEach((b,i)=>b.setAttribute('aria-pressed',select[k]===i))
+ const {tab,metric,pad,match,form}=select,p=['2','4','8'][pad]
+ get('matchbox').hidden=!!tab;get('formbox').hidden=!tab
+ let html='',lim=1
+ if(tab===0){
+  txt('question','色谱主峰和活性相差多大？')
+  txt('intro','按原图最接近的名义条件，单体色谱峰高约剩 59.5%，剩余结合活性当量约为 29.5%。原文未确认两项来自同一份等分样本。')
+  const z=D.monomer4.ranges[p],a=D.binding4.scenarios[p],m=metric?'window_area':'height'
+  const bg=match?[a.all_lower,a.all_upper]:a.marker
+  const gap=z[m][0]-bg[1]
+  lim=metric?Math.max(1,Math.ceil(z[m][1]*4)/4):1
+  html=bar(metric?'色谱局部面积':'色谱峰高',z[m],metric?null:D.monomer4.central.height,lim,false)+bar(match?'九点功能范围':'结合活性当量',bg,match?null:D.binding4.center,lim,true)
+  txt('verdict',gap>0?'色谱读数高出至少约 '+pp(gap):'判读范围重叠')
+  txt('explain',gap>0?'在选定的读图条件下，两项归一化信号仍可区分。':'在这种保守读法下，无法确定两种读数仍有差异。')
+  txt('caution','色谱范围包含基线、线宽、取图窗口与阈值变化。活性范围覆盖标记和可见误差线。全图九点只用来考察名义匹配偏差。')
+  txt('bottomhead','两项读数相差约一倍，不能直接推出一半单体失活')
+  txt('bottomtext','单体峰可能变宽，也可能夹带其他信号。结合活性使用未处理样品标准曲线换算。部分分子完全失活和每个分子的平均响应变弱都可能产生同样的总信号。')
+ }else{
+  txt('question','排序相同就能按比例换算吗？')
+  txt('intro','同文另一组在三个观察点直接比较热吸收峰和结合活性。热吸收峰反映热转变信号，不能当作单体含量。')
+  const t=D.bars10.cases[p],shape=D.shape10[p],f=['gain','affine','anchored'][form],v=metric?shape.window_test:t
+  const ok=v.possible[f]
+  for(let i=0;i<3;i++){
+   const c=D.bars10.center[i],b=t.bounds[i]
+   html+='<h3>观察点 '+(i+1)+'</h3>'+bar(metric?'热吸收局部面积':'热吸收峰高',metric?shape.window[i]:b[0],metric?null:c.thermal,lim,false)+bar('结合活性当量',b[1],c.binding,lim,true)
+  }
+  txt('verdict',ok?'存在一条相容关系':'没有同时符合三点的换算关系')
+  txt('explain','按当前口径，有 '+v.min_differences.filter(x=>x>0).length+' 个观察点能确定结合读数更高。'+(ok?'相容性不能证明该关系真实成立。':'这一结论只限于选定的关系和读图范围。'))
+  txt('caution','“经过未处理点”允许截距，要求归一化的 100% 对应 100%。热吸收峰的实验误差未能从图中完整获取。')
+  txt('bottomhead','换一种信号定义，结论会变')
+  txt('bottomtext','按 ±4 像素检查，原图柱高无法共用一个倍数，局部面积却可以。局部面积只覆盖峰顶附近，不能等同于完整热量或分子数量。')
+ }
+ get('ticks').innerHTML=Array.from({length:5},(_,i)=>'<span>'+Number((lim*i*25).toFixed(2))+'%</span>').join('')
+ get('chart').innerHTML=html
+}
+for(const k of Object.keys(select))Array.from(get(k).children).forEach((b,i)=>b.onclick=()=>{select[k]=i;render()})
+render()
+</script></main></body></html>

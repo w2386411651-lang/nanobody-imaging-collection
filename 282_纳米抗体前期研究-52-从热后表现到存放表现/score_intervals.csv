@@ -1,0 +1,4 @@
+case,model,radius,order,max_loss
+F,Tm,0.1,K08,3.33493052
+F,Tm,0.1,K11,3.33493052
+J,half_life,plus_minus,K09,2.47717117

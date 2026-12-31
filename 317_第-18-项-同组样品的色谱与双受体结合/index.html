@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>第 18 项 · 单体减少能解释两种结合信号吗？</title><style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+h1{font-size:clamp(23px,4vw,30px)}
+h2{font-size:17.5px}.gold{color:#a3481c}.mt{margin-top:13px}
+.band{background:#f0f6f5;padding:14px 19px 10px;margin:12px 0 6px}
+.band svg{display:block;width:100%;height:auto}.band p{font-size:14px;margin:2px 0 0}
+th,td{padding:7px 8px}input{width:100%}
+button{padding:5px 12px;margin-right:5px;background:white;color:#174448;border:1px solid #97b6b5;border-radius:4px;cursor:pointer}
+.compact{margin:13px 0 6px}
+.foot{background:#153f44;color:#fff;padding:14px 18px;font-size:15px;line-height:1.75;margin-top:14px}.foot strong{color:#a5e8ce}
+@media(max-width:600px){.band{padding:8px 6px}.trio b{font-size:21px}td,th{padding:6px 3px;font-size:12px}.small{font-size:12.5px}.trio span{font-size:12px}.foot{padding:12px}.band p{font-size:13px}}
+@media print{.band{break-inside:avoid}p{orphans:2;widows:2}article h2{margin-top:16px}article h1{margin-top:19px}}
+</style></head>
+<body>
+<article>
+<header><b>纳米抗体　/　前期体外研究　18</b><span>公开原图复核　 ·　 2026.12.28</span></header>
+<h1>单体峰保留七成，能解释两项结合信号吗？</h1>
+<p class="lead">一份独立团队的双特异性 VHH 研究同时报告了可溶浓度、单体峰和两项结合信号。以图 5 中间组第 7 天为例，<strong>若最高档信号确实画在图内，仅靠单体减少和共同标尺变化，无法同时解释两项读数。</strong></p>
+<div class="trio"><div><b>88%</b><span>可溶蛋白浓度保留</span></div><div><b>70%</b><span>单体峰相对起点保留</span></div><div><b>79.5%</b><span>按可溶总量换算的相对值</span></div></div>
+<p>原文的色谱测量没有校正浓度，结合检测则使用相同的名义浓度。若以可溶总量归一，且单位单体的色谱响应不变，单体相对份额应按 70 ÷ 88 换算。它不能直接给出有活性的分子比例。</p>
+<h2>给两项信号同一个乘数，能补上差别吗？</h2>
+<p>把第 7 天与对照之间可能的整体读数变化记为 g。允许两种受体各有自己的曲线，只要求在原图第 100 秒，给定的有效量越多，信号不会越低。图中两个端点给出相反约束。</p>
+<div class="band">
+<svg viewBox="0 0 675 164" role="img" aria-label="乘数 g 的横轴从零点三到一点一。α 要求至少零点八零一，β 要求至多零点六四一，两处没有交集。">
+<g font-family="Arial,Microsoft YaHei,sans-serif" font-size="16" fill="#1b4044">
+<rect id="gap" x="334.78" y="31" width="109.44" height="82" fill="#f4e0cf"/>
+<path d="M100 50H650 M100 95H650" stroke="#c8d7d7" stroke-width="3"/>
+<text x="6" y="55">受体 α</text><text x="6" y="100">受体 β</text>
+<path id="a" d="M444.22 50H650" stroke="#037763" stroke-width="12"/>
+<path id="b" d="M100 95H334.78" stroke="#b55023" stroke-width="12"/>
+<text id="ta" x="444.22" y="23" text-anchor="middle" fill="#006755" font-weight="bold">g ≥ 0.801</text>
+<text id="tb" x="334.78" y="122" text-anchor="middle" fill="#9a3e18" font-weight="bold">g ≤ 0.641</text>
+<text x="100" y="155" text-anchor="middle">0.3</text><path d="M100 129v7" stroke="#5c7f80"/><text x="237.5" y="155" text-anchor="middle">0.5</text><path d="M237.5 129v7" stroke="#5c7f80"/><text x="375" y="155" text-anchor="middle">0.7</text><path d="M375 129v7" stroke="#5c7f80"/><text x="512.5" y="155" text-anchor="middle">0.9</text><path d="M512.5 129v7" stroke="#5c7f80"/><text x="650" y="155" text-anchor="middle">1.1</text><path d="M650 129v7" stroke="#5c7f80"/>
+<path d="M100 129H650" stroke="#5c7f80"/>
+</g></svg>
+<p id="status">两段没有交集。即使允许共同标尺变化，两个约束仍无法同时满足。</p>
+</div>
+<section class="actions">
+<p><a href="inspect.html">对照高清原图，查看决定结论的四处读数</a></p>
+<label for="version">读取版本　<select id="version"><option value="pdf">论文 PDF</option><option value="png">期刊高清原图</option></select></label>
+<label for="error">各读数额外乘除余量　<output id="pct">0.0%</output></label>
+<input id="error" min="0" max="10" step=".1" value="0" type="range">
+<div><button data-n="0">0%</button><button data-n="5">5%</button><button data-n="6">6%</button><button data-n="10">10%</button></div>
+<p class="small">滑块只改变图中两段和判断。下方表格保留初始值。覆盖的像素、坐标误差和额外 4 像素读图误差已计入。</p>
+</section>
+<table><thead><tr><th>同一张图的两次读取</th><th>α 要求至少</th><th>β 要求至多</th><th>额外余量门槛</th></tr></thead><tbody>
+<tr><td>论文 PDF</td><td>0.8007</td><td>0.6415</td><td>5.70%</td></tr>
+<tr><td>期刊高清图</td><td>0.7994</td><td>0.6343</td><td>5.95%</td></tr></tbody></table>
+<p class="small">给定各日期的换算值，允许各天有一个共同乘数。额外余量是每个读数还能独立乘或除以 1 + ε 时，所选 11 个读数首次可相容的 ε。两份图来自同一研究，不能视作两次独立实验。</p>
+<div class="foot"><strong>5% 还不够，6% 已经可以。</strong> 两份图都能在 6% 余量下构造出可行解释。这一界限衡量原图与模型的距离。没有原始重复测量，无法判断真实误差位于哪一侧。</div>
+<footer><span>据 <a href="https://www.mdpi.com/2073-4468/14/3/74">Trenker 等，Antibodies 2025，图 5</a> 重新计算　·　
+</article>
+<article>
+<header><b>纳米抗体　/　前期体外研究　18</b><span>手算核查　 ·　 结论的适用范围</span></header>
+<h1>四个读数，为什么会给出两个相反的要求？</h1>
+<p class="lead">将图例从低到高编号，记原始标签量为 x。若同量样品中有效单体相对起点剩下 q，第 7 天的响应就是在对照曲线上取 qx，再乘共同的 g。下面只需知道 <strong>q 在 0.5 与 1 之间</strong>。</p>
+<h2>在同一张图内比较大小</h2>
+<table><thead><tr><th>受体与图例档位</th><th>对照</th><th>第 7 天</th><th>必要条件</th></tr></thead><tbody>
+<tr><td>α　同为第 3 档</td><td>至多 97.306</td><td>至少 77.911</td><td>g ≥ 0.8007</td></tr>
+<tr><td>β　第 7 档与第 8 档</td><td>至少 23.188</td><td>至多 14.875</td><td>g ≤ 0.6415</td></tr></tbody></table>
+<p>α 的标签没变，乘上 q 后不会增加。即使用最大的对照信号，g 至少也要达到 77.911 ÷ 97.306。β 第 8 档标签是第 7 档的两倍，乘上 q 后仍不小于对照的第 7 档。因此 g 至多为 14.875 ÷ 23.188。</p>
+<p class="small">表内为论文 PDF 图 5C 第 100 秒处有利于模型成立的信号边界，单位 RU。用未取整的值计算。第 7 天 β 采用整列可见曲线的最高边缘，不能据此确认最高档一定已画出。</p>
+<h2>放宽哪些条件，结论会改变？</h2>
+<div class="note"><strong>最高档未显示。</strong> 如果只能确认第 7 档受到图内上界约束，允许任意非降曲线时，可以构造一组与选点相容的读数。最高档的原始记录直接影响结论。</div>
+<p><strong>两项检测各有标尺。</strong> 两个乘数之比至少需要约 1.248。分别允许两条曲线有自己的标尺时，共同单体比例可以保留。原图无法区分仪器差异和样品变化。</p>
+<p><strong>不再用色谱约束 q。</strong> 固定 g = 1，按图例印刷值计算，第 7 天 q 只能落在 0.4846 与 0.5 之间。这个窄区间内能构造陡升的曲线。若相邻档位实际恰好相差两倍，区间会消失。</p>
+<h2>其他样品支持同样结论吗？</h2>
+<p>右侧组第 7 天在 PDF 中只有约 0.92 RU 的边界差，高清图仅约 0.006 RU，稍改线条识别规则就会翻转。左侧组没有后两次结合测量。两组都不能用来重复确认中间组的结果。</p>
+<div class="foot"><strong>仍需核查的原始证据</strong>　图例和原始曲线的逐一对应、各次测量的基线与信号校准，以及色谱与结合检测是否确实使用可比的起点。以上证据决定能否把表内矛盾解释为真实的功能差异。</div>
+<footer><span><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12452691/">原文与图注</a>　·　<a href="https://mdpi-res.com/antibodies/antibodies-14-00074/article_deploy/html/images/antibodies-14-00074-g005.png">高清原图</a>　·　原图重复读取，未新增实验</span><span>02 / 02</span></footer>
+</article>
+<script>
+const data={"pdf":[0.8006797502048393,0.641489108170604,16.903229636629142],"png":[0.7993929960066959,0.6342951588919731,17.255497109295977]};
+const el=id=>document.getElementById(id);
+function update(){
+ let p=+el('error').value, s=1+p/100;
+ let [a,b]=data[el('version').value];a/=s*s;b*=s*s;
+ const x=t=>100+(t-.3)*687.5;
+ el('a').setAttribute('d','M'+x(a)+' 50H650');
+ el('b').setAttribute('d','M100 95H'+x(b));
+ el('ta').setAttribute('x',x(a));el('ta').textContent='g ≥ '+a.toFixed(4);
+ el('tb').setAttribute('x',x(b));el('tb').textContent='g ≤ '+b.toFixed(4);
+ el('gap').setAttribute('x',x(Math.min(a,b)));el('gap').setAttribute('width',Math.abs(x(a)-x(b)));
+ el('gap').setAttribute('fill',a>b?'#f4e0cf':'#c1e6ce');
+ el('pct').textContent=p.toFixed(1)+'%';
+ el('status').textContent=a>b?'两段没有交集。第 7 天的共同乘数无法同时符合这两项约束。':'两段相交。第 7 天的乘数可以落在重合区间内，所选 11 个读数存在共同解。';
+}
+el('version').onchange=update;el('error').oninput=update;
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{el('error').value=b.dataset.n;update()});update();
+</script></body></html>

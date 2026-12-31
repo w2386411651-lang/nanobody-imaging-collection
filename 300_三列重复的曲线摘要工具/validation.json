@@ -1,0 +1,58 @@
+{
+ "data_blocks": 68,
+ "distinct": 63,
+ "duplicates": [
+  [
+   "R4C1",
+   "R2C3"
+  ],
+  [
+   "R4D1",
+   "R2C1"
+  ],
+  [
+   "R4E1",
+   "R2C2"
+  ],
+  [
+   "P2_10",
+   "P3D4"
+  ],
+  [
+   "P3_10",
+   "P3D5"
+  ]
+ ],
+ "grid": 2865,
+ "comparisons": 5730,
+ "phase_checks": 8595,
+ "max_relative_to_total": 1.02e-14,
+ "n": 573,
+ "codes": 502,
+ "bits": 6024,
+ "max_share": [
+  0.004205863,
+  0.00021410506,
+  1.263457e-05
+ ],
+ "summary_only": {
+  "K": [
+   24212.489216629245,
+   24221.757495587626
+  ],
+  "h": [
+   2.0,
+   2.0
+  ],
+  "positive": true,
+  "nodes": 1257,
+  "leaves": 21,
+  "cap": false,
+  "rejected": [
+   507,
+   38,
+   66
+  ],
+  "tol": 5e-05
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "repository": "Valdes-Tresanco-MS/NbThermo",
+  "source": {
+    "url": "https://github.com/Valdes-Tresanco-MS/NbThermo/blob/f035d6266e247fa2dec8d7fc5135ba9519206604/src/app/dashboard/data/database.json",
+    "ref": "f035d6266e247fa2dec8d7fc5135ba9519206604",
+    "blob": "5677b617f24f48ddc8296721db00f653354810d5",
+    "url_raw": "https://raw.githubusercontent.com/Valdes-Tresanco-MS/NbThermo/f035d6266e247fa2dec8d7fc5135ba9519206604/src/app/dashboard/data/database.json",
+    "sha256": "034ca70c553680690310b03fafc891dea3ed547483f200460a443d264bafdae8",
+    "secondary_sha256": "e13694e66b6cde9983eacbaad4cbfeeecfc9a6f9ce4790f7eb2e00b609caebab"
+  },
+  "public_pages": [
+    {
+      "ref": "d21fd99eb23e31c23ee8f9b911a81ad3c5ec525a",
+      "file": "main.6bbd12e93ce9efcce685.js",
+      "asset": "066578503c2ffd5b7dc98535a10e66d7bca343da"
+    },
+    {
+      "ref": "d6c5ea6e2d4285a6710f65ed041d3a32614b7584",
+      "file": "main.ea8cf175d5531b409a58.js",
+      "asset": "2fa3d290b3e5dd814f00fdd4e2ec9252beb56663"
+    },
+    {
+      "ref": "4b5ea7fb84a0e7b0546773907ab27cb72011e1b0",
+      "file": "main.c8f2e3ee8beed8c7b505.js",
+      "asset": "b313e23e107fd895867d7032891812d44cb523b8"
+    },
+    {
+      "ref": "8d100a0e5880f3fbc339c8d22b86e5cee903cf36",
+      "file": "main.c8f2e3ee8beed8c7b505.js",
+      "asset": "b313e23e107fd895867d7032891812d44cb523b8"
+    }
+  ],
+  "other_urls": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12510460.1/PMC12510460.1.xml",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11891404.1/PMC11891404.1.xml",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10091358.1/PMC10091358.1.xml",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10091358.1/baad021_supp.zip",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10091358.1/baad021f1.jpg",
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10091358.1/baad021f2.jpg"
+  ],
+  "sha256": {
+    "baad021_supp.zip": "147459b084381f0ac481444d7bc62f42b700d9f295ef884aae2302459414e9e0",
+    "baad021f1.jpg": "a7ec447d858f83c58735c873010b59b7ccaba3211da98530021274b1905963dd",
+    "baad021f2.jpg": "d2710bd22cdb92fd0f0fbf95186895a351609161c4f3916683b4d961dcf99919",
+    "PMC10091358.xml": "5471fe8f998132703f66fc3afec357e5dcdf6d2b6735bebfe431f05e79dff34c",
+    "PMC11891404.xml": "a207db54b29502a324f972e332958f356910c2ef1aff901c1094ff397fec65cb",
+    "PMC12510460.xml": "4674c83c721ab4d33965f61b07682f5b00b0351d3ef0fa775fbe038ce150c71f"
+  }
+}

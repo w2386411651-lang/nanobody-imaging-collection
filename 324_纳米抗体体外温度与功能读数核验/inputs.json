@@ -1,0 +1,15 @@
+{
+  "survey": {
+    "source":"https://doi.org/10.1080/19420862.2026.2755649",
+    "panels":"Fig. 3G, 3H",
+    "n":181, "rho":0.29, "rho_upper_fraction":[59,200],
+    "x":[2,5,20,30,46,42,22,4,4], "y":[2,3,3,17,20,19,15,12,6,1,0,0,81],
+    "width_C":5
+  },
+  "function":{
+    "source":"https://pmc.ncbi.nlm.nih.gov/articles/PMC4882646/#mvv082-T1",
+    "columns":["Tm_C","inactivation_half_life_min","displayed_pm_min","table_footnote"],
+    "A":[[74,100,3,"a"],[64,174,11,"a"],[56,154,6,"a"],[46,216,17,"a"],[42,158,12,"b"],[39,201,19,"b"],[40,179,15,"b"]],
+    "B":[[78,213,15,"c"],[63,262,17,"c"],[63,272,20,"c"]]
+  }
+}

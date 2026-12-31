@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>纳米抗体结合曲线 · 五个读数框能证明什么？</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+svg{display:block;width:100%;height:auto;font:14px 'Microsoft YaHei',sans-serif}
+h1{letter-spacing:-.015em}.badge{color:#92401d}.figbox{padding:9px 12px;background:#f4f7f6;border-top:1px solid #b5cdcb}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0 10px}.pair div{border-top:2px solid #147465;background:#f1f7f5;padding:9px 16px}.pair div:last-child{background:#fcf4ee;border-color:#ac4d1c}.pair b{font:600 26px/1.5 Georgia,serif;display:block}
+.cl{color:#006958}.cr{color:#a44217}.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px;margin:14px auto}
+.controls button{background:white;color:#124a54;font-size:14px;border:1px solid #88a5a7;border-radius:6px;padding:7px 13px;cursor:pointer}
+.controls button[aria-pressed=true]{background:#164650;color:white}.figbox p{padding:0 6px;font-size:14px}
+.web a{margin-right:14px;display:inline-block}.tight td,.tight th{padding:6px 7px}
+@media(max-width:550px){td,th,.tight td,.tight th{font-size:12px;padding:5px 2px}h1{font-size:23px}.controls{gap:5px}.controls button{padding:6px 9px}.pair div{padding:6px 8px}.pair b{font-size:20px}.figbox{padding:5px 2px}.pair{font-size:13px}}
+@media print{.controls{display:none}h1{font-size:28px}.figbox{padding:7px 12px}.pair{margin:12px 0 9px}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期研究　21</b><span>图形与数学　·　2026.12.28</span></header>
+<h1>每次看四个点都吻合，第五个点改变了什么？</h1>
+<p class="lead">从一张已发表的纳米抗体结合曲线上，取五处位置。为给读图误差留空间，每个位置横纵各放宽 1.85 像素。任意拿掉一处，剩下四个框都能让一条递增 Hill 曲线穿过。<strong>五个框一起考查，却找不到一条这样的曲线。</strong></p>
+<div class="controls" id="buttons" role="group" aria-label="保留哪些位置"></div>
+<div class="figbox"><svg id="plot" viewBox="0 0 650 255" role="img" aria-label="五处图上坐标与删去一个框后的可行曲线"></svg>
+<p id="state" aria-live="polite"></p></div>
+<p class="small">横纵坐标均为原图相对像素位置，横轴每 150 像素代表浓度增加十倍。方框按比例显示，空心圆帮助定位。图示基于已绘平滑线的取点，未将这些位置当作实验样本。网页可逐一删去任一框查看可行曲线。</p>
+<div class="pair"><div>位置 1、2、3、4 一起要求<b class="cl">h &lt; 1.125</b>曲线不能更陡</div><div>位置 2、3、4、5 一起要求<b class="cr">h &gt; 1.125</b>曲线不能更缓</div></div>
+<p>h 是控制曲线形状的指数。即使允许基线、响应幅度和中点都自由变化，这两个要求也互相排斥。用整数和分数核对了这两条不等式，并给出了五种删点情况各自的可行曲线。</p>
+<div class="note"><strong>为什么恰好是五个？</strong>本研究给出一份待评阅的证明。对有限个独立读数框，如果没有任何递增四参数 Hill 曲线能同时穿过它们，至多挑出五个就足以说明这一点。上面的例子说明四个有时确实不够。</div>
+<p class="small">此例从 Ben-Naim 等图 1C 事后选取，专门展示数学界限。在事先指定的 2 像素余量下，整张 C 图可由自由斜率解释。1.85 像素不是仪器精度，也没有用来替代主分析。</p>
+<footer><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13843613/#fig1">原图出处　Ben-Naim 等，2026，图 1C</a><span>五处读数　　01 / 04</span></footer></article>
+<article><header><b>数学结论　/　可行范围</b><span>只讨论平滑线的图形相容性</span></header>
+<h1>怎样排除无穷多种曲线？</h1>
+<p>设横轴 x 为非负的线性数值。允许曲线有任意恒定基线 a，响应幅度 d、中点 K 和形状指数 h 为有限正数。把对数刻度恢复后，要求同一条曲线穿过所有给定的矩形。</p>
+<div class="note"><strong>y = a + d · xʰ / (Kʰ + xʰ)</strong>　　每个框可以独立选取其中任意一点。<br>在这些条件下，所有相容的 h 构成一个区间。区间可以为空，也可能只剩一个值。</div>
+<h2>一　固定 h 时，四个框已足够</h2>
+<p>令 z = xʰ，将方程写成 (A+Bz)/(1+Cz)。每个框只要满足两件事。到达左边时曲线还没超过上沿，到达右边时曲线已经不低于下沿。乘去正分母后，两条约束都对 A、B、C 呈线性。先检查递增顺序，再利用三维 Helly 定理，无解时最多四个框就能证明。</p>
+<h2>二　让 h 变化，仍可以确定整个范围</h2>
+<p>对四个有序值 u₁ 到 u₄，计算交比 R = (u₂−u₁)(u₄−u₃) / [(u₃−u₁)(u₄−u₂)]。上述分式变换保持交比，因此 R(xʰ) 必须等于 R(y)。前者随 h 严格下降。取每个框最有利的端点，就能给 h 设上界或下界。</p>
+<table class="tight"><tr><th>第 1 页示例</th><th>h = 1.125 时的横向界</th><th>纵向界</th><th>结论</th></tr>
+<tr><td>前四框</td><td>至多 0.075153</td><td>至少 0.075360</td><td class="cl">需要更小的 h</td></tr>
+<tr><td>后四框</td><td>至少 0.044920</td><td>至多 0.042906</td><td class="cr">需要更大的 h</td></tr></table>
+<p class="small">表中上下界向外取整。完整推导还处理三点、同一横坐标、开端点和没有严格分离框的情况。只扫描若干个 h 可能漏掉孤立解。</p>
+<h2>三　四个参数为何只需五个框</h2>
+<p>区间性让我们能连续地选择中点、幅度和基线。每个非空的参数可行集都能在自身内部连续缩到一点。在四维参数空间中，这种结构保证最小的矛盾组至多有五个框。这个步骤依赖可行集的形状，仅仅数出四个参数并不足以证明结论。</p>
+<p class="small">独立算法对 22,025 组小问题做了 72,755 次精确对照，另查 864 个有理数指数例。这些检查用于寻找反例。连续范围的保证来自证明。该论证尚未经过外部同行评议，未确认为首创。</p>
+<footer><span>完整证明、边界审查、整数核验均在复算包内</span><span>证明概要　　02 / 04</span></footer></article>
+<article><header><b>独立对照　/　四篇论文</b><span>主分析 · 11 条平滑线 · 5,016 处图上读数</span></header>
+<h1>换一篇论文，还能看到同样的差异吗？</h1>
+<p>上一项研究中，放开斜率可以解释同一篇论文的五条 SPR 线。此次另找四篇研究，逐图判断固定斜率能否成立，再看改变基线或斜率能否解释差异。不同图使用各自的原始刻度与线宽。</p>
+<div class="figbox"><svg id="rows" viewBox="0 0 662 280" role="img" aria-label="11条外部图线的相容结果"></svg></div>
+<p class="small">圆点表示在给定余量下存在可行曲线，叉号表示不相容。前两列 h=1，最后一列 h 可取任意正数。余量指横纵各自允许的图上位移。像素与 PDF 点不能横向换算成同一种实验误差。</p>
+<h2>同样的单一位点方程，三种不同的结果</h2>
+<p><strong>八条可由固定斜率解释。</strong>两条 FcRn、两条 C1r 和四条 TR-FRET 图线均相容。C1r 的两条线需要常数偏移。将每幅图的主余量减半，八条允许偏移的曲线仍然相容。</p>
+<p><strong>一条对余量特别敏感。</strong>流式检测图 1C 在每轴 2 像素时，允许基线变化的相容 h 约在 1.121 至 1.132 之间。放到 3 像素，h=1 也能解释。收窄到 1.85 像素，就出现第一页的五框矛盾。</p>
+<p><strong>两条有可见回落。</strong>流式检测图 1A 和 1B 的末段分别下降约 11.65 和 11.72 像素。即使把每轴余量从 2 放宽到 4 像素，仍不能用任何严格上升的曲线贯穿。这种差异不能靠调整 Hill 斜率解释。</p>
+<p class="small">四篇研究按资料可获取性定向选择，不能由此估计领域发生率。图上的线可能经过另外的作图处理。图形相容既不能证明原始软件选项，也不能验证实验结论。</p>
+<footer><span><a href="https://doi.org/10.1038/srep01118">FcRn</a>　·　<a href="https://doi.org/10.3390/antib15050092">C1r</a>　·　<a href="https://doi.org/10.1038/s42003-025-09166-6">TR-FRET</a>　·　<a href="https://doi.org/10.1096/fj.202604096R">流式检测</a></span><span>独立对照　　03 / 04</span></footer></article>
+<article><header><b>数据核对　/　证据边界</b><span>图线 · 散点 · 汇总数值</span></header>
+<h1>图线吻合，为什么表里的数仍可能对不上？</h1>
+<p>图形只回答“这条线能不能画成这样”。原文报告的数值还取决于选了哪几次实验、怎样加权，以及先求平均还是先拟合。分开核对三类记录，可以避免把一个阶段的问题归因于另一个阶段。</p>
+<h2>一张图上的五组记录与三次实验</h2>
+<p>Communications Biology 的图 S10B 和表 S2 都提到三次独立实验。公开工作簿的 d2 段却列出五个 Exp 块，Tb 段列出三个。按同一实验内先取平均响应、逐实验拟合后再求平均的规则，得到以下对照。数值为 pK 尺度的均值 ± 样本标准差。</p>
+<table><tr><th>图 S10B</th><th>公开块数</th><th>表 S2</th><th>按图示范围复算</th></tr>
+<tr><td>d2</td><td>5</td><td>7.5 ± 0.26</td><td>8.264 ± 0.121</td></tr>
+<tr><td>Tb</td><td>3</td><td>8.5 ± 0.36</td><td>8.161 ± 0.139</td></tr></table>
+<p>从五块 d2 记录中任取三块，共有十种取法。均值都在 8.193 至 8.342 之间。Tb 再纳入图外一行后均值为 8.248。图示范围内的合并拟合与图线本身吻合，却仍无法据此确定表 S2 的样本与计算口径。</p>
+<p class="small">图中横轴文字与数值量级存在冲突。这里将 S10B 的 10⁻⁸ 一类横轴值按 M 解读。未把不同标记方式的读数顺序当成分子本身的优劣次序。其他口径、漏列及 S10C 表格歧义见报告。</p>
+<h2>反过来，图线不吻合也不能判定表值有错</h2>
+<p>对 Ben-Naim 等的图 1B 和 1C，固定原图标出的中点，只把散点上下放宽约 1.1 像素，就可以构造与原图 R² 相符的例子。图 1A 用散点中心复算约为 0.955，原图为 0.906。缺少逐次重复和实际回归权重，不能确定来源。</p>
+<div class="note"><strong>目前解决的是一个可判定的问题。</strong>给定轴标和读图范围，可以用至多五个框证明某条平滑线无法由指定曲线族产生。至于哪一种生物机制正确、原软件当时使用什么设置，仍需要图形以外的证据。</div>
+<p class="small">仅供本地审阅。研究使用公开的历史图表，数学证明和图像处理仍需独立专家复核。</p>
+<div class="actions web"><strong>复核入口</strong><p><a href="研究结果.md">完整报告</a><a href="five.md">五框证明</a><a href="five_review.md">数学复核</a><a href="five_exact.py">整数核验</a><a href="README.md">复算说明</a><a href="output/pdf/nanobody_transfer_zh.pdf">四页 PDF</a></p></div>
+<footer><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC12708788.1/42003_2025_9166_MOESM1_ESM.pdf#page=8">图 S10 与表 S2 · 补充资料第 8、16 页</a><span>解释范围　　04 / 04</span></footer></article>
+<script>
+const el=id=>document.getElementById(id), raw=__DATA__, ink='#173441', teal='#007363', rust='#ad451d';
+let which=0;
+function t(x,y,s,a='start',c=ink,size=14){return '<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" fill="'+c+'" font-size="'+size+'">'+s+'</text>'}
+function line(x,y,u,v,c='#c4d4d4',d=''){return '<path d="M'+x+' '+y+'L'+u+' '+v+'" fill="none" stroke="'+c+'" stroke-width="1.2" stroke-dasharray="'+d+'"/>'}
+function view(w){
+ which=w;[...el('buttons').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===w?'true':'false'));
+ let X=x=>49+(x-20)*1.13,Y=y=>215-y*.555;
+ let s=t(15,16,'高度 / 像素')+t(620,248,'横向位置 / 像素','end');
+ for(let y=0;y<=300;y+=100)s+=line(46,Y(y),616,Y(y))+t(35,Y(y)+4,y,'end');
+ for(let x=100;x<=500;x+=100)s+=t(X(x),232,x,'middle');
+ function plot(i,color,dash){
+ let [h,a,b,c]=raw.par[i-1],xm=raw.x[i===5?3:4],p=[];
+ for(let q=25;q<=510;q+=.5){let z=10**((q-xm)*h/150),y=raw.height*(a+b*z)/(1-c+c*z);p.push(X(q).toFixed(2)+' '+Y(y).toFixed(2))}
+ return '<path d="M'+p.join('L')+'" fill="none" stroke="'+color+'" stroke-width="2.3" stroke-dasharray="'+dash+'"/>'}
+ if(!w)s+=plot(5,teal,'6 4')+plot(1,rust,'3 3');else s+=plot(w,teal,'');
+ for(let i=0;i<5;i++){
+ let u=X(raw.x[i]),v=Y(raw.y[i]),drop=(w===i+1),c=drop?'#a9b1b2':ink;
+ s+='<circle cx="'+u+'" cy="'+v+'" r="6.5" fill="none" stroke="'+c+'" stroke-width="1.2"/><rect x="'+(u-1.85*1.13)+'" y="'+(v-1.85*.555)+'" width="'+(3.7*1.13)+'" height="'+(3.7*.555)+'" fill="'+c+'"/>'+t(u,v-12,i+1,'middle',c,15);
+ if(drop)s+=line(u-8,v-8,u+8,v+8,rust)+line(u+8,v-8,u-8,v+8,rust)}
+ s+=t(145,26,w?'绿色曲线穿过其余四框':'绿色虚线穿过前四框','start',teal,14);
+ if(!w)s+=t(145,48,'橙色点线穿过后四框','start',rust,14);
+ el('plot').innerHTML=s;el('state').innerHTML=w?'<strong>去掉位置 '+w+'</strong>　h = '+raw.par[w-1][0]+' 的曲线能穿过其余四框。最小纵向余量约 '+raw.gaps[w-1].toFixed(3)+' 像素。':'<strong>五处同时保留</strong>　两条示例曲线各自能解释四处。没有一条能同时解释五处。'
+}
+for(let j=0;j<=5;j++){let b=document.createElement('button');b.textContent=j?'去掉 '+j:'全部';b.onclick=()=>view(j);el('buttons').appendChild(b)}
+function rows(){
+ let s=t(10,19,'独立研究')+t(189,19,'每轴余量','middle')+t(326,19,'固定零点','middle')+t(459,19,'允许偏移','middle')+t(593,19,'再放开斜率','middle');
+ raw.rows.forEach(([name,unit,...checks],i)=>{let v=42+21.7*i;
+ if([0,2,4,8].includes(i))s+=line(9,v-16,649,v-16);
+ s+=t(10,v,name)+t(189,v,unit,'middle');checks.forEach((ok,j)=>{let u=326+133*j;s+=ok?'<circle cx="'+u+'" cy="'+(v-5)+'" r="5" fill="'+teal+'"/>':line(u-5,v-10,u+5,v,rust)+line(u+5,v-10,u-5,v,rust)})});el('rows').innerHTML=s;
+}
+view(0);rows();let temp;window.addEventListener('beforeprint',()=>{temp=which;view(0)});window.addEventListener('afterprint',()=>view(temp||0))
+</script></body></html>

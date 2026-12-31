@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>纳米抗体前期研究 · 结合活性能当作结构比例吗？</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+h1{font-size:30px}.warn{color:#974215}.key{display:grid;grid-template-columns:135px minmax(30px,1fr) 67px;align-items:center;gap:8px 14px;font-size:14px;font-variant-numeric:tabular-nums}
+.key b{text-align:right}.key div{background:#e4ecee;position:relative;height:13px}
+.key i{background:#037563;display:block;height:100%}.alt i{background:#b9561b}
+.box{margin:12px 0 5px;background:#f4f8f8;padding:16px 17px}.key s{position:absolute;top:-5px;bottom:-5px;border-left:2px solid #122e38;left:66.6666667%}
+.actions{margin-top:10px;padding:12px 16px}label{display:block}input{vertical-align:middle;width:50%}button{font:inherit;font-size:13px;color:white;border:0;border-radius:4px;background:#174653;padding:4px 9px;cursor:pointer}
+td,th{padding:6px 8px}td:nth-child(4){font-variant-numeric:tabular-nums}
+.muted{color:#526a73}article{padding-bottom:32px}.hot td{background:#f9ede4}.cold td{background:#eaf5f1}
+@media(max-width:540px){.key{grid-template-columns:94px 1fr 41px;gap:7px;font-size:12px}.box{padding:10px}h1{font-size:24px}th,td{padding:7px 3px;font-size:12px}.actions input{width:97%}button{margin:2px}header{font-size:11px}}
+@media print{article{padding:40px 50px 30px}h2{margin-top:18px}th,td{padding:6px 9px}}
+@media print{article:first-of-type{font-size:14.8px;line-height:1.68}article:first-of-type h1{margin:19px 0 10px}article:first-of-type h2{margin:14px 0 5px}article:first-of-type th,article:first-of-type td{padding:5px 9px}article:first-of-type .small{line-height:1.6}article:first-of-type .box{padding:13px 17px}}
+</style></head>
+<body><article>
+<header><b>纳米抗体前期研究　 /　16</b><span>体外测量　 ·　 2026 年 12 月 27 日</span></header>
+<h1>结合活性剩一半，原有结构也剩一半吗？</h1>
+<p class="lead">一篇论文给出同一种纳米抗体的六组读数。最后一行的结合活性为 50%。如果把这个数当成样品中保留初始结构的比例，能解释每一行的结构变化吗？</p>
+<div class="note"><b>在每项结构读数允许相差 2 个百分点的假设下，不能。</b> 两种固定结构组成按自由比例混合，可以解释六行数据。要求比例等于各行结合活性，即使另给活性半个百分点舍入余量，删去任意一行，仍然无解。</div>
+<h2>同一份表的六行数据</h2>
+<table><thead><tr><th>原行</th><th>α 螺旋</th><th>β 折叠</th><th>β 转角</th><th>无规卷曲</th><th>结合活性</th></tr></thead><tbody>
+<tr><td>1</td><td>1%</td><td>81%</td><td>8%</td><td>10%</td><td><b>100%</b></td></tr>
+<tr><td>2</td><td>2%</td><td>77%</td><td>10%</td><td>11%</td><td><b>90%</b></td></tr>
+<tr><td>3</td><td>2%</td><td>75%</td><td>9%</td><td>14%</td><td><b>88%</b></td></tr>
+<tr><td>4</td><td>3%</td><td>75%</td><td>4%</td><td>18%</td><td><b>73%</b></td></tr>
+<tr><td>5</td><td>5%</td><td>70%</td><td>3%</td><td>22%</td><td><b>62%</b></td></tr>
+<tr class="cold"><td>6</td><td>10%</td><td>65%</td><td>5%</td><td>20%</td><td><b>50%</b></td></tr>
+</tbody></table>
+<p class="small">Omidfar 等 2007 年表 1 的 VHH 列。每行前四项合计 100%，由升温时的圆二色谱估算。结合活性单列，不能把这六行当作六份冷却后同步测量。第 3、4 行的 β 折叠同为 75%，活性相差 15 个百分点。</p>
+<h2>三行就能核对这个差别</h2>
+<p>第 5 行活性为 62%，正好是第 2 行的 30% 加第 6 行的 70%。如果结构也按这个比例变化，无规卷曲应为 0.3 × 11% + 0.7 × 20% = <b>17.3%</b>，比原表低 <b>4.7 个百分点</b>。两边各让一半，至少要允许 2.35 个百分点的偏差。</p>
+<p class="small">2.35 是共用线性关系的下限。若再要求活性直接等于初始组成的占比，下限升至 2.381。竖线为当前容差。</p>
+<div class="box"><div class="key">
+<span>三种组成自由混合</span><div class=""><i style="width:25.203252032520325%"></i><s></s></div><b>0.756</b><span>两种组成自由混合</span><div class=""><i style="width:60.84414045173333%"></i><s></s></div><b>1.825</b><span>以活性为混合比例</span><div class="alt"><i style="width:79.36848121160166%"></i><s></s></div><b>2.381</b><span>再固定初始组成</span><div class="alt"><i style="width:87.5%"></i><s></s></div><b>2.625</b>
+</div></div>
+<div class="actions"><label>总余量　<output id="dVal">2.00</output>　<input type="range" min="0" max="300" step="1" value="200" id="d" aria-label="结构读数允许的总偏差"></label>
+<button data-d="50">只计舍入</button> <button data-d="200">2 个百分点</button> <button data-d="250">2.5 个百分点</button></div>
+<p id="decision" aria-live="polite"></p>
+<div class="actions"><b>放宽假设，允许活性和结构按同一比例作线性变化</b><p class="small">两个端点的活性不必是 0 和 100。拖动滑块，查看六行数据所需结构余量的精确下限。这里检验另一种假设，结果独立于上方的四条横条。</p>
+<label>活性可相差　<output id="aVal"></output> 个百分点　<input type="range" id="a" min="0" max="183" step="1" value="50" aria-label="允许的活性读数偏差"></label>
+<p id="curve" aria-live="polite"></p></div>
+<p class="small">前两项只检验四项组成。后两项用活性的印刷值决定混合比例，最后一项还要求初始组成精确等于首行。2 个百分点是用于对照的假设，原文没有给出足以确定实际误差的资料。</p>
+<footer><span><a href="https://doi.org/10.1042/BA20060104">原始论文</a>　<a href="https://www.academia.edu/112583611/Studies_of_thermostability_in_Camelus_bactrianus_Bactrian_camel_single_domain_antibody_specific_for_the_mutant_epidermal_growth_factor_receptor_expressed_by_Pichia">表 1 文字副本</a>　·　单一全文转录，未经独立实验复验</span><span>本地审阅　 1 / 2</span></footer>
+</article>
+<article>
+<header><b>纳米抗体前期研究　 /　16</b><span>不同热历程　 ·　 留出预测</span></header>
+<h1>用结构恢复预测结合恢复，能比猜均值好多少？</h1>
+<p class="lead">另一份人溶菌酶结合纳米抗体资料中，九行同时给出了两种恢复百分数。每次留出一行，用另外八行预测这一行的结合读数。平均偏差校正比直接猜均值好约 <strong>1.68 个百分点</strong>，优势对少数行敏感。</p>
+<div class="note"><b>对之前专题的补充。</b> 原文中，结构恢复来自升温、冷却后的光谱。结合恢复来自另一套长时间恒温处理后的测量。表中两列能检验跨条件预测，不能证明同一份样品里结构恢复而功能没有恢复。</div>
+<h2>实际留出误差有多大？</h2>
+<table><thead><tr><th>预测依据</th><th>每次留一行</th><th>每次留两行</th></tr></thead><tbody>
+<tr><td>训练行结合均值</td><td>17.26</td><td>17.26</td></tr><tr><td>训练行结合中位数</td><td>18.46</td><td>18.51</td></tr><tr><td>直接采用结构恢复率</td><td>17.14</td><td>17.14</td></tr><tr class="cold"><td>结构恢复率加平均偏差</td><td>15.58</td><td>15.71</td></tr><tr><td>结构恢复率加偏差中位数</td><td>15.91</td><td>16.43</td></tr><tr><td>线性回归</td><td>18.89</td><td>19.21</td></tr><tr><td>保序回归和插值</td><td>18.83</td><td>18.65</td></tr>
+</tbody></table><p class="small">平均绝对误差，单位为百分点。每次均重新估计校正值。逐次删去一行再完整重算，平均偏差校正仅在九次中的七次胜过均值，六次胜过中位数。将九行活性任意重排，约 17.46% 的排列可让平均偏差校正取得同样好或更好的成绩。</p>
+<h2>一行未测的活性有多大影响？</h2>
+<p>第 2 行的结构读数为 93.4%，结合活性缺失。用其余九行固定两条预测，均值给出 74.41%，平均偏差校正给出 80.83%。实际活性须超过 <b>77.62%</b>，后者才更接近这一行的真实值。</p>
+<p>若补回这一行，改问全部十行重新留出时谁的平均误差更低，分界变为 <b>41.9%</b>。这个比较把另外九行受到的影响也计算在内。两个分界都没有填补缺失的实测值。</p>
+<div class="actions"><label>假设第 2 行的结合活性为　<output id="uVal"></output>　<input id="u" type="range" min="0" max="1000" value="600" aria-label="假设缺失行的活性"></label><p id="what" aria-live="polite"></p></div>
+<h2>目前可以怎样使用这些结果</h2>
+<p>比较研究时，先分清结构读数是在升温、冷却后还是另一段恒温处理后取得，再分别报告结构和功能。两篇论文没有提供可合并的独立验证集。结论限于体外数据，不能外推到患者疗效。</p>
+<footer><span><a href="https://bib-pubdb1.desy.de/record/92374/files/J.%20Biol.%20Chem.-2009-Vincke-3273-84.pdf#page=3">Vincke 等方法</a>　<a href="https://bib-pubdb1.desy.de/record/92374/files/J.%20Biol.%20Chem.-2009-Vincke-3273-84.pdf#page=5">表 2B</a>　·　
+</article>
+<script>
+const [P,L,K,B,R,segments]=[0.7560975609756098,1.825324213552,2.38105443634805,2.2338534076296614,2.625,[[0,44.5,0.044444444444444446,-1.8622222222222222],[44.5,74.41111111111111,0.022222222222222223,-0.8733333333333333],[74.41111111111111,80.83333333333333,0.2222222222222222,-15.755555555555556],[80.83333333333333,91.5,0.022222222222222223,0.4111111111111111],[91.5,100,0,2.4444444444444446]]],el=x=>document.getElementById(x);
+function show(print=false){
+ const d=print?2:el('d').value/100;
+ document.querySelectorAll('.key s').forEach(s=>s.style.left=(d/3*100)+'%');
+ el('dVal').textContent=d.toFixed(2);
+ const base=d<P?'至少需要四种固定组成。':d<L?'三种固定组成够用，两种不够。':'两种固定组成已足够。';
+ const ac=d<B?'即使允许活性在舍入范围内变动，用它作比例仍无解。':d<K?'用印刷活性作比例无解。允许活性舍入时，当前界限无法判断。':d<R?'用表中活性作比例可行，但还需让初始组成稍作变化。':'用表中活性作比例并固定初始组成也可行。';
+ el('decision').innerHTML='<strong>余量为 '+d.toFixed(2)+' 个百分点时，'+base+'</strong>'+ac;
+ const e=el('a').value/100;el('aVal').textContent=e.toFixed(2);
+ const minD=(94000-90*el('a').value)/40000;
+ el('curve').innerHTML='最低结构余量为 <strong>'+minD.toFixed(6).replace(/0+$/,'')+'</strong> 个百分点。当前给出的 '+d.toFixed(2)+' 个百分点'+(d>=minD?'足够。':'仍然不够。');
+ const u=el('u').value/10;el('uVal').textContent=u.toFixed(1)+'%';
+ let [, ,m,b]=segments.find(([a,b])=>u>=a&&u<=b),D=m*u+b;
+ const verdict=v=>Math.abs(v)<1e-9?'两者一样近':v>0?'平均偏差校正更近':'均值更近';
+ el('what').textContent='只比较这一行，'+verdict(u-77.62222222222222)+'。十行全部重算，'+verdict(D)+'，平均误差相差 '+Math.abs(D).toFixed(2)+' 个百分点。';
+}
+['u','d','a'].forEach(k=>el(k).oninput=()=>show());
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{el('d').value=b.dataset.d;show()});
+onbeforeprint=()=>show(true);onafterprint=()=>show();show();
+</script></body></html>

@@ -1,0 +1,138 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>一个像素能改变曲线判断吗？ · 纳米抗体前期研究 22</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+button{border:1px solid #609386;border-radius:4px;background:white;color:#1d514b;padding:6px 12px;font:inherit;cursor:pointer}button[aria-pressed=true]{color:white;background:#00665d}
+.opt{display:flex;flex-wrap:wrap;gap:8px}.alert{color:#97451f}.ink{font-weight:600;color:#152f3a}svg text{font-family:Arial,"Microsoft Yahei",sans-serif}
+.tiny td,.tiny th{padding:3.8px 6px;font-size:13.5px;line-height:1.38}.tiny td{font-family:Arial,"Microsoft YaHei",sans-serif}
+tr.sep td{border-top:1.5px solid #65898b}.faint{color:#59737b}.warm{background:#fff3e6;border-color:#bc6127}
+.actions{font-size:14.5px}.actions output{display:block;margin-top:11px}input[type=range]{width:100%;margin:18px 0 4px}
+@media(max-width:630px){.tiny td,.tiny th{font-size:11px;padding:5px 2px}.tiny .narrow{display:none}.actions{padding:11px}table{font-size:12px}.fig{margin:10px 0}}
+@media print{.tiny td,.tiny th{padding:2.4px 6px}}
+</style></head><body>
+<article><header><b>纳米抗体研究　 /　前期体外测量</b><span>方法研究 22　　2026.12.28</span></header>
+<h1>一个像素能改变曲线判断吗？</h1>
+<p class="lead">对一条公开的纳米抗体结合图线，在特定的读图条件下，答案是<strong>能</strong>。只将一个像素的灰度调低一级，就能让一条原先被排除的曲线模型重新符合全部 311 处读数。原始实验数据始终未动。</p>
+<div class="actions"><b>试改一个像素</b>　图 1C 末列，固定每轴 2 像素和遮挡半宽 8 像素。<p class="opt" id="cases"><button>原图 · 阈值 151</button><button>灰度减 1</button><button>原图 · 阈值 152</button><button>灰度加 1</button></p><output id="pixel" aria-live="polite"></output></div>
+<svg class="fig" viewBox="0 0 690 218" role="img" aria-label="原图末列第161行与162行贡献不同权重，读取的高度从324.25移动到324.55像素">
+<rect width="690" height="218" fill="#f3f7f6" rx="5"/>
+<g font-size="14" fill="#38585d"><text x="18" y="25">第 2025 列</text><text x="136" y="25">灰度</text><text x="202" y="25">墨量</text>
+<text x="26" y="60">160</text><text x="26" y="96">161</text><text x="26" y="132">162</text><text x="26" y="168">163</text>
+<g stroke="#829899" stroke-width=".7"><rect x="68" y="37" width="36" height="36" fill="white"/><rect x="68" y="73" width="36" height="36" fill="#979797" stroke="#b75521" stroke-width="3"/><rect x="68" y="109" width="36" height="36" fill="#0d0d0d"/><rect x="68" y="145" width="36" height="36" fill="#e4e4e4"/></g>
+<text x="138" y="60">255</text><text x="138" y="96" font-weight="bold" fill="#9b451c">151</text><text x="138" y="132">13</text><text x="138" y="168">228</text><text x="204" y="60">0</text><text x="204" y="96" font-weight="bold" fill="#9b451c">104</text><text x="204" y="132">242</text><text x="204" y="168">27</text>
+<path stroke="#abc3c3" d="M268 22v172"/>
+<text x="296" y="32" font-size="16" font-weight="bold" fill="#163a42">同一列，从哪里读出中心？</text>
+<text x="296" y="68">仅取深色像素</text><text x="646" text-anchor="end" y="68" fill="#98461d" font-weight="bold">324.2500</text>
+<text x="296" y="102">两行按墨量加权</text><text x="646" text-anchor="end" y="102" fill="#006356" font-weight="bold">324.5506</text>
+<path d="M310 140H645" stroke="#799496" stroke-width="2"/><circle cx="352" cy="140" r="6" fill="#ac5125"/><circle cx="604" cy="140" r="6" fill="#00796c"/>
+<text x="477" y="167" text-anchor="middle" font-weight="bold">相差 0.3006 像素</text>
+<text x="296" y="198" font-size="13">纵向位置以坐标轴为零，向上为正</text></g></svg>
+<p class="small">按原图数值绘制的示意。图像坐标从 0 开始。灰度低于阈值才计入，墨量为 255 减灰度。灰度 151 在阈值 151 时被舍去，阈值 152 时才计入。两种原图读法相差 104 ÷ (104 + 242) 像素。</p>
+<h2>把阈值和像素分开改变</h2>
+<p>在 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13843613/">Ben-Naim 等图 1C</a>，允许每处读数横纵各偏差 2 像素。问能否用同一条严格递增的四参数 Hill 曲线穿过全部读数框，指数 h 可取任意正数。</p>
+<table><thead><tr><th>读图阈值</th><th>第 161 行灰度</th><th>末列高度</th><th>全图结论</th></tr></thead><tbody>
+<tr><td>151</td><td>151　原图</td><td>324.2500</td><td class="alert">排除</td></tr>
+<tr><td>151</td><td>150　减一级</td><td>324.5526</td><td><b>相容</b></td></tr>
+<tr><td>152</td><td>151　原图</td><td>324.5506</td><td><b>相容</b></td></tr>
+<tr><td>152</td><td>152　加一级</td><td>324.2500</td><td class="alert">排除</td></tr>
+</tbody></table>
+<div class="note warm">这是事后找到的边界例子。改变的是灰度取舍对图线形状的判读。不能用它判定原文的亲和力、分子机制或实验有效性，也不能推断所有阈值都如此敏感。</div>
+<h2>原先采用的读法，结论有没有变？</h2>
+<p>主读法把阈值定在 210。灰度 150、151、152 均被计入，因此不会在这个位置跨过取舍边界。原图按主读法与自由指数曲线相容。真正需要检查的是，这个结论对读图规则有多依赖。</p>
+<footer><span>原图两次读取　·　两次单像素模拟　·　未改变原件</span><b>01 / 04</b></footer></article>
+<article><header><b>图 1C　 /　读数敏感性</b><span>追加检验　·　原始像素</span></header>
+<h1>哪些判断能经得起读法变化？</h1>
+<p class="lead">主读法使用灰度阈值 210，遮挡半宽 8 像素。自由指数曲线至少需要约 <strong>1.96 像素</strong>的每轴余量。这个数靠近预先选择的 2 像素。为此，沿用此前的 12 种读法逐一重算。</p>
+<h2>同一图线所需的每轴余量</h2>
+<div class="small">每行对应一种读法，左侧数字是灰度阈值和遮挡半宽。符号越靠左，所需余量越小。</div>
+%%FIG%%
+<div class="actions"><label for="slide">自行调整每轴余量　<strong id="tol"></strong> 像素</label><input type="range" id="slide" min="150" max="310" value="200" step="1"><output id="choice" aria-live="polite"></output></div>
+<h2>有一个区间，12 种读法的判断完全一致</h2>
+<p>每轴允许 <strong>2.062 到 2.49 像素</strong>时，同一条自由指数曲线可同时穿过 12 组读数合并去重后的 566 个框。固定指数 h=1 时，即使每个数量级的刻度间距可在 149.5 到 150.5 像素之间选择，12 组各自也都无解。</p>
+<p class="small">这段区间是看过数据后算出的充分范围。不能据此更换先定的 2 像素规则。每轴允许 3 像素后，在标称刻度下，两类模型都能同时容纳全部 566 个框。</p>
+<h2>为什么是最后一列？</h2>
+<p>在遮挡半宽 8 像素下，阈值 150 与 210 保留的 311 列完全相同，其中 143 列高度有变。分别以两组为起点，逐次只交换一列。共 622 次检查，<strong>只有交换第 2025 列</strong>能让两组各自的相容判断改变。这是最右侧保留下来的图线，邻近被遮去的散点。</p>
+<p class="small">固定 2 像素，逐个试过 150 至 235 的全部 86 个整数阈值。150 和 151 排除，152 至 235 相容。阈值从 151 调到 152 会同时改变三列，上一页另用单像素模拟分开检验末列的作用。</p>
+<footer><span>图例中的小数用于复核计算　·　不表示实验测量精度</span><b>02 / 04</b></footer></article>
+<article><header><b>六篇论文　 /　22 条平滑线</b><span>允许任意恒定基线</span></header>
+<h1>22 条线，各需多大读图余量？</h1>
+<p class="lead">保留之前的 20 条线，再读入另一篇论文的 2 条。按各图原定余量，<strong>15 条</strong>允许 h=1，<strong>5 条</strong>只允许自由指数，另 <strong>2 条</strong>连严格递增都不满足。各组来源不同，数量不代表文献中的比例。</p>
+<div class="small">表中上界向上取整到 0.001，与下确界相差小于 0.0017。像素与 PDF 点不可跨行比较。</div>
+<table class="tiny"><thead><tr><th>图线</th><th class="narrow">读数</th><th>预定余量</th><th>自由 h</th><th>h=1</th><th>主判断</th></tr></thead><tbody>%%ROWS%%</tbody></table>
+<p class="small">两者表示两种模型均有解。仅自由表示 h=1 不可行。均排除表示任意正 h 均不可行。原定余量减半和加倍时，三组计数分别为 14 / 5 / 3 和 18 / 2 / 2。余量按每轴计算。</p>
+<h2>新资料是否符合预期？</h2>
+<p><a href="https://www.mdpi.com/2073-4468/8/2/26">Heukers 等图 3D</a> 的两条 Met 平衡结合线都与 h=1 相容，主余量减半后仍相容。论文方法提到单结合位点饱和模型，图注未逐线指明生成方程。两条线来自同一图，不能当作两项独立验证。</p>
+<p class="small">来源　<a href="https://doi.org/10.1038/s41467-024-45419-4">SPR 与 BLI</a> 为同一论文，前者用于开发。前次另读 <a href="https://doi.org/10.1038/srep01118">FcRn</a>、<a href="https://doi.org/10.3390/antib15050092">C1r</a>、<a href="https://doi.org/10.1038/s42003-025-09166-6">S10</a>、<a href="https://doi.org/10.1096/fj.202604096R">流式图 1</a>。本次新增 Met。只看曲线几何。</p>
+<footer><span>9,081 个绘图位置　·　逐点重验　·　不等同于独立测量</span><b>03 / 04</b></footer></article>
+<article><header><b>判定与局限　 /　可复核的上下界</b><span>几何证据　·　无须拟合原始实验</span></header>
+<h1>怎样排除所有正指数？</h1>
+<p class="lead">常规求解器找不到曲线，可能只是没试到合适的参数。这里为误差界限的两端分别保存证据。以上述主读法的图 1C 为例，求解程序只接收图线坐标和刻度，自动找回上次手选的五个位置。</p>
+<div class="note"><b>上界 1.9609375 像素</b>　给出一条 h 约为 1.13010 的曲线。代入 311 个框的左右两端，逐个检验它在左侧不高于上沿，在右侧不低于下沿。<br><b>下界 1.96044921875 像素</b>　此时五处读数已相互冲突。按横坐标从小到大，前四处排除 h ≥ 1.1301424951295784，后四处排除 h ≤ 同一数值。两边覆盖全部正指数。</div>
+<div class="actions"><label for="pan">换一条线检查反证　<select id="pan"></select></label><svg viewBox="0 0 664 231" class="fig" id="plot" role="img" aria-label="选中的全部图线位置和下界反证所用的读数"></svg><output id="status"></output><p>青色为导出图线位置，橙圈标出反证读数。按原图方向显示，已分别缩放横纵轴。序号从 0 开始。</p></div>
+<h2>换成其他图线会怎样？</h2>
+<div class="trio"><div><b>44 / 44</b><span>22 条线 × 两个模型，上下界全部复核通过</span></div><div><b>20 + 2</b><span>自由指数反证中，20 组用五框，2 组用四框</span></div><div><b>196</b><span>从反证中逐个删框，剩余小组均重新相容</span></div></div>
+<p>固定 h=1 时，22 组反证各用四框。每次删框都给剩下的小组提供一条可行曲线。这里证明了列出的这些框缺一不可，其他位置可能另有更小的反证。</p>
+<h2>与逐个尝试指数相比</h2>
+<table><thead><tr><th>在同一组坐标上比较</th><th>可行</th><th>排除</th></tr></thead><tbody>
+<tr><td>原定余量下，全部正指数</td><td>20</td><td>2</td></tr>
+<tr><td>原定余量下，130 个等距指数</td><td>20</td><td>2</td></tr>
+<tr><td>各自自由指数上界处，全部正指数</td><td>22</td><td>0</td></tr>
+<tr><td>同一上界处，130 个等距指数</td><td>2</td><td>20</td></tr>
+<tr><td>同一上界处，再加旧参考值</td><td>6</td><td>16</td></tr>
+</tbody></table>
+<p class="small">网格从 0.25 到 3.475，步长 0.025。贴着可行边界的比较是刻意加严的测试。原定余量下两种判定完全一致。未由此证明普遍优于自适应搜索。</p>
+<p class="small">独立验算程序只用标准库，按精确十进制和向外舍入核对不等式。22 个合成负对照与 154 次真实文件内容的内存篡改均被识别。验算器与求解器分开实现，尚无独立团队复现。数学先例和可推翻条件详见随附中文报告。</p>
+<nav class="web"><a href="研究结果.md">中文报告</a>　<a href="panels.csv">结果表</a>　<a href="README.md">复算</a>　<a href="output/pdf/nanobody_certified_zh.pdf">四页简报</a></nav>
+<footer><span>本地研究稿　·　未投稿　·　不据图线推断临床效果</span><b>04 / 04</b></footer></article>
+<script>
+const panels=%%DATA%%,mask=%%MASK%%,el=id=>document.getElementById(id);
+function pixel(i){
+ [...el('cases').children].forEach((e,j)=>e.setAttribute('aria-pressed',i===j));
+ el('pixel').textContent=['灰度 151 被舍去，末列为 324.2500。排除全部正指数。','灰度 150 被纳入，末列为 324.5526。311 个框可由同一条曲线穿过。','灰度 151 被纳入，末列为 324.5506。311 个框可由同一条曲线穿过。','灰度 152 被舍去，末列为 324.2500。排除全部正指数。'][i];
+}
+[...el('cases').children].forEach((b,i)=>b.onclick=()=>pixel(i));pixel(0);
+function slide(){
+ const v=+el('slide').value/100;
+ el('tol').textContent=v.toFixed(2);
+ el('rule').setAttribute('x1',pos(v));el('rule').setAttribute('x2',pos(v));
+ el('choice').textContent=['自由 h','固定 h=1'].map((m,i)=>{
+ let fit=0,no=0;mask.forEach(a=>{if(v>=a[2*i+1])fit++;else if(v<=a[2*i])no++});
+ return m+'　'+fit+' 组相容，'+no+' 组排除'+(fit+no<12?'，其余待定':'')}).join('。　')+'。';
+}
+const pos=v=>116+(v-1.5)*330;
+el('slide').oninput=slide;slide();
+function view(k){
+ const v=panels[k],X=v.x,Y=v.y;
+ const x=t=>20+624*(t-Math.min(...X))/(Math.max(...X)-Math.min(...X));
+ const y=t=>209-191*(t-Math.min(...Y))/(Math.max(...Y)-Math.min(...Y));
+ el('plot').innerHTML='<rect x="4" y="4" rx="4" width="656" height="221" fill="#eff5f4"/>'+X.map((t,i)=>'<circle cx="'+x(t)+'" cy="'+y(Y[i])+'" r="1.65" fill="#007160"/>').join('')+v.ids.map(i=>'<circle cx="'+x(X[i])+'" cy="'+y(Y[i])+'" r="6" fill="none" stroke="#a3481f" stroke-width="2.2"/>').join('');
+ el('status').textContent='自由指数所需余量在 '+v.lo.toFixed(8)+' 与 '+v.hi.toFixed(8)+' '+v.units+' 之间（显示值四舍五入）。反证读数序号为 '+v.ids.join('、')+'。';
+}
+Object.keys(panels).forEach(k=>el('pan').add(new Option(panels[k].label,k)));
+el('pan').value='ben_C';el('pan').onchange=e=>view(e.target.value);view('ben_C');
+</script></body></html>

@@ -1,0 +1,26 @@
+{
+  "kunz18.pdf": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5962586.1/PMC5962586.1.pdf",
+    "9ece02df3333182b4f3fccd565066419b0313d158a218e1959f39ea132185244"
+  ],
+  "kunz.pdf": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5962586.1/41598_2018_26338_MOESM1_ESM.pdf",
+    "f109b1f5ff40774415117528d1e30dd0a2ae0482bb266b1b8527150377ff2189"
+  ],
+  "kunz2.jpg": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5962586.1/41598_2018_26338_Fig2_HTML.jpg",
+    "549cbcb7cd0f7229ebadd330273012d736afb6a6093fa9970678d02584de4477"
+  ],
+  "fricke_s5.tif": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13772841.1/KMAB_A_2755649_SM0524.tif",
+    "770fa27ecc15e33e74d15ccc577b96f11f3bdaa6db1279591be7ce96f1d5be44"
+  ],
+  "PMC5962586.1.xml": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5962586.1/PMC5962586.1.xml",
+    "d204a3425d6061e545af32e422b874b82a033c2c6f7b7e07eff8ca7c3d99ce65"
+  ],
+  "PMC13772841.1.xml": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13772841.1/PMC13772841.1.xml",
+    "102dc0f5d15f1fba90cad1693fdfeae5e8e10382176c76f270ba4021c1e0fd07"
+  ]
+}

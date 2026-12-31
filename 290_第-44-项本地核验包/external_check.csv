@@ -1,0 +1,31 @@
+﻿field,source,n,state
+source,10.1002/prot.24671,1,unlisted
+source,10.1080/19420862.2016.1236882,1,unlisted
+source,StAbPred paper,3,unknown
+source,In the lab,7,unknown
+source,10.1016/j.bbrc.2021.05.089,3,shared
+source,10.1016/j.btre.2015.01.001,11,shared
+source,10.1038/s41598-021-98977-8,1,shared
+source,10.1021/acsomega.9b00730,2,shared
+source,10.1016/j.molimm.2018.11.016,1,shared
+source,10.1093/protein/gzu001,5,unlisted
+source,10.3390/s140610846,11,unlisted
+source,10.1016/j.bbagen.2017.06.014,16,unlisted
+source,10.1038/s41598-018-26338-z,1,shared
+source,10.1186/s12934-017-0837-z,6,shared
+source,10.1101/2024.08.28.609651,3,unlisted
+source,10.1101/2024.09.15.612864,8,unlisted
+source,Internal Thesis,3,unknown
+plot,10.1002/prot.24671,1,unlisted
+plot,10.1080/19420862.2016.1236882,1,unlisted
+plot,Sormanni,10,unknown
+plot,10.1016/j.bbrc.2021.05.089,3,shared
+plot,10.1016/j.btre.2015.01.001,11,shared
+plot,10.1038/s41598-021-98977-8,1,shared
+plot,10.1093/protein/gzu001,8,unlisted
+plot,10.3390/s140610846,11,unlisted
+plot,10.1016/j.bbagen.2017.06.014,16,unlisted
+plot,10.1038/s41598-018-26338-z,1,shared
+plot,10.1186/s12934-017-0837-z,6,shared
+plot,10.1101/2024.09.15.612864,11,unlisted
+plot,Thesis,3,unknown

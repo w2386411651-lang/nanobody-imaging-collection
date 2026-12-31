@@ -1,0 +1,22 @@
+{
+ "full": true,
+ "python": "3.12.14",
+ "outputs": {
+  "alt_tnf.json": "df9949be2223f1625b63deb282551437b8cd1c3ff96d61a60e4e0cde2410bf72",
+  "baseline.json": "f972d998ae4486fd402a07cd19b3df7861c8838d8ac352139e09de922bb2f20d",
+  "column_audit.csv": "d5c7640f4e9104a60f38560c8c335c54d10501896655c3aaba554e83a27160e1",
+  "counts.json": "77c80b410496f74e8d51eb07a0d7d8f841fcc5f3cddb95f5811c19756df9f25f",
+  "independent.json": "fedc71d7db57532b69064209197532228b24faa92e4bc6e3db831720ee8d18f2",
+  "labelled.csv": "70cfbe40a10462052ac478b5fd760f5d89c3413716cee11d5c8192d9998adbf2",
+  "labelled.json": "970d8995cb96b9dea60e06c7ca24c680ea35c168523a98f9fc405639d7198921",
+  "ordering.csv": "8ce32f8c0b5bc46c4d6286ece894f0def3058be545f5b3a717adce7b64042bb5",
+  "ordering.json": "495ddfc1bcb1f16c0ea886979fde6a53c15dbd5b92ce10d08d23b6b6eb9597b3",
+  "panels.json": "d89d3582eb63eceeebb22901ae7dbac12aaabb9a206efb8cabeddbf4578d3deb",
+  "relations.json": "ded9c023155b9db23fe2ee2deda267a8dcf227aa496be7181b3f7d8485d2a8e9",
+  "same_shift.csv": "a02274ffe52d8fe3b056b4bc7b9a8e7dbd4897d91325d99ab8e2ef4942134fb1",
+  "short_proof.json": "ddc5e7cd4f2ff86368a51fa2b2c8bd557217b1844543bd8cb5c3931719994cee",
+  "summary_check.csv": "cbff6a6f314ee411e1006ab74b71709f98047bc507608b1930f3c276de37f3a6",
+  "two_rows.json": "488b4dab9c5441c0845f7f25f66ff18daae7b8d727791def91103d4fd9bb210a",
+  "verify.json": "9ffabae93d5bfecc60428ce98bc0283ec93c05b5abc1a4ef1e855024c1cbb64b"
+ }
+}

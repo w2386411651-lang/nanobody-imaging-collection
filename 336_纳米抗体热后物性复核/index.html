@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>热后恢复了什么？　纳米抗体 · 物性研究</title>
+<style>
+:root{--ink:#112e37;--muted:#4b626b;--line:#c6d5d2;--sea:#05695c;--hot:#ad451c;--paper:#f7f6f1}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.66 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;background:var(--paper);color:var(--ink)}
+main{max-width:1050px;margin:auto;padding:28px 32px}
+.eyebrow{display:flex;justify-content:space-between;font-size:14px;border-bottom:1px solid var(--ink);padding-bottom:12px;flex-wrap:wrap}
+h1{font:700 clamp(30px,5vw,50px)/1.3 Georgia,"Songti SC",SimSun,serif;margin:26px 0 6px}
+h2,h3{line-height:1.35;margin:0}h2{font-size:23px;margin-bottom:12px}h3{font-size:17px}
+p{margin:8px 0 14px}small,.note,footer{font-size:14px;color:var(--muted)}
+.tabs,.options{display:flex;gap:6px;flex-wrap:wrap}
+.tabs{margin:25px 0 24px;border-bottom:1px solid var(--line);gap:18px}
+button{padding:9px 13px;background:transparent;border:1px solid #8e9f9f;font:inherit;font-size:15px;border-radius:4px;color:var(--ink);cursor:pointer}
+button:hover{background:#e4eeea}button:focus-visible{outline:3px solid #338aad;outline-offset:3px}
+button[aria-pressed=true]{background:var(--ink);color:white}
+.tabs button{font-size:17px;border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 1px}
+.tabs button[aria-pressed=true]{color:var(--sea);border-bottom-color:var(--sea);background:transparent;font-weight:bold}
+.cols{display:grid;grid-template-columns:1fr 1.12fr;gap:36px;align-items:start;margin-bottom:24px}
+figure{margin:0;padding:22px;background:#fff;border-radius:8px;border:1px solid var(--line);min-width:0}
+big{font:700 56px/.94 Georgia,serif;letter-spacing:-2px;color:var(--sea);padding-right:5px}
+.big{margin:7px 0 10px;font-weight:600}
+.grid{margin:20px 0 14px;display:grid;grid-template-columns:repeat(17,1fr);gap:5px}
+.grid i{aspect-ratio:1/1;display:block;border-radius:3px;background:#dfe5e5}.grid i.y{background:var(--sea)}.grid i.m{background:#ecb97b}
+.shade{padding:18px 20px 8px;background:#e6efec;border-radius:6px;margin:22px 0}
+.hot{color:var(--hot);font-weight:650}
+table{width:100%;border-collapse:collapse;margin:16px 0 10px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:#e4edeb;font-weight:550;font-size:15px}
+label{display:block;margin:10px 0}input{width:100%;accent-color:var(--sea)}
+dl{display:grid;grid-template-columns:1fr auto;gap:8px}dd{margin:0;font-weight:650}
+a{color:var(--sea);text-underline-offset:3px}
+.bar{height:20px;background:#e1e9e8;margin:7px 0 11px;width:100%;border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sea)}
+.bar i.dark{background:#9c4019}
+footer{margin-top:30px;padding:16px 0;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media(max-width:740px){main{padding:20px 15px}.cols{grid-template-columns:1fr;gap:18px}.tabs{gap:11px;margin-top:18px}.tabs button{font-size:15px}button{padding:7px 9px;font-size:14px}h2{font-size:20px}th,td{padding:9px 4px;font-size:13px}.grid{gap:3px}figure{padding:16px}big{font-size:46px}}
+</style>
+</head><body><main>
+<div class="eyebrow"><span>纳米抗体　/　前期物性研究</span><span>2026.12.26　·　本地审阅</span></div>
+<h1>热后恢复了什么？</h1>
+<p>浊度、荧光和色谱各自提供一部分证据。用两篇论文的公开数据，看看这些信号能回答哪些问题。</p>
+<nav class="tabs" id="nav"><button>01　恢复判据</button><button>02　分母核对</button><button>03　主峰面积</button></nav>
+<section id="first">
+<div class="cols"><div>
+<h2>同一组样品，两个不同问题</h2>
+<p>加热时，是否检出明显浊度？冷却后，荧光是否恢复到原来的水平？Kunz 等在两种条件下分别报告了这些指标。下文用原图的红组和橙组区分条件。</p>
+<p>68 个样品中，橙组有 40 个加热时未见明显浊度，红组只有 15 个。两组达到荧光恢复判据的分别只有 3 个和 1 个。</p>
+<h3>换一种读图假设</h3>
+<div class="options" id="margin" style="margin-top:12px"><button>按印刷值</button><button>少计 1 个</button><button>±2 像素</button><button>±4 像素</button></div>
+<p class="note" id="rule"></p></div>
+<figure aria-live="polite">
+<div class="big">至少 <big id="floor"></big> 个 / 68 个样品</div>
+<p>仅橙组在加热时未见明显浊度，且两组在冷却后均未达到荧光恢复标准。</p>
+<div id="cells" class="grid" aria-hidden="true"></div>
+<p class="note">绿色是数量下界，灰色是其余样品。格子不指认样品身份。</p>
+<div class="shade"><h3 id="arith"></h3><p id="why"></p></div>
+<small>本页的计算仅用图 2A 和 2C，避开了有疑问的冷却浊度百分比。</small></figure></div>
+<p class="note">这些是样品个数，不能用来估算有多少蛋白分子重新折叠。荧光未恢复也可能与观察时间有关。</p>
+</section>
+<section id="second" hidden>
+<h2>68 个样品能产生这些百分比吗？</h2>
+<p>把 0 至 68 的每个整数除以 68，换算成百分比并保留一位小数。六项中有四项与整数计数符合。图 2B 的两项无法这样得到。</p>
+<table><thead><tr><th>原图</th><th>印刷值</th><th>相容计数</th><th>分界线右侧列数</th><th>按列数折算</th></tr></thead><tbody id="audit"></tbody></table>
+<div class="cols" style="margin-top:24px"><div>
+<h3>橙色的最后三列能看清吗？</h3>
+<p>原图 2B 橙线右侧有 23 列。前 20 列能直接辨认橙点，最后 3 列只能看见红点。请切换口径，观察按 68 折算的结果。</p>
+<div id="occlusion" class="options"><button>只计可见橙点</button><button>假设覆盖所有列</button></div>
+</div>
+<figure aria-live="polite"><div class="big"><big id="pct"></big></div>
+<div id="dots" class="grid" aria-hidden="true"></div>
+<div id="hint"></div><small>绿色为直接辨认，浅橙为额外假设。这里没有作者原始表，无法确认更正值。</small></figure></div>
+<p class="note">补图 S2 标注的曲线数是红 15、橙 39。曲线总数与没有检出浊度的个数含义不同，不能直接换作分母。</p>
+</section>
+<section id="third" hidden>
+<div class="cols"><div>
+<h2>主峰占比增加，信号总量却减少</h2>
+<p>Fricke 等图 S5 中，有 31 个可分辨的孤立点在两个面板中都能定位。其中 6 个主峰占比上升，主峰面积却下降。</p>
+<p>如果主峰占比使用同一套积分面积，热后与热前总面积之比，等于主峰面积倍数除以主峰占比倍数。</p>
+<div class="options" id="geo"><button>±8 像素</button><button>±10 像素</button><button>±55 像素</button></div>
+<p class="note">前两项分别给读图留出 2 和 4 像素，另加 6 像素刻度余量。55 像素覆盖整个点的半径和刻度余量。</p>
+</div>
+<figure aria-live="polite">
+<h3>主峰占比相对增幅最大的反向点</h3>
+<p>热前总面积按 100% 计</p><div class="bar"><i style="width:100%"></i></div>
+<div class="big">热后约 <big>16.7%</big></div>
+<div class="bar"><i class="dark" style="width:16.731%"></i></div>
+<div id="band"></div>
+<dl><dt>总面积比下降</dt><dd id="loss"></dd><dt>上升</dt><dd id="gain"></dd><dt>方向未定</dt><dd id="na"></dd></dl>
+<small>只描述图中可见信号。该比例不能直接用作可溶蛋白回收率。</small></figure></div>
+<div class="shade">
+<h3>如果所有差异都来自同一个校正系数呢？</h3>
+<p id="spread"></p>
+<label for="scale">另外允许每个点独自乘或除以 <b id="q"></b> 倍</label>
+<input id="scale" type="range" min="0" max="4" value="2" step="1">
+<p id="outside" aria-live="polite"></p></div>
+<p class="note">这些幅度是数学敏感性设定。图中重叠部分没有计入，不能把 31 个点的比例推广到全部样品。</p>
+</section>
+<footer>公开数据二次分析，未进行新实验。　<a href="研究结果.md">中文报告</a>　<a href="核查方法.md">核查方法</a>　<a href="README.md">复算说明</a><br><a href="https://www.nature.com/articles/s41598-018-26338-z">Kunz 等图 2</a>　<a href="https://doi.org/10.1080/19420862.2026.2755649">Fricke 等补图 S5</a></footer>
+<script id="local" type="application/json">{"figure":{"panels":{"A":{"fit":[6.460714285714283,106.96428571428565,0.21428571428589294],"ticks":[107.0,171.5,236.0,301.0,365.5,430.0,494.5],"red":{"label":"22.1","matches_68":[15],"vertical_px":453.0,"rank":53.55997788833613,"columns_to_right":15,"percent_by_grid":22.1,"times_068":10.2,"grid_2":[15,15],"grid_4":[14,16]},"orange":{"label":"58.8","matches_68":[40],"vertical_px":291.0,"rank":28.485351022664474,"columns_to_right":40,"percent_by_grid":58.8,"times_068":27.2,"grid_2":[40,40],"grid_4":[39,41]}},"B":{"fit":[11.369999999999997,439.10000000000036,0.4000000000003183],"ticks":[780.5,893.5,1007.5,1121.5],"red":{"label":"2.0","matches_68":[],"vertical_px":1184.0,"rank":65.51451187335091,"columns_to_right":3,"percent_by_grid":4.4,"times_068":2.0,"grid_2":[3,3],"grid_4":[3,3],"visible_thresholds":{"12":3,"16":3,"20":3},"visible_baseline":3},"orange":{"label":"15.6","matches_68":[],"vertical_px":956.0,"rank":45.46174142480209,"columns_to_right":23,"percent_by_grid":33.8,"times_068":15.6,"grid_2":[23,23],"grid_4":[23,23],"visible_thresholds":{"12":20,"16":20,"20":20},"visible_baseline":20}},"C":{"fit":[6.3589285714285815,1452.4464285714273,0.303571428570649],"ticks":[1452.5,1516.0,1579.5,1643.5,1706.5,1770.5,1834.0],"red":{"label":"1.5","matches_68":[1],"vertical_px":1882.0,"rank":67.5512496489751,"columns_to_right":1,"percent_by_grid":1.5,"times_068":0.7,"grid_2":[1,1],"grid_4":[0,2]},"orange":{"label":"4.4","matches_68":[3],"vertical_px":1869.0,"rank":65.50688008986249,"columns_to_right":3,"percent_by_grid":4.4,"times_068":2.0,"grid_2":[3,3],"grid_4":[2,4]}}},"denominators":{"up_to_68":{"2.0":[[1,49],[1,50],[1,51]],"15.6":[[5,32],[7,45],[10,64]]},"smallest_common":[147,[3],[23]],"first_equal_multiple":8,"nearest_68":[1,11]},"supplement_fig_S1":[68,68],"supplement_fig_S2":[15,39]},"bounds":{"heating":{"counts":[15,40,1,3],"red":{"both":[0,1],"clear_not_restored":[14,15],"symmetric_difference":[14,16]},"orange":{"both":[0,3],"clear_not_restored":[37,40],"symmetric_difference":[37,43]},"no_link":[21,40],"nested":[21,25]},"heating_minus_one":{"counts":[15,39,1,3],"red":{"both":[0,1],"clear_not_restored":[14,15],"symmetric_difference":[14,16]},"orange":{"both":[0,3],"clear_not_restored":[36,39],"symmetric_difference":[36,42]},"no_link":[20,39],"nested":[20,24]},"cooling_visible":{"counts":[3,20,1,3],"red":{"both":[0,1],"clear_not_restored":[2,3],"symmetric_difference":[2,4]},"orange":{"both":[0,3],"clear_not_restored":[17,20],"symmetric_difference":[17,23]},"no_link":[13,20],"nested":[13,17]},"cooling_grid":{"counts":[3,23,1,3],"red":{"both":[0,1],"clear_not_restored":[2,3],"symmetric_difference":[2,4]},"orange":{"both":[0,3],"clear_not_restored":[20,23],"symmetric_difference":[20,26]},"no_link":[16,23],"nested":[16,20]},"grid_2":{"ranges":[[15,15],[40,40],[1,1],[3,3]],"lowest_bound":21,"scenarios":1},"grid_4":{"ranges":[[14,16],[39,41],[0,2],[2,4]],"lowest_bound":17,"scenarios":81}},"areas":{"top":31,"bottom":31,"matched":31,"xticks":[2077.4999999999995,2814.150000000001,0.15000000000100044],"yticks":[-2159.885714285715,3655.6380952380955,4.861904761904498],"xticks2":[2077.4999999999995,2814.150000000001,0.15000000000100044],"yticks2":[-2159.857142857143,3655.380952380952,5.11904761904816],"extreme":{"x":1.615090252707581,"y":-0.5624658271160728,"ratio":0.16731130882802925},"8":{"lost":17,"gain":13,"below_half":3,"unknown":1,"share_up_area_down":6,"share_down_area_up":1,"both_up_total_down":4,"both_up_total_up":8,"opposite_ratio_bounds":[[0.16565102742896973,0.16897648704495194],[0.5448153448012883,0.5517608332769407],[0.6883744178655941,0.7001546814766976],[0.72089597361739,0.7321879562276509],[0.7262023865654406,0.7367492523888759],[0.8569316693441874,0.8696763689602797]],"extreme_ratio":[0.16565102742896973,0.16897648704495194],"extreme_x":[1.6112394705174486,1.6189410348977133],"extreme_y":[-0.5661697267933045,-0.5587619274388412],"extreme_initial_share_max":0.3829598975086869,"scale":{"max_lower":1.4967413156838352,"min_upper":0.15576243814501983,"spread_floor":9.609128705922803,"q_min":3.0998594655117517,"outside":{"1":27,"1.1":17,"1.25":7,"1.5":4,"2":2}},"best_spread_after_omitting":{"1":7.639908128791055,"2":3.6630400994548107,"3":2.712663214593538,"5":1.6996397350862484}},"10":{"lost":17,"gain":13,"below_half":3,"unknown":1,"share_up_area_down":6,"share_down_area_up":1,"both_up_total_down":4,"both_up_total_up":8,"opposite_ratio_bounds":[[0.1652367196766488,0.16939354926665307],[0.5439516379682445,0.5526335243882358],[0.6869136164268647,0.7016390507167964],[0.7194950516692572,0.7336101187173427],[0.7248932302872573,0.7380768844890927],[0.8553510422194344,0.8712820259759864]],"extreme_ratio":[0.1652367196766488,0.16939354926665307],"extreme_x":[1.6102767749699156,1.6199037304452464],"extreme_y":[-0.5670957017126124,-0.5578359525195333],"extreme_initial_share_max":0.3831011368560812,"scale":{"max_lower":1.492246005059682,"min_upper":0.1571070633870881,"spread_floor":9.498274443479431,"q_min":3.08192706654123,"outside":{"1":27,"1.1":16,"1.25":7,"1.5":4,"2":2}},"best_spread_after_omitting":{"1":7.5601019430109115,"2":3.6343704454973387,"3":2.7002451700909664,"5":1.6928154354579596}},"12":{"lost":17,"gain":13,"below_half":3,"unknown":1,"share_up_area_down":6,"share_down_area_up":1,"both_up_total_down":4,"both_up_total_up":8,"opposite_ratio_bounds":[[0.16482271629102468,0.16981091923508893],[0.5430889208160327,0.5535072223975638],[0.6854553989338997,0.7031260737557917],[0.7180964603667426,0.7350346710446464],[0.7235861030402507,0.7394065935701263],[0.853773160013386,0.8728905007371308]],"extreme_ratio":[0.16482271629102468,0.16981091923508893],"extreme_x":[1.6093140794223824,1.6208664259927796],"extreme_y":[-0.5680216766319203,-0.5569099776002254],"extreme_initial_share_max":0.38324248042281195,"scale":{"max_lower":1.4877671029243702,"min_upper":0.1584549280069793,"spread_floor":9.389213208053965,"q_min":3.064182306595671,"outside":{"1":27,"1.1":16,"1.25":7,"1.5":4,"2":2}},"best_spread_after_omitting":{"1":7.481527348700843,"2":3.6059662257301075,"3":2.687891038675123,"5":1.6860203620217034}},"55":{"lost":15,"gain":9,"below_half":3,"unknown":7,"share_up_area_down":6,"share_down_area_up":1,"both_up_total_down":3,"both_up_total_up":7,"opposite_ratio_bounds":[[0.15599463169686656,0.17885946033732222],[0.524776697367209,0.5725386162385999],[0.6547159672530812,0.7357527050639401],[0.6885796462472639,0.7662522114619806],[0.6959648481399069,0.7685071010638318],[0.8204993205946667,0.9081685738344694]],"extreme_ratio":[0.15599463169686656,0.17885946033732222],"extreme_x":[1.588616125150421,1.641564380264741],"extreme_y":[-0.58793013739704,-0.5370015168351057],"extreme_initial_share_max":0.38630679546658986,"scale":{"max_lower":1.3952757189271057,"min_upper":0.17885946033732222,"spread_floor":7.80096124798581,"q_min":2.7930200944471935,"outside":{"1":21,"1.1":13,"1.25":5,"1.5":4,"2":2}},"best_spread_after_omitting":{"1":6.36258131406549,"2":3.054053739280969,"3":2.4369984475346516,"5":1.5467260294845755}}}}</script>
+<script>
+const el=s=>document.getElementById(s),data=JSON.parse(el('local').textContent),f=data.figure.panels,b=data.bounds
+const sel={nav:0,margin:0,occlusion:0,geo:2}
+const put=(id,s)=>el(id).textContent=s
+const blocks=(k,m=0)=>Array.from({length:68},(_,i)=>'<i class="'+(i<k?'y':i<k+m?'m':'')+'"></i>').join('')
+for(const a of Object.keys(sel))Array.from(el(a).children).forEach((bt,i)=>bt.onclick=()=>{sel[a]=i;update()})
+const fmt=v=>(100*v).toFixed(1)+'%'
+for(const k of ['A','B','C'])for(const c of ['red','orange']){
+const z=f[k][c],ok=z.matches_68.length
+el('audit').insertAdjacentHTML('beforeend','<tr'+(ok?'':' class="hot"')+'>'+['2'+k+' '+(c=='red'?'红':'橙'),z.label+'%',ok?z.matches_68[0]:'无',z.columns_to_right,z.percent_by_grid.toFixed(1)+'%'].map(x=>'<td>'+x+'</td>').join('')+'</tr>')
+}
+function update(){
+ for(const a of Object.keys(sel))Array.from(el(a).children).forEach((bt,i)=>bt.setAttribute('aria-pressed',sel[a]===i))
+ ;['first','second','third'].forEach((s,i)=>el(s).hidden=sel.nav!==i)
+ const i=sel.margin
+ const [r,o,u,v]=i<2?[b.heating,b.heating_minus_one][i].counts:[b.grid_2,b.grid_4][i-2].ranges.map((t,j)=>t[j===1?0:1])
+ const t=o-r-u-v
+ put('floor',t)
+ put('arith',o+' − '+r+' − '+u+' − '+v+' = '+t)
+ put('rule',['用原文百分比和 68 例反推唯一整数。','假设橙组加热期计数只有 39。这是敏感性检查。','按分界线位置允许 ±2 像素偏差，另加半像素刻度余量。','放宽至 ±4 像素，另加半像素刻度余量，取所有可能组合中最保守的结果。'][i])
+ put('why','两组加热浊度分类至少相差 '+(o-r)+' 个。即使全部 '+(u+v)+' 次荧光恢复都落在不同的差异样品上，仍至少剩下 '+t+' 个。')
+ el('cells').innerHTML=blocks(t)
+ const n=f.B.orange.visible_baseline,more=sel.occlusion?f.B.orange.columns_to_right-n:0
+ put('pct',fmt((n+more)/68));el('dots').innerHTML=blocks(n,more)
+ put('hint',(n+more)+' / 68，'+(more?'包含 3 个无法直接辨认的橙点。':'只按可见点折算。'))
+ const z=data.areas[[8,10,55][sel.geo]]
+ put('band','按当前读图容差估算为 '+z.extreme_ratio.map(fmt).join(' 至 ')+'。')
+ for(const [id,key] of [['loss','lost'],['gain','gain'],['na','unknown']])put(id,z[key]+' 个点')
+ put('spread','即使选择最有利的读图位置，最大的总面积比仍至少是最小值的 '+(Math.floor(100*z.scale.spread_floor)/100).toFixed(2)+' 倍。所有点共用一个系数，仍会保留这个差异。')
+ const q=[1,1.1,1.25,1.5,2][+el('scale').value]
+ put('q',q);put('outside','即使把公共系数选到最有利，31 个点里仍至少有 '+z.scale.outside[q]+' 个无法同时解释。')
+}
+el('scale').oninput=update
+update()
+</script></body></html>

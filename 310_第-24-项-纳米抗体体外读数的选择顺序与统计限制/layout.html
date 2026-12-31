@@ -1,0 +1,118 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>逐点检查会错过什么？ · 纳米抗体前期研究 24</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+.ruler{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.ruler div{background:#f1f6f5;padding:13px 16px;font-size:14px}
+b.red,.red{color:#a34928}small{color:#44616b}figure{margin:13px 0}figcaption{font-size:13px;color:#496366}
+#e2{display:block;width:100%;margin:8px auto 0}#caption{display:block;font-size:14px;min-height:25px}
+summary{color:#065b51;cursor:pointer}svg{font-family:"Microsoft YaHei",sans-serif}
+@media(max-width:630px){.ruler{grid-template-columns:1fr}.scroll{overflow:auto}.scroll svg{min-width:540px}.small,figcaption{font-size:12px}th,td{font-size:12px}}
+@media print{.ruler div{font-size:13.5px}.scroll{overflow:visible}figure{margin:10px 0}#e2{width:96%}tr{break-inside:avoid}}
+@media print{article:nth-of-type(2) :is(td,th),article:nth-of-type(3) :is(td,th){padding-top:5.7px;padding-bottom:5.7px}}</style></head><body>
+<article><header><b>纳米抗体　/　前期体外研究　24</b><span>2026.12.28　·　读数复核</span></header>
+<h1>最值得核查的一行，为什么不在最佳两行里？</h1>
+<p class="lead">一组公开的纳米抗体结合数据给出了反例。只看一个浓度时，暂时放宽 <strong>3.2 nM</strong> 的限制最有效。把两个浓度一起选，最佳组合变成 <strong>10 和 32 nM</strong>。第一次选择反而妨碍了第二次判断。</p>
+<div class="actions"><label for="mode">切换 E2 的保留方案</label><select id="mode"><option value="0">保留全部八行</option><option value="1">放宽一行</option><option value="2" selected>联合选择两行</option><option value="3">坚持首选，再放宽一行</option><option value="4">联合选择三行，示例</option><option value="5">坚持首选，再放宽两行</option></select>
+<output id="caption" aria-live="polite"></output></div>
+<figure><div class="scroll"><svg id="e2" viewBox="0 0 680 261" role="img" aria-label="原表八个位置的读数与可行曲线"></svg></div>
+<figcaption>图中每列四个圆点来自同一浓度。深色竖线标出观测范围，浅绿色显示允许向两端扩大的距离。橙色列仍显示所有原值，只在计算中解除限制。绿色方块为可行曲线在保留位置的取值。横轴按浓度次序等距排列，虚线仅作引导。</figcaption></figure>
+<h2>保留其余读数，还需向两端扩大多少？</h2>
+<p>下表按百分点计。每次可重新选择任意多个固定非负饱和成分。右栏强制保留首次选择，其余位置仍可共同优化。</p>
+<table><thead><tr><th>暂不约束</th><th>重新选择的位置（nM）</th><th>所需扩大</th><th>坚持首选时</th></tr></thead><tbody>
+<tr><td>0 行</td><td>无</td><td>11.295</td><td>11.295</td></tr>
+<tr><td>1 行</td><td>3.2</td><td>7.487</td><td>7.487</td></tr>
+<tr><td>2 行</td><td>10、32</td><td><b>3.292</b></td><td class="red">4.254</td></tr>
+<tr><td>3 行</td><td>例如 10、32、100</td><td><b>0</b></td><td class="red">1.184</td></tr>
+</tbody></table>
+<div class="note"><strong>为什么这值得注意</strong>　首次选择锁定后，即使再挑两个位置，剩余区间仍然互相冲突。联合选择有三套零偏差方案，都涉及 10 nM，都保留 3.2 nM。</div>
+<p class="small">资料取自 <a href="https://www.nature.com/articles/s41586-025-09265-8">Oosterlaken 等，Nature 2025，扩展图 1e</a> 的 DN13-DN1-d2 组。图示为读表敏感性分析。它不能判定读数错误，也不提供排除数据的依据。</p>
+<footer><span>本地研究简报　·　探索性分析</span><span>选择顺序　　01 / 04</span></footer></article>
+<article><header><b>02　/　对照</b><span>两份公开原表　·　60 个浓度位置　·　204 个响应</span></header>
+<h1>多加一个成分，能多解释多少数据？</h1>
+<p>每个位置取观测最小值到最大值。以一条饱和曲线为基准，再允许任意多条饱和曲线按固定非负权重相加，并容许非负线性背景。两者都可加任意常数。问最少放宽几行，才能同时穿过其余范围。</p>
+<table><thead><tr><th>系列</th><th>原表分组</th><th>行数</th><th>纯单条</th><th>允许混合</th><th>全保留时需扩大¹</th></tr></thead><tbody>@@rows@@</tbody></table>
+<p class="small">¹ 允许混合时的最小单侧扩大量，单位为原表百分点。行数为每组的浓度数。G 和 E 来自同一篇论文，C 来自另一篇。C1 至 C5 分别核查，五组均有纯单条曲线通过全部区间。</p>
+<h2>唯一改变最少行数的是 E2</h2>
+<p>八行中暂不约束三行，有三种组合能让其余五行全部相容。三套都不能用一条只带常数背景的饱和曲线解释。保留的末端浓度决定线性背景有没有用。</p>
+<table><thead><tr><th>共同保留 0、0.32、1、3.2 nM</th><th>纯单条</th><th>单条加线性项</th><th>两条相加</th></tr></thead><tbody>
+<tr><td>再保留 32 nM</td><td>不行</td><td><b>可行</b></td><td>可行</td></tr>
+<tr><td>再保留 100 nM</td><td>不行</td><td>不行</td><td>可行</td></tr>
+<tr><td>再保留 320 nM</td><td>不行</td><td>不行</td><td>可行</td></tr></tbody></table>
+<div class="note">当第五行是 32 nM，直接代入 <strong>2.9x + 0.9x / (x + 0.01)</strong> 即可通过。由此可见，最少行数从 4 降到 3 的改善也能由线性背景实现。单凭这个改善无法判断真实结合机制。</div>
+<h2>如何保证没有遗漏组合？</h2>
+<p>对每组穷举可能放宽的位置，利用两点单调性、三点曲率和四点加权不等式排除不可能的方案，再把具体曲线逐行代回。共核验 16 套最少放宽方案。另对 12 个非零偏差问题检查 93 套位置组合，计算上下界之差均小于十亿分之一个百分点。</p>
+<p class="small">这里的精度只关乎算术。放宽后的数值可超出通常信号区间，构造只在指定位置有效。即使要求常数背景非负，E2 的一行和两行最优选择依然不同。</p>
+<footer><span>构造与排除均使用原表分数值</span><span>模型比较　　02 / 04</span></footer></article>
+<article><header><b>03　/　实验不确定性</b><span>一次完整实验作为一个翻转单元</span></header>
+<h1>表格有冲突，三次重复能说明什么？</h1>
+<p>逐行最小值和最大值并不保证覆盖总体中心。主图两组各有三列实验汇总值。技术重复未拆分。若以完整实验为单位，只能得到八种正负号排列。</p>
+<div class="trio"><div><b>1 / 8</b><span>原先手选方向<br>各组未校正计数</span></div><div><b>5 / 8</b><span>每次重新扫描所有方向<br>两组各自的计数</span></div><div><b>5 / 8</b><span>若实验按三对对应<br>合并后的计数</span></div></div>
+<h2>为什么重算后计数变大？</h2>
+<p>每次都从所有四行组合和连续参数中寻找最严重的冲突。在下表两组数据中，三种单列变号均低于原分数，三种双列变号和整体反向均高于原分数。连同原序共五种达到门槛。</p>
+<table><thead><tr><th>实验列符号</th><th>G1</th><th>G2</th><th>合并达到原值</th></tr></thead><tbody>@@signs@@</tbody></table>
+<p class="small">表中为原表列序。分数以千分之一个百分点计，向下取整。每一组的全部 46,656 种行配对都维持同一计数。三对实验联合翻转时，全部 13,060,694,016 套对应方案也都得到 5/8。</p>
+<div class="note"><strong>检验可能相当保守。</strong> 把 G1 的均值复制成完全相同的三列，整个扫描仍然给出 5/8。原因之一是曲线整体反向后更严重地违反约束。不能由大计数认定模型成立，也不能把差异全归因于事后选方向。</div>
+<p>若额外假定两组共六次实验能独立翻转，所有配对下的计数落在 48/64 和 49/64 两种情形。原表未给出足以确认这一独立性的实验编号。E2 四列按整列翻转得到 6/16，所有允许配对相同。</p>
+<p class="small">适用前提为每次实验的真实中心各自符合形状限制，误差联合分布在相应整列翻转下不变。三列或四列时，非随机化翻转检验的最小计数比例分别为 1/8 和 1/16，都高于 5%。</p>
+<footer><span>符号计数含并列　·　未将配对数当作实验数</span><span>小样本　　03 / 04</span></footer></article>
+<article><header><b>04　/　证据上限</b><span>覆盖所有合规线性对比</span></header>
+<h1>如果可以任挑方向，证据最多有多强？</h1>
+<p>沿每一个能排除模型的线性方向，计算均值违反限制的幅度，再除以所有可能配对中最大的标准误。所有方向能达到的最大值记为 Q。它衡量在未知实验身份下，一个固定方向能保证多少标准误的偏离。</p>
+<figure>@@bars@@<figcaption>虚线为事先固定一个方向、三个独立同分布的正态对比值下的单侧 5% 参照。优化过的 Q 不适用这个显著性门槛。条长为 Q，整组移除零浓度行后重新优化。</figcaption></figure>
+<div class="note"><strong>在 G2，零浓度行影响尤其明显。</strong> 包含零点时 Q 为 2.976，去掉以后降到 2.006。表中三个零值究竟有多强的约束力，需要知道归一化方式和原始实验身份。</div>
+<h2>如何验证这是上限？</h2>
+<p>对每个方向，将每行加权后的读数从小到大排在一起，得到该方向最大的列间标准误。一组实际四点权重给出下限。再找一条合法曲线与一个三维向量，同时约束所有方向，给出上限。独立核验的上下界相差不到 0.00000005。</p>
+<p>若改用逐行标准误构造同时覆盖区间，在额外正态假设和固定零点下，主表 16 行的 95% Bonferroni 同时区间能容下单条曲线。这个较宽的范围与原始观测极差回答不同的问题。</p><h2>哪些结论已经站得住？</h2>
+<div class="ruler"><div><strong>给定原表可以确定</strong><br>最优核查位置会随允许放宽的行数改变。增加模型成分与加入背景可能给出相同的最少行数。</div><div><b class="red">仍待其他证据</b><br>哪些观测需要重查、真实中心是否偏离模型、是否存在多种结合机制，都需要更多独立信息。</div></div>
+<p class="small">G、E 来自 <a href="https://www.nature.com/articles/s41586-025-09265-8">Nature 2025 图 1c 和扩展图 1e</a>。C 来自 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10282093/#Fig1">Nature Communications 2023 图 1b</a>，测的是结合阳性细胞比例，不能直接当作分子占有率。放宽行数分析为事后探索。未新增实验，未经外部复现，不能用于疗效判断。</p>
+<nav class="web"><a href="研究结果.md">完整报告</a>　<a href="overview.csv">总表</a>　<a href="sharp.md">数学证明</a>　<a href="README.md">复算</a>　<a href="output/pdf/nanobody_uncertainty_zh.pdf">简报</a></nav>
+<footer><span>本地交付　·　未经独立外部复现</span><span>判断边界　　04 / 04</span></footer></article>
+<script>
+const info=@@info@@, el=id=>document.getElementById(id);
+function plot(){
+ const d=info[Number(el('mode').value)],y=v=>207-v*1.68;
+ let s='<text x="14" y="16" font-size="13" fill="#31555b">归一化结合读数（%）</text>';
+ for(let v=0;v<=100;v+=20)s+='<path d="M49 '+y(v)+'H661" stroke="#dfebea"/><text x="40" y="'+(y(v)+4)+'" font-size="12" text-anchor="end" fill="#537176">'+v+'</text>';
+ let path='';
+ d.points.forEach(([t,arr,f,skip],i)=>{
+  let x=79+i*79, col=skip?'#b55127':'#173842',lo=Math.min(...arr),hi=Math.max(...arr);
+  if(skip)s+='<rect x="'+(x-26)+'" width="52" y="26" height="215" fill="#faecdf"/>';
+  else{
+   s+='<path stroke="#b6dfd6" stroke-width="23" d="M'+x+' '+y(hi+d.delta)+' V'+y(lo-d.delta)+'"/>';
+   path+=(path?' L':'M')+x+' '+y(f);
+   s+='<rect x="'+(x-4.3)+'" y="'+(y(f)-4.3)+'" width="8.6" height="8.6" fill="#007061"/>';
+  }
+  s+='<path stroke="'+col+'" stroke-width="1.4" d="M'+x+' '+y(hi)+'V'+y(lo)+'"/>';
+  arr.forEach((v,j)=>s+='<circle cx="'+(x+9*(j-1.5))+'" cy="'+y(v)+'" r="3.3" fill="'+col+'"><title>'+t+' nM · '+v.toFixed(4)+'</title></circle>');
+  s+='<text x="'+x+'" y="236" text-anchor="middle" font-size="14" fill="'+col+'">'+t+'</text>';
+ });
+ el('e2').innerHTML=s+'<path d="'+path+'" stroke="#007061" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/><text x="335" y="257" text-anchor="middle" font-size="12" fill="#365761">浓度（nM）</text>';
+ el('caption').textContent=(d.omit?'暂不约束 '+d.omit+' nM':'保留全部浓度')+'　·　每端扩大约 '+d.delta.toFixed(3)+' 个百分点';
+}
+el('mode').addEventListener('change',plot);plot();
+</script></body></html>

@@ -1,0 +1,88 @@
+{
+  "dumoulin.pdf": {
+    "url": "https://orbi.uliege.be/bitstream/2268/22269/1/Dumoulin_2002.pdf",
+    "sha256": "c915b739485c50f516d67176cfb43d9f55a16f2468eaaaa4f08526db67666ad0"
+  },
+  "database.json": {
+    "url": "https://raw.githubusercontent.com/Valdes-Tresanco-MS/NbThermo/f035d6266e247fa2dec8d7fc5135ba9519206604/src/app/dashboard/data/database.json",
+    "sha256": "034ca70c553680690310b03fafc891dea3ed547483f200460a443d264bafdae8"
+  },
+  "066578503c2ffd5b7dc98535a10e66d7bca343da.bin": {
+    "url": "https://raw.githubusercontent.com/Valdes-Tresanco-MS/NbThermo/d21fd99eb23e31c23ee8f9b911a81ad3c5ec525a/main.6bbd12e93ce9efcce685.js",
+    "sha256": "e05384a48ed64a2d08f8a4b03b23660f291b64105b8d81c7b3367c687f77df56",
+    "revisions": [
+      "d21fd99eb23e31c23ee8f9b911a81ad3c5ec525a"
+    ]
+  },
+  "2fa3d290b3e5dd814f00fdd4e2ec9252beb56663.bin": {
+    "url": "https://raw.githubusercontent.com/Valdes-Tresanco-MS/NbThermo/d6c5ea6e2d4285a6710f65ed041d3a32614b7584/main.ea8cf175d5531b409a58.js",
+    "sha256": "01b7334425594543805efcf5e4a050311e8ba8cda829267b73a6d5e1f6a67afc",
+    "revisions": [
+      "d6c5ea6e2d4285a6710f65ed041d3a32614b7584"
+    ]
+  },
+  "b313e23e107fd895867d7032891812d44cb523b8.bin": {
+    "url": "https://raw.githubusercontent.com/Valdes-Tresanco-MS/NbThermo/4b5ea7fb84a0e7b0546773907ab27cb72011e1b0/main.c8f2e3ee8beed8c7b505.js",
+    "sha256": "c31c7c16efb7f178bfc8fe231f702637c86de7e76794b4f005ba7c03a925dbbb",
+    "revisions": [
+      "4b5ea7fb84a0e7b0546773907ab27cb72011e1b0",
+      "8d100a0e5880f3fbc339c8d22b86e5cee903cf36"
+    ]
+  },
+  "archive.bin": {
+    "url": "https://web.archive.org/web/20240803222238id_/https://valdes-tresanco-ms.github.io/NbThermo/main.c8f2e3ee8beed8c7b505.js",
+    "sha256": "c31c7c16efb7f178bfc8fe231f702637c86de7e76794b4f005ba7c03a925dbbb"
+  },
+  "dataset_640.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fdataset_640.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "30be533c262acea2575f385c87656dd9b4956abaea1c1a9e7817fe7e926eb059"
+  },
+  "NbThermo_database.json": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2FNbThermo_database.json/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "e13694e66b6cde9983eacbaad4cbfeeecfc9a6f9ce4790f7eb2e00b609caebab"
+  },
+  "GPR_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2FGPR_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "1f27fe6c3db3a1baeed98c0755d937703799f9ec608b665404d9ebad25d2584c"
+  },
+  "LightGBM_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2FLightGBM_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "8e4777ee74da5392144ef83c841f0a1ef9d41fed640eeb11e3099d7bfa7f54dd"
+  },
+  "RF_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2FRF_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "d326e519a655b91fe212dfa8cf2f90f30fee959a3d9f369b610d7872c227303e"
+  },
+  "SVR_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2FSVR_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "ebb9f6d0abdcaa3d3dfaf2f2faa65633d003294deade52d9c700e46817eb5114"
+  },
+  "elasticnet_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2Felasticnet_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "79b51f0c1306a6b75780645646cbd47b828df2e4f7c26e66ac2a8bc6dd8645f3"
+  },
+  "huber_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2Fhuber_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "2562cd346b9c52f27087191d981ee3c6ae919d4d416216dbf6c9bde8f833b054"
+  },
+  "ridge_pred.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fdata%2Fpredictions_exp_blosum_640_mae_no_mean%2Fridge_pred.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "c0e5ead7b5aedaf1e36250f31ab2734d17089151a1b3e0f731f2ac924cefa2f2"
+  },
+  "PMC11730357.xml": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11730357.1/PMC11730357.1.xml",
+    "sha256": "140fcea10da09c53dc957a84182ca9a851deb86d1f70f1fdcebe3eb02978bae7"
+  },
+  "PMC8523659.xml": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8523659.1/PMC8523659.1.xml",
+    "sha256": "34736fdfa357c3b4522e6c72c197a0201db25bdbb2e780e72e7f56c0e305265a"
+  },
+  "public.csv": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/datasets%2FNanoMelt_640_nanobody_apparent_melting_temperatures.csv/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "09b1dca530a8ae46e2724b2f476c0873e31441b1b8674490b41a6fae3676a2a1"
+  },
+  "multi.ipynb": {
+    "url": "https://gitlab.doc.ic.ac.uk/api/v4/projects/sormanni-lab%2Fnanomelt/repository/files/notebooks%2Fmulti_temp_dev_study.ipynb/raw?ref=dc6a141f767aa1d913eb439b49f4df3563feca25",
+    "sha256": "d8e626a40bff3dc970b21ada365edf506f4e020956de84601cb0db3225eb0c1b"
+  }
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>9 人如何改变排序结论 · APN09 研究</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f2ea;color:#142e36;font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1000px;margin:auto;padding:26px 32px}
+header,nav,.line,.choose,.digits,.links,.ticks{display:flex;align-items:center;justify-content:space-between;gap:9px}
+header{font-size:13px;color:#455e62;border-bottom:1px solid #afc0be;padding-bottom:12px}
+mark{color:#114b50;background:#ceeae1;padding:2px 11px;border-radius:5px}
+h1{font:700 clamp(25px,4vw,39px)/1.35 "SimSun",serif;letter-spacing:.4px;margin:22px 0 8px}
+p,h2{margin:0} h2{font-size:19px}
+.intro{color:#3b5357;font-size:15px;margin:8px 0 19px}
+button,input{cursor:pointer;font:inherit}
+button{background:transparent;color:#25484f;border:1px solid #b6c9c5;border-radius:8px;padding:6px 12px;font-size:14px;font-weight:600}
+button[aria-pressed=true]{background:#103e47;border-color:#103e47;color:white}
+button:hover{box-shadow:0 0 0 2px #32a09777}
+button:focus-visible,input:focus-visible{outline:3px solid #b66029;outline-offset:4px}
+nav{justify-content:start;margin-bottom:12px}
+nav button{padding:10px 18px;font-size:16px}
+article{background:white;border:1px solid #d6dfd9;border-radius:14px;padding:23px 26px}
+.small,.ticks,footer{font-size:13px;color:#52676b}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:17px}
+.controls{padding-right:26px;border-right:1px solid #d7e2de}
+.digits{align-items:baseline}
+.digits b{font:600 36px/1.3 Georgia,serif;color:#00685c}
+input{width:100%;accent-color:#00756a;height:19px;margin:9px 0 0}
+.ticks{margin-top:-4px}
+.choose{justify-content:start;flex-wrap:wrap;gap:6px;margin:14px 0}
+#reason{font-size:14px;line-height:1.65;min-height:48px}
+#result{background:#e4f4ee;padding:9px 14px;border-radius:6px;font-size:16px;font-weight:600;color:#095849}
+#result[data-kind=loss]{background:#fff0dc;color:#843b14}
+#result[data-kind=mix]{background:#e8eff7;color:#1c4766}
+#rows{margin-top:12px}
+.row{margin-top:10px}.line{font-size:14px}
+.line strong{font-size:17px}
+.track{background:#ecf0ee;border-radius:8px;overflow:hidden;height:9px}
+.fill{background:#788e9c;height:100%}.row:first-child .fill{background:#057267}
+#proof{padding-top:10px;border-top:1px solid #dae1dc;margin-top:15px;font-size:14px}
+.links{justify-content:start;flex-wrap:wrap;gap:20px}
+footer{margin:14px 2px 0}
+a{color:#145c60;text-underline-offset:4px}
+@media(max-width:720px){main{padding:15px}header{font-size:11px}.grid{display:block}.controls{padding:0 0 12px;border:0}article{padding:16px}nav button{padding:8px 9px;font-size:14px}nav{gap:6px}#reason{min-height:0}.intro{font-size:14px}h2{font-size:17px}.links{gap:10px}.digits b{font-size:31px}.line{font-size:13px}.choose button{padding:6px 9px}}
+</style>
+<main>
+<header><b>APN09　/　纳米抗体影像研究</b><mark>本地审阅 · 2026.12.24</mark></header>
+<h1>多算 9 名未手术者，结论还能成立吗？</h1>
+<p class="intro">在 41 名手术者中，先按治疗后 FDG 应答、再按基线 APN09 排序，按图示精度计算的样本 AUC 至少为 <b>0.897</b>。只用 APN09 为 0.880，只用二元 FDG 为 0.857。下图改看全体 50 人，阳性须同时完成手术并达到主要病理缓解（MPR）。</p>
+<nav aria-label="比较问题"><button id="wj">组合排序与两种对照</button><button id="xi">基线影像与组织分档</button></nav>
+<article>
+<h2 id="title"></h2>
+<p class="small" id="note"></p>
+<div class="grid">
+<section class="controls">
+<div class="digits"><label for="score" id="metric"></label><div><b id="value"></b><span class="small"> / 243</span></div></div>
+<input type="range" id="score" min="69" max="243" step="0.5" value="133" aria-describedby="note">
+<div class="ticks"><span id="low">69</span><span>每次调整半分</span><span>243</span></div>
+<div class="choose" id="cases"></div>
+<p id="reason"></p>
+</section>
+<section aria-live="polite" aria-atomic="true">
+<p id="result"></p>
+<div id="rows"></div>
+<p class="small">总分上限 621　·　排对得 1 分，并列得半分</p>
+</section>
+</div>
+<p id="proof"></p>
+</article>
+<footer>数学情景演示。预设反例经过程序核验，其他滑块位置只演示分数关系，未要求同时满足所有原文条件。9 名未手术者的病理缓解状态未知。组合依赖治疗后信息，不能用于治疗前决策。<div class="links"><a href="研究结果.md">中文报告</a><a href="README.md">复算方法</a><a href="results.json">计算结果</a><a href="https://link.springer.com/article/10.1007/s00259-025-07115-3">Zhou 等原研究 ↗</a></div></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), put=(id,s)=>el(id).textContent=s,slider=el('score')
+let w=true
+const setVal=v=>{slider.value=v;render()}
+function init(j){
+ w=j
+ el('wj').setAttribute('aria-pressed',w)
+ el('xi').setAttribute('aria-pressed',!w)
+ put('title',w?'在 FDG 应答者中，APN09 能否排得更准？':'仅用基线 APN09，能否超过组织 PD-L1 三档？')
+ put('note',w?'36 名应答者中，27 名达 MPR 者分别与 4 名手术未达者和 5 名未手术者比较。':'27 名达 MPR 者与 9 名未手术者比较。手术组原有的 378 对按图示精度固定为 332.5 分。')
+ put('metric',w?'应答组内得分 W':'新增比较得分 X')
+ slider.min=w?69:0;put('low',slider.min)
+ const values=w?[[133,'例甲'],[121,'例乙'],[121.5,'平 FDG'],[131.5,'平组织组合']]:[[58.5,'例丙'],[57.5,'例丁'],[58,'平组织三档'],[73,'均值假设下界']]
+ el('cases').replaceChildren()
+ values.forEach(([v,name])=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>setVal(v);b.dataset.v=v;el('cases').append(b)})
+ put('proof',w?'组合总分为 378 + W。W 超过 121.5 才能胜过二元 FDG，超过 131.5 才能同时胜过按组织三档细排的组合。两例的全部检查数据相同，差别在于检查值与手术病理结局如何对应。':'影像总分为 332.5 + X。若手术组只知道论文报告的 AUC 为 0.88，舍入会使分界变动。此时 X 大于 59.5 才能保证领先，小于 56 则一定落后。')
+ setVal(values[0][0])
+}
+function render(){
+ const v=Number(slider.value),total=(w?378:332.5)+v
+ put('value',v)
+ for(let b of el('cases').children)b.setAttribute('aria-pressed',v===Number(b.dataset.v))
+ const msg=w?v>131.5?'组合高于两种对照':v===131.5?'与组织组合持平，高于 FDG':v>121.5?'高于 FDG，低于组织组合':v===121.5?'与 FDG 持平，低于组织组合':'组合低于两种对照':v>58?'基线影像高于组织三档':v===58?'两者持平':'基线影像低于组织三档'
+ put('result',msg)
+ el('result').dataset.kind=w?(v>131.5?'win':v<121.5?'loss':'mix'):(v>58?'win':v<58?'loss':'mix')
+ const details=w?{133:'例甲中，两组接近同分的读数各有 3 名达 MPR 者排在 2 名未手术者前面。',121:'例乙中，两组顺序都相反，少得 12 分。检查值保留两位小数时，连结局交叉表也看不出区别。'}:{58.5:'例丙和例丁的分组均值、方差和中位数都一样。例丙的影像总分高出半分。',57.5:'例丁与例丙只有一对比较反向，影像总分低于组织半分。',73:'仅当 3.4 与 2.4 为各组舍入均值且符合报告中的读图条件时，X 才有这一保证。这里仍按固定手术组 332.5 分演示。'}
+ put('reason',details[v]||'拖动滑块查看结论如何变化，或选择预设例子。分数是比较结果，不是患者人数。')
+ const rows=w?[['FDG 后按 APN09',total],['FDG 后按组织三档',509.5],['仅用二元 FDG',499.5]]:[['基线 APN09',total],['组织 PD-L1 三档',390.5]]
+ el('rows').replaceChildren()
+ for(let [label,s] of rows){let r=document.createElement('div');r.className='row';r.innerHTML='<div class="line"><span>'+label+'</span><strong>'+s+' 分</strong></div><div class="track"><div class="fill" style="width:'+s/621*100+'%"></div></div>';el('rows').append(r)}
+}
+slider.oninput=render;el('wj').onclick=()=>init(true);el('xi').onclick=()=>init(false);init(true)
+</script>
+</html>

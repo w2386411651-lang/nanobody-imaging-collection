@@ -1,0 +1,7 @@
+slot,source_row_by_name,db_tm,paper_tm,db_kd,paper_kd,paper_cd_percent,csv_line,route,published_tm,scenario_tm
+A,1,62,62.0,11,11.0,90.0,23,other_method,67.01,67.01
+B,4,78,68.0,0.7,3.0,30.0,30,other_method,77.72,77.72
+C,5,62,76.0,0.3,0.45,77.0,227,single,62.0,76.0
+D,3,68,62.0,3,0.3,20.0,228,single,68.0,62.0
+E,2,76,78.0,0.45,0.7,91.0,229,two_source_mean,77.85,78.85
+F,6,60,60.0,2.5,2.5,80.0,230,single,60.0,60.0

@@ -1,0 +1,4 @@
+rule,raw_lo_sum,raw_hi_sum,adj_lo_sum,adj_hi_sum,min_change,max_change
+any,138,304,124,218,-20,8.88888888889
+inside_other_pair,138,138,124,124,-1.55555555556,-1.55555555556
+inside_observed_G,148,192,124,154,-7.55555555556,0.666666666667

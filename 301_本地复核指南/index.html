@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>纳米抗体前期研究 33　|　半高点和重复编号</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+h1{letter-spacing:.01em} .fig{margin:11px auto 6px}.actions{padding:10px 16px}nav a{display:inline-block;margin:7px 12px 0 0}button,select{font:inherit;font-size:14px;cursor:pointer;padding:6px 9px;border:1px solid #8eafac;border-radius:3px;background:white;color:#184745;margin:3px 2px}button:hover,button.active{background:#124444;color:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid section{padding:10px 14px;background:#f0f6f5}.grid p{font-size:14px}
+td select{margin:0;padding:0 3px;font:13px/1.3 Arial}td.changed{color:#963c1e;background:#fff0e6;font-weight:700}
+#topline{font-size:16px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-top:13px}
+#score{font-size:24px;color:#046358}#cells th,#cells td{padding:4px 6px}
+.s1{color:#03695f}.s2{color:#96461b}.s3{color:#385899}
+.stats{display:flex;gap:24px;align-items:center;justify-content:space-between}.stats b{font-size:20px}
+@media print{body{font-size:15.5px}#score{font-size:21px}h1{font-size:29px}.fig{max-height:236px} .grid p{font-size:14px}#cells td,#cells th{padding:5px 8px}th,td{padding:7px 9px}}
+@media(max-width:550px){#cells th,#cells td{font-size:11px;padding:5px 2px}#cells td select{font-size:11px;padding:0}.grid{grid-template-columns:auto;gap:8px}.stats{gap:7px}.stats b{font-size:16px}#topline{display:block}.small,td,th{font-size:12px}th,td{padding:6px 3px}#score{font-size:20px}.actions{padding:9px}}
+</style></head>
+<body>
+<article><header><b>纳米抗体　/　前期体外研究　33</b><span>2026.12.28　　方法简报</span></header>
+<h1>只留下均值和标准差，半高点还能复算吗？</h1>
+<p class="lead">如果所有重复共用一条曲线，知道每行的均值、样本标准差和重复数就足够。若每次实验的响应幅度不同，跨浓度的配对信息也会影响最优半高点。</p>
+<div class="note"><strong>同一张表，三种信息条件。</strong>一组双纳米抗体传感器读数按原列拟合，半高点为 22.04 µM。只丢失重复编号，配对不同可得到 10.34 至 28.80 µM 的极值。连各行的单项读数也丢失，范围还会更宽。</div>
+<h2>知道得越少，能排除的半高点越少</h2>
+<svg id="range" class="fig" viewBox="0 0 680 228" role="img" aria-label="两种 Hill 指数下，保留原始列、仅保留每行读数和仅保留均值方差时半高点的可能范围"></svg>
+<p class="small">横轴为最优半高点 K，单位 µM。圆点代表原列结果。蓝线连接有限个排列的两个极值，中间未必都能达到。绿线上的每一点都有相同均值和标准差的相容实数表。这些范围没有统计置信水平。</p>
+<h2>改变指数，结论也会改变</h2>
+<table><thead><tr><th>保留的信息</th><th>指数 h = 1</th><th>指数 h = 2</th></tr></thead><tbody>
+<tr><td>原表列号</td><td>22.039</td><td>24.217</td></tr>
+<tr><td>每行数值，列号未知</td><td>10.337–28.803</td><td>20.196–26.418</td></tr>
+<tr><td>均值、样本标准差和重复数</td><td><b>9.522–29.751</b></td><td><b>19.925–26.639</b></td></tr>
+</tbody></table>
+<p>两种指数下，整体最优点都落在测量范围内，拟合幅度均为正。第一种指数下的排列极值相差约 2.79 倍。指数改为 2 后，降到约 1.31 倍。</p>
+<p class="small">资料来自<a href="https://www.nature.com/articles/s41467-022-28507-1">双纳米抗体传感器论文图 4g</a> 的第二个数据块 X8。本次按统一模型重新分析，此例由 9 组外部数据的初筛结果选出。不能据此认定原论文配对错误，也不能外推至所有纳米抗体。</p>
+<nav class="web"><a href="#try">查看配对</a><a href="#save">保留拟合信息</a><a href="#results">全部比较</a><a href="研究结果.md">完整报告</a><a href="output/pdf/nanobody_summaries_zh.pdf">四页简报</a></nav>
+<footer><span>公开体外读数再分析　·　新工作簿的事后示例</span><b>01 / 04</b></footer></article>
+<article id="try"><header><b>01　/　原表逐行核验</b><span>Figure 4g　　B25:E30</span></header>
+<h1>交换一行的两个读数，均值和标准差不动</h1>
+<p>只把第 25 行的 13 与 −18 调换，指数取 1，分列幅度模型的最优半高点从 22.039 变为 26.380 µM。所有列共用幅度时，两张表都得到 23.155 µM。</p>
+<div class="actions"><label>指数 h <select id="exponent"><option>1</option><option>2</option></select></label>
+<button data-choice="file">原列</button><button data-choice="swap">交换第 25 行</button><button data-choice="min">最小值</button><button data-choice="max">最大值</button>
+<p class="small">也可逐行选列序。123 代表原来的 C、D、E 列，213 交换前两列。固定第一行只去除整体改名。</p></div>
+<div id="topline"><b id="position"></b><output id="score" aria-live="polite"></output></div>
+<svg class="fig" id="fit" viewBox="0 0 680 236" role="img" aria-label="三列原始响应的散点、共享半高点的三条拟合线和共同幅度对照"></svg>
+<p class="small" id="fitnote"></p>
+<table id="cells"><thead><tr><th>行</th><th>µM</th><th class="web">列序</th><th>第一列</th><th>第二列</th><th>第三列</th><th>均值</th><th>SD</th></tr></thead><tbody id="rows"></tbody></table>
+<p class="small">按原响应方向显示。横轴从原表 log₁₀ M 换算为 µM，拟合使用换算后的未展示位数。第 31 行标为对照，未作为正浓度纳入。图中每行的 SD 使用样本标准差。</p>
+<div class="note"><strong>如何读图。</strong>不同颜色标出三列，竖虚线标出共同的半高点。每条曲线达到自身响应幅度的一半时，横轴值相同。重排只模拟丢失重复身份可能带来的影响。</div>
+<footer><span>所有计算均在本地完成　·　离线版可切换 7,776 种标号排列</span><b>02 / 04</b></footer></article><article id="save"><header><b>02　/　可复算的附加摘要</b><span>等权最小二乘　　固定指数</span></header>
+<h1>六个浓度，再留五个数就够了</h1>
+<p>如果读数需要汇总后再交给分析者，可以在重复编号仍然完整时，先保存一份附加摘要。它记录各行怎样共同变化。分析者之后可以换任意正半高点，重新计算这个模型的最小残差平方和。</p>
+<div class="note"><strong>有 n 个浓度时，额外保存 n−1 个数。</strong>在至少三次重复、每行有非零方差、要求连续编码且精确恢复整条误差曲线时，通常不能再减少。若只有原来的均值和标准差，无法事后补出这几个数。</div>
+<svg class="fig" id="compression" viewBox="0 0 680 191" role="img" aria-label="六行时从 15 个不同的行间内积降至五个数，十一行时从 55 降至十个数"></svg>
+<p class="small">只比较额外实数的数量。横轴、均值、样本方差、重复数和指数另存。精确分数的字节长度可以很长，未据此承诺文件更小。</p>
+<h2>如何验证每个半高点都能恢复</h2>
+<p>对给定的半高点和指数，先算出最优基线及各列幅度。残差中依赖配对的部分，可以化成一个次数至多为 n−2 的多项式除以已知分母。将各个系数除以已知的正数，就得到 n−1 个附加数。</p>
+<div class="trio"><div><b>72</b><span>组公开表格数据</span></div><div><b>144</b><span>条曲线逐项核对系数</span></div><div><b>1,202</b><span>个横轴点直接复算</span></div></div>
+<p>上述核验全部使用精确分数。每个附加数的误差若最多为 ε，则任一半高点的残差平方和误差最多为 (n−1)ε。若最小值附近很平坦，半高点仍可能有较大变动。</p>
+<h2>什么时候应保留完整配对</h2>
+<p>允许指数在连续区间变化、需要每列的幅度、要更换误差模型或核对异常值时，应保留完整原始读数和实验编号。单份固定指数摘要无法完成这些任务。</p>
+<nav class="web"><a href="compact.py">摘要工具</a><a href="profile.md">完整证明</a><a href="example.json">输入示例</a><a href="compressed.json">输出示例</a><a href="README.md">使用说明</a></nav>
+<footer><span>附加摘要供复算使用　·　保留原始记录仍有必要</span><b>03 / 04</b></footer></article>
+<article id="results"><header><b>03　/　整个样本中的判断</b><span>既有 63 组　　新来源 9 组</span></header>
+<h1>多数候选比较仍能从汇总数据判定</h1>
+<p>在相邻的两个测量浓度之间取几何中点，再除以和乘以 √2，得到两个相差两倍的候选半高点。对每张相容表都用同一张表比较两个候选，检验平方残差更小的一方能否改变。</p>
+<div class="note"><strong>1,058 对中有 1,022 对优劣确定，36 对可以翻转。</strong>对这 36 对，分别找到了两张具有相同均值和标准差、却支持相反判断的表。只有 15 对同时证实所有相容表的拟合幅度均为正。</div>
+<table><tr><th>来源与指数</th><th>比较数</th><th>可判定</th><th>可翻转</th><th>保证正幅度的翻转</th></tr>
+<tr><td>既有资料，h = 1</td><td>472</td><td>458</td><td>14</td><td>6</td></tr>
+<tr><td>既有资料，h = 2</td><td>472</td><td>454</td><td>18</td><td>5</td></tr>
+<tr><td>新来源，h = 1</td><td>57</td><td>54</td><td>3</td><td>3</td></tr>
+<tr><td>新来源，h = 2</td><td>57</td><td>56</td><td>1</td><td>1</td></tr></table>
+<p class="small">新来源中，原列与共同幅度实际选中的候选在 114 次比较中全部相同。表内的 4 个翻转表示存在其他与汇总相容的表。已知列身份时应按原始实验设计分析。</p>
+<h2>单行交换的影响也可以很小</h2>
+<div class="grid"><section><b>既有受体资料 R4D1</b><p>交换第 12 行后，K 从 19.146 到 19.782 pM，约增加 <strong>3.32%</strong>。原表有重复编号。</p></section><section><b>新来源中的 X9</b><p>交换第 8 行后，K 从 8.5148 到 8.5115 µM，约减少 <strong>0.039%</strong>。实际意义仍不明确。</p></section></div>
+<h2>这份证据支持什么</h2>
+<p>结果说明在指定模型里，保存哪些数据才能复核半高点。检验使用公开原表，含对照、重复矩阵和多个指数，不能按独立样本推断发生率。读数范围和原实验配对规则还可能进一步收紧上述界限。</p>
+<p class="small">主要来源为<a href="https://www.nature.com/articles/s41467-022-28507-1">双纳米抗体传感器研究</a>与<a href="https://www.nature.com/articles/s41467-026-80055-0">多特异性纳米抗体研究</a>的既有体外读数。没有新增实验或同行评议。本项不评价分子疗效，未认定方法首创。</p>
+<nav class="web"><a href="comparisons.csv">全部比较</a><a href="method.md">核验细节</a><a href="sources.md">全部来源</a><a href="研究结果.md">完整报告</a><a href="README.md">复算指南</a></nav>
+<footer><span>本地研究稿　·　仅供审阅</span><b>04 / 04</b></footer></article><script>
+const el=id=>document.getElementById(id), ink='#153b45',green='#007865',blue='#3a688c',rust='#ad522d';
+const txt=(x,y,s,c=ink,pos='middle',font=14)=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-family="Microsoft YaHei, sans-serif" font-size="'+font+'" text-anchor="'+pos+'">'+s+'</text>';
+const line=(x,y,X,Y,c='#c3d4d4',w=1,d='')=>'<line stroke-width="'+w+'" stroke="'+c+'" stroke-dasharray="'+d+'" x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'"/>';
+const dot=(x,y,c,r=4)=>'<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'" stroke="white" stroke-width="1"/>';
+function overview(){
+ let out='',x=k=>146+491*(k-8)/23;
+ for(let i of [10,15,20,25,30])out+=line(x(i),22,x(i),195)+txt(x(i),216,i);
+ out+=txt(662,217,'µM',ink,'end');
+ for(let [y,h,k,a,b,c,d]of [[0,1,22.0393,10.3375,28.8032,9.5219,29.7511],[99,2,24.2172,20.1964,26.4177,19.9249,26.6392]]){
+  out+=txt(6,31+y,'h = '+h,ink,'start',17)+txt(132,y+31,'原列',rust,'end')+txt(132,y+59,'行内数值',blue,'end')+txt(132,y+87,'均值与 SD',green,'end');
+  out+=dot(x(k),y+26,rust,6)+txt(x(k)+12,y+31,k.toFixed(2),rust,'start');
+  for(let [l,r,o,color]of [[a,b,54,blue],[c,d,82,green]]){
+   out+=line(x(l),y+o,x(r),y+o,color,6,color==blue?'3 3':'')+dot(x(l),y+o,color,5)+dot(x(r),y+o,color,5)+txt(x(l)-9,y+o+5,l.toFixed(2),color,'end')+txt(x(r)+9,y+o+5,r.toFixed(2),color,'start');
+  }
+ }el('range').innerHTML=out;
+ let svg=txt(130,23,'所有不同的行间内积',blue,'start')+txt(426,23,'固定指数的附加摘要',green,'start');
+ for(let [y,n]of [[54,6],[133,11]]){
+  const m=n*(n-1)/2;
+  svg+=txt(8,y+21,n+' 个浓度',ink,'start',16)+txt(320,y+21,m+' 个',blue,'end',18)+txt(371,y+21,'→',ink,'middle',21)+txt(642,y+21,(n-1)+' 个',green,'end',18);
+  for(let i=0;i<m;i++)svg+=dot(133+11*(i%11),y+(m<20?10:0)+9*Math.floor(i/11),blue,4.4);
+  for(let i=0;i<n-1;i++)svg+=dot(430+i*12,y+15,green,5.3);
+ }el('compression').innerHTML=svg;
+}
+const X=[6.3095734448019,8.9125093813375,17.782794100389,25.118864315096,50.118723362727,100],Y=[[104,104,60],[82,46,131],[99,35,77],[25,41,45],[-8,40,-17],[13,-18,5]],modes=['123','132','213','231','312','321'],orders={"1":[["123","312","132","321","213","213"],["123","312","213","213","312","231"]],"2":[["123","312","132","321","213","312"],["123","312","132","123","312","231"]]};
+const sum=a=>a.reduce((v,w)=>v+w,0),mu=Y.map(row=>sum(row)/3),avg=sum(mu)/6;
+function solve(h,ord){
+ let y=Y.map((a,i)=>[...ord[i]].map(v=>a[+v-1]));
+ function fit(k,full){
+  let g=X.map(x=>1/(1+(k/x)**h)),u=sum(g)/6,c=g.map(v=>v-u),ss=sum(g.map(t=>t*t));
+  let a=sum(c.map((v,i)=>v*mu[i]))/sum(c.map(v=>v*v)),b=avg-a*u;
+  let A=[0,1,2].map(j=>a+sum(g.map((v,i)=>v*(y[i][j]-mu[i])))/ss);
+  let deriv=0;
+  for(let i=0;i<6;i++)for(let j=0;j<3;j++)deriv+=(y[i][j]-b-g[i]*A[j])*A[j]*g[i]*(g[i]-1);
+  return full?{k,b,A,y,h}:deriv;
+ }
+ let l=6,r=100;
+ for(let i=0;i<44;i++){let k=(l+r)/2;if(fit(k,false)>0)l=k;else r=k}
+ return fit((l+r)/2,true);
+}
+let mode='swap',ord=Array(6).fill('123');
+function apply(name){
+ mode=name;let h=+el('exponent').value;
+ if(mode=='min'||mode=='max')ord=orders[h][+(mode=='max')].slice();
+ else if(mode!='custom'){ord=Array(6).fill('123');if(mode=='swap')ord[5]='213'}
+ render()
+}
+function render(){
+ let h=+el('exponent').value,z=solve(h,ord);
+ el('score').textContent='K = '+z.k.toFixed(4)+' µM';
+ el('position').textContent=({file:'原表列序',swap:'只交换 C25 和 D25',min:'最小值对应的排列',max:'最大值对应的排列',custom:'自选配对'})[mode]+'　·　h = '+h;
+ document.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.choice==mode));
+ let table='';
+ for(let i=0;i<6;i++){
+  let sd=Math.sqrt(sum(Y[i].map(v=>(v-mu[i])**2))/2);
+  table+='<tr><td>'+(30-i)+'</td><td>'+X[i].toFixed(3)+'</td><td class="web">'+(i?'<select aria-label="第'+(30-i)+'行列序" data-row="'+i+'">'+modes.map(a=>'<option '+(a==ord[i]?'selected':'')+'>'+a+'</option>').join('')+'</select>':'123')+'</td>'+z.y[i].map((v,j)=>'<td class="'+(v!=Y[i][j]?'changed':'')+'">'+v+'</td>').join('')+'<td>'+mu[i].toFixed(2)+'</td><td>'+sd.toFixed(2)+'</td></tr>';
+ }el('rows').innerHTML=table;
+ el('rows').querySelectorAll('select').forEach(s=>s.onchange=()=>{ord[+s.dataset.row]=s.value;apply('custom')});
+ let Xp=x=>58+585*Math.log(x/X[0])/Math.log(100/X[0]),Yp=y=>20+(145-y)*174/200;
+ let svg='';
+ for(let v of [-40,0,40,80,120])svg+=line(58,Yp(v),644,Yp(v))+txt(47,Yp(v)+5,v,ink,'end');
+ for(let v of [6.31,10,20,40,60,100])svg+=txt(Xp(v),216,v,ink,'middle');
+ svg+=txt(678,216,'µM',ink,'end',13)+line(Xp(z.k),11,Xp(z.k),194,'#2a4d52',1.6,'5 4')+txt(Xp(z.k)+6,17,'K',ink,'start');
+ for(let j=0;j<3;j++){
+  let color=[green,rust,'#5566ae'][j],v=[];
+  for(let t=0;t<=120;t++){let x=X[0]*(100/X[0])**(t/120);v.push(Xp(x)+','+Yp(z.b+z.A[j]/(1+(z.k/x)**h)))}
+  svg+='<polyline fill="none" stroke-width="2.1" stroke="'+color+'" points="'+v.join(' ')+'"/>';
+  X.forEach((x,i)=>svg+=dot(Xp(x),Yp(z.y[i][j]),color,4.6));
+ }
+ el('fit').innerHTML=svg;
+ el('fitnote').innerHTML='<b class="s1">● 第一列</b>　<b class="s2">● 第二列</b>　<b class="s3">● 第三列</b>　　横轴为对数刻度，纵轴为原表响应。共同幅度对照 K = '+(h==1?'23.1552':'24.2610')+' µM。';
+}
+el('exponent').onchange=()=>apply(mode);document.querySelectorAll('button').forEach(b=>b.onclick=()=>apply(b.dataset.choice));
+overview();apply('swap');
+</script></body></html>

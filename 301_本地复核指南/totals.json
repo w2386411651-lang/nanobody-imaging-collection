@@ -1,0 +1,63 @@
+{
+ "1": {
+  "n": 472,
+  "both": 14,
+  "positive": 452,
+  "both_positive": 6,
+  "groups": {
+   "Kc3": 2,
+   "P2_11": 5,
+   "P3_11": 5,
+   "P3D3": 2
+  },
+  "flips": [
+   "P2_11 1 0",
+   "P2_11 1 4",
+   "P3_11 1 0",
+   "P3_11 1 4"
+  ]
+ },
+ "2": {
+  "n": 472,
+  "both": 18,
+  "positive": 448,
+  "both_positive": 5,
+  "groups": {
+   "Kc3": 3,
+   "U1": 1,
+   "U2": 1,
+   "U3": 1,
+   "P2_11": 4,
+   "P3_7": 1,
+   "P3_11": 4,
+   "P3D3": 3
+  },
+  "flips": [
+   "U0 2 3",
+   "U3 2 3",
+   "P2_11 2 4",
+   "P3_11 2 4"
+  ]
+ },
+ "external_1": {
+  "n": 57,
+  "both": 3,
+  "positive": 57,
+  "both_positive": 3,
+  "groups": {
+   "X7": 1,
+   "X8": 2
+  },
+  "flips": []
+ },
+ "external_2": {
+  "n": 57,
+  "both": 1,
+  "positive": 57,
+  "both_positive": 1,
+  "groups": {
+   "X8": 1
+  },
+  "flips": []
+ }
+}

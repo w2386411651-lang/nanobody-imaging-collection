@@ -1,0 +1,259 @@
+{
+  "status": "PASS",
+  "scores": {
+    "G1": {
+      "checked": 4376,
+      "mismatches": 0,
+      "examples": [],
+      "plus": 4955,
+      "minus": 41462,
+      "min_by_sign": [
+        583,
+        12866
+      ],
+      "max_by_sign": [
+        4402,
+        14578
+      ]
+    },
+    "G2": {
+      "checked": 4376,
+      "mismatches": 0,
+      "examples": [],
+      "plus": 6177,
+      "minus": 32972,
+      "min_by_sign": [
+        480,
+        10372
+      ],
+      "max_by_sign": [
+        5674,
+        12089
+      ]
+    }
+  },
+  "law": {
+    "cut": 11132,
+    "paired_mask": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      true,
+      true,
+      true
+    ],
+    "paired_histogram": {
+      "5": 13060694016
+    },
+    "independent_histogram": {
+      "48": 5308416,
+      "49": 2171473920
+    },
+    "bad_paths": [
+      {
+        "strict_limit": 760,
+        "bad_paths": 4,
+        "shared_entries": {
+          "1": 0,
+          "2": 2,
+          "4": 1,
+          "5": 0,
+          "7": 1
+        },
+        "bad_score_counts": {
+          "583": 4
+        },
+        "worst": 583,
+        "bad_alignments": 256
+      },
+      {
+        "strict_limit": 10549,
+        "bad_paths": 324,
+        "shared_entries": {
+          "4": 0
+        },
+        "bad_score_counts": {
+          "10372": 36,
+          "10389": 72,
+          "10422": 36,
+          "10439": 72,
+          "10497": 36,
+          "10513": 36,
+          "10514": 36
+        },
+        "worst": 10514,
+        "bad_alignments": 20736
+      }
+    ],
+    "always_by_class": 40,
+    "impossible_by_class": 15,
+    "variable_by_class": 9,
+    "marginal_counts": [
+      {
+        "5": 46656
+      },
+      {
+        "5": 46656
+      }
+    ],
+    "extrema": [
+      [
+        [
+          4955,
+          4955
+        ],
+        [
+          41462,
+          41462
+        ],
+        [
+          583,
+          4402
+        ],
+        [
+          950,
+          4402
+        ],
+        [
+          1623,
+          4402
+        ],
+        [
+          12866,
+          14578
+        ],
+        [
+          12866,
+          14578
+        ],
+        [
+          12866,
+          14578
+        ]
+      ],
+      [
+        [
+          6177,
+          6177
+        ],
+        [
+          32972,
+          32972
+        ],
+        [
+          480,
+          5674
+        ],
+        [
+          2578,
+          5654
+        ],
+        [
+          1676,
+          5654
+        ],
+        [
+          10372,
+          12016
+        ],
+        [
+          10745,
+          12089
+        ],
+        [
+          10372,
+          12016
+        ]
+      ]
+    ],
+    "automatic": 47,
+    "impossible": 15,
+    "unresolved": [
+      [
+        2
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "reduced": [
+      2,
+      8
+    ]
+  },
+  "witnesses": {
+    "original_independent": 49,
+    "examples": {
+      "48": {
+        "choices": [
+          [
+            4,
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ]
+        ],
+        "selections": [
+          [
+            514,
+            822,
+            1943
+          ],
+          [
+            2,
+            1092,
+            2185
+          ]
+        ],
+        "total": 48
+      },
+      "49": {
+        "choices": [
+          [
+            4,
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "selections": [
+          [
+            514,
+            822,
+            1943
+          ],
+          [
+            27,
+            1066,
+            2186
+          ]
+        ],
+        "total": 49
+      }
+    }
+  },
+  "rejected_variants": 8
+}

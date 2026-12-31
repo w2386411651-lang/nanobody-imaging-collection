@@ -1,0 +1,5 @@
+panel,nonnegative,indiv_all,indiv_adj,min_all,min_adj,max_all,max_adj,max_fail_all,max_fail_adj,min_witness_times_1e8
+DC,0,170,6,175,7,190,19,15,12,-17088774
+DC,1,171,6,176,7,190,19,14,12,11160412
+DE,0,167,9,175,11,190,19,15,8,29621466
+DE,1,167,9,175,11,190,19,15,8,29621466

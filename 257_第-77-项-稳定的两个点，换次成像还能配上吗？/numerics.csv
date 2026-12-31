@@ -1,0 +1,3 @@
+method,scale,points,multi,pairs,rivals,inequalities,width_nm,max_residual_nm
+GA,10000000,10059,151,1163,10970,97064,5.64881e-13,1.42109e-14
+G5M,10000000,13007,456,2561,31074,269080,5.61329e-13,1.77636e-14

@@ -1,0 +1,98 @@
+{
+  "A": {
+    "n": 7,
+    "concordant": 5,
+    "opposed": 16,
+    "tied": 0,
+    "up": {
+      "centers": 1.469693845669907,
+      "one_pm": 1.3899779980098448,
+      "rounding": 1.4643355513560319,
+      "pm_and_rounding": 1.384873422423604,
+      "two_pm_and_rounding": 1.3054598240132387,
+      "best_single_omission": 1.184313050927584,
+      "best_omission_pm_rounding": 1.112097174086236
+    },
+    "down": {
+      "centers": 1.1692256444309357,
+      "one_pm": 1.0819372603317245,
+      "rounding": 1.1660280661734095,
+      "pm_and_rounding": 1.078991600477174,
+      "two_pm_and_rounding": 1.0,
+      "best_single_omission": 1.0629534937475533,
+      "best_omission_pm_rounding": 1.0062112398448106
+    }
+  },
+  "B": {
+    "n": 3,
+    "concordant": 0,
+    "opposed": 2,
+    "tied": 1,
+    "up": {
+      "centers": 1.130042169639841,
+      "one_pm": 1.0513149660756937,
+      "rounding": 1.1276802576377944,
+      "pm_and_rounding": 1.0491217542031201,
+      "two_pm_and_rounding": 1.0,
+      "best_single_omission": 1.0189052649443409,
+      "best_omission_pm_rounding": 1.0
+    },
+    "down": {
+      "centers": 1.0189052649443409,
+      "one_pm": 1.0,
+      "rounding": 1.0,
+      "pm_and_rounding": 1.0,
+      "two_pm_and_rounding": 1.0,
+      "best_single_omission": 1.0,
+      "best_omission_pm_rounding": 1.0
+    }
+  },
+  "A_source_a": {
+    "n": 4,
+    "concordant": 1,
+    "opposed": 5,
+    "tied": 0,
+    "up": {
+      "centers": 1.469693845669907,
+      "one_pm": 1.3899779980098448,
+      "rounding": 1.4643355513560319,
+      "pm_and_rounding": 1.384873422423604,
+      "two_pm_and_rounding": 1.3054598240132387,
+      "best_single_omission": 1.184313050927584,
+      "best_omission_pm_rounding": 1.112097174086236
+    },
+    "down": {
+      "centers": 1.0629534937475533,
+      "one_pm": 1.0093314619093174,
+      "rounding": 1.0597062547132188,
+      "pm_and_rounding": 1.0062112398448106,
+      "two_pm_and_rounding": 1.0,
+      "best_single_omission": 1.0,
+      "best_omission_pm_rounding": 1.0
+    }
+  },
+  "A_source_b": {
+    "n": 3,
+    "concordant": 0,
+    "opposed": 3,
+    "tied": 0,
+    "up": {
+      "centers": 1.1278971135410256,
+      "one_pm": 1.0346923384727065,
+      "rounding": 1.1247151760020568,
+      "pm_and_rounding": 1.031753909143192,
+      "two_pm_and_rounding": 1.0,
+      "best_single_omission": 1.0596721322809999,
+      "best_omission_pm_rounding": 1.0
+    },
+    "down": {
+      "centers": 1.0,
+      "one_pm": 1.0,
+      "rounding": 1.0,
+      "pm_and_rounding": 1.0,
+      "two_pm_and_rounding": 1.0,
+      "best_single_omission": 1.0,
+      "best_omission_pm_rounding": 1.0
+    }
+  }
+}

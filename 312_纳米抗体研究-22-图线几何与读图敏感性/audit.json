@@ -1,0 +1,1488 @@
+{
+  "intervals": 44,
+  "panels": 22,
+  "max_width_exact": "5/8192",
+  "width_cap_exact": "1/1000",
+  "max_support": 5,
+  "max_cover": 5,
+  "controls": {
+    "missed_rectangles": 44,
+    "invalid_support": 44,
+    "deleted_cut_rejected": 66,
+    "deleted_cut_redundant": 0
+  },
+  "extra": {
+    "FcRn_A": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "FcRn_B": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "S10_B_Tb": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "S10_B_d2": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "S10_C_Tb": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "S10_C_d2": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "BLI_1": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "BLI_6": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "BLI_7": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "BLI_13": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "fit",
+      "seeded": "fit"
+    },
+    "SPR_1": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "fit"
+    },
+    "SPR_5": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "fit"
+    },
+    "SPR_6": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "SPR_7": {
+      "deletions": {
+        "unit": 4,
+        "hill": 4
+      },
+      "even": "excluded",
+      "seeded": "fit"
+    },
+    "SPR_13": {
+      "deletions": {
+        "unit": 4,
+        "hill": 4
+      },
+      "even": "excluded",
+      "seeded": "fit"
+    },
+    "ben_A": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "ben_B": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "ben_C": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "c1r_A": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "c1r_B": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    },
+    "met_human": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "fit",
+      "seeded": "fit"
+    },
+    "met_LS1": {
+      "deletions": {
+        "unit": 4,
+        "hill": 5
+      },
+      "even": "excluded",
+      "seeded": "excluded"
+    }
+  },
+  "rows": [
+    {
+      "panel": "FcRn_A",
+      "mode": "unit",
+      "n": 304,
+      "lo": "0.2508544921875",
+      "hi": "0.25146484375",
+      "width_exact": "5/8192",
+      "width_approx": "0.0006103515625",
+      "upper_slack_bound_approx": "0.00002070138644",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        2,
+        68,
+        212,
+        293
+      ],
+      "n_cover": 4,
+      "cover": [
+        2,
+        68,
+        212,
+        293
+      ]
+    },
+    {
+      "panel": "FcRn_A",
+      "mode": "hill",
+      "n": 304,
+      "lo": "0.24169921875",
+      "hi": "0.2423095703125",
+      "width_exact": "5/8192",
+      "width_approx": "0.0006103515625",
+      "upper_slack_bound_approx": "0.0004246915682",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        66,
+        156,
+        257,
+        293
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        66,
+        156,
+        257,
+        293
+      ]
+    },
+    {
+      "panel": "FcRn_B",
+      "mode": "unit",
+      "n": 296,
+      "lo": "0.313720703125",
+      "hi": "0.3143310546875",
+      "width_exact": "5/8192",
+      "width_approx": "0.0006103515625",
+      "upper_slack_bound_approx": "0.0004799125255",
+      "proof": "cuts",
+      "traces": [
+        "ULUL"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        126,
+        254,
+        276
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        126,
+        254,
+        276
+      ]
+    },
+    {
+      "panel": "FcRn_B",
+      "mode": "hill",
+      "n": 296,
+      "lo": "0.308837890625",
+      "hi": "0.3094482421875",
+      "width_exact": "5/8192",
+      "width_approx": "0.0006103515625",
+      "upper_slack_bound_approx": "0.0003421213785",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        1,
+        28,
+        126,
+        254,
+        276
+      ],
+      "n_cover": 5,
+      "cover": [
+        1,
+        28,
+        126,
+        254,
+        276
+      ]
+    },
+    {
+      "panel": "S10_B_Tb",
+      "mode": "unit",
+      "n": 301,
+      "lo": "0.030761718749999997",
+      "hi": "0.031103515624999994",
+      "width_exact": "341796874999997/1000000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.0002627318116",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        8,
+        53,
+        246,
+        267
+      ],
+      "n_cover": 4,
+      "cover": [
+        8,
+        53,
+        246,
+        267
+      ]
+    },
+    {
+      "panel": "S10_B_Tb",
+      "mode": "hill",
+      "n": 301,
+      "lo": "0.030078124999999997",
+      "hi": "0.030419921875",
+      "width_exact": "341796875000003/1000000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.0001569960953",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        2,
+        37,
+        158,
+        246,
+        267
+      ],
+      "n_cover": 5,
+      "cover": [
+        2,
+        37,
+        158,
+        246,
+        267
+      ]
+    },
+    {
+      "panel": "S10_B_d2",
+      "mode": "unit",
+      "n": 296,
+      "lo": "0.033154296874999996",
+      "hi": "0.03349609375",
+      "width_exact": "85449218750001/250000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.00004265655348",
+      "proof": "cuts",
+      "traces": [
+        "ULUL"
+      ],
+      "n_support": 4,
+      "support": [
+        3,
+        102,
+        182,
+        252
+      ],
+      "n_cover": 4,
+      "cover": [
+        3,
+        102,
+        182,
+        252
+      ]
+    },
+    {
+      "panel": "S10_B_d2",
+      "mode": "hill",
+      "n": 296,
+      "lo": "0.030419921875",
+      "hi": "0.030761718749999997",
+      "width_exact": "341796874999997/1000000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.0001053500154",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        5,
+        34,
+        102,
+        182,
+        252
+      ],
+      "n_cover": 5,
+      "cover": [
+        5,
+        34,
+        102,
+        182,
+        252
+      ]
+    },
+    {
+      "panel": "S10_C_Tb",
+      "mode": "unit",
+      "n": 740,
+      "lo": "0.057421875",
+      "hi": "0.057763671875",
+      "width_exact": "7/20480",
+      "width_approx": "0.000341796875",
+      "upper_slack_bound_approx": "0.00005579711167",
+      "proof": "cuts",
+      "traces": [
+        "ULUL"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        5,
+        224,
+        716
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        5,
+        224,
+        716
+      ]
+    },
+    {
+      "panel": "S10_C_Tb",
+      "mode": "hill",
+      "n": 740,
+      "lo": "0.05263671874999999",
+      "hi": "0.05297851562499999",
+      "width_exact": "7/20480",
+      "width_approx": "0.000341796875",
+      "upper_slack_bound_approx": "0.00006297117568",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        5,
+        83,
+        483,
+        739
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        5,
+        83,
+        483,
+        739
+      ]
+    },
+    {
+      "panel": "S10_C_d2",
+      "mode": "unit",
+      "n": 676,
+      "lo": "0.06801757812499998",
+      "hi": "0.06835937499999999",
+      "width_exact": "34179687500001/100000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.00003975315218",
+      "proof": "cuts",
+      "traces": [
+        "ULUL"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        7,
+        141,
+        661
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        7,
+        141,
+        661
+      ]
+    },
+    {
+      "panel": "S10_C_d2",
+      "mode": "hill",
+      "n": 676,
+      "lo": "0.055029296874999994",
+      "hi": "0.05537109374999999",
+      "width_exact": "85449218749999/250000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.000003253610309",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        7,
+        45,
+        275,
+        660
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        7,
+        45,
+        275,
+        660
+      ]
+    },
+    {
+      "panel": "BLI_1",
+      "mode": "unit",
+      "n": 46,
+      "lo": "2.17474365234375",
+      "hi": "2.17529296875",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.0005563348125",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        21,
+        35,
+        45
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        21,
+        35,
+        45
+      ]
+    },
+    {
+      "panel": "BLI_1",
+      "mode": "hill",
+      "n": 46,
+      "lo": "0.617431640625",
+      "hi": "0.61798095703125",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.00009430124292",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        2,
+        9,
+        21,
+        35,
+        45
+      ],
+      "n_cover": 5,
+      "cover": [
+        2,
+        9,
+        21,
+        35,
+        45
+      ]
+    },
+    {
+      "panel": "BLI_6",
+      "mode": "unit",
+      "n": 46,
+      "lo": "1.7314453125",
+      "hi": "1.73199462890625",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.0001237947779",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        5,
+        9,
+        29,
+        45
+      ],
+      "n_cover": 4,
+      "cover": [
+        5,
+        9,
+        29,
+        45
+      ]
+    },
+    {
+      "panel": "BLI_6",
+      "mode": "hill",
+      "n": 46,
+      "lo": "0.661376953125",
+      "hi": "0.66192626953125",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.0001105923364",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        5,
+        17,
+        29,
+        31,
+        39
+      ],
+      "n_cover": 5,
+      "cover": [
+        5,
+        17,
+        29,
+        31,
+        39
+      ]
+    },
+    {
+      "panel": "BLI_7",
+      "mode": "unit",
+      "n": 45,
+      "lo": "4.0242919921875",
+      "hi": "4.02484130859375",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.00009976258312",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        8,
+        27,
+        44
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        8,
+        27,
+        44
+      ]
+    },
+    {
+      "panel": "BLI_7",
+      "mode": "hill",
+      "n": 45,
+      "lo": "0.87506103515625",
+      "hi": "0.8756103515625",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.00008792624581",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        4,
+        5,
+        8,
+        27,
+        40
+      ],
+      "n_cover": 5,
+      "cover": [
+        4,
+        5,
+        8,
+        27,
+        40
+      ]
+    },
+    {
+      "panel": "BLI_13",
+      "mode": "unit",
+      "n": 46,
+      "lo": "2.7432861328125",
+      "hi": "2.74383544921875",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.0001289082459",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        1,
+        12,
+        23,
+        45
+      ],
+      "n_cover": 4,
+      "cover": [
+        1,
+        12,
+        23,
+        45
+      ]
+    },
+    {
+      "panel": "BLI_13",
+      "mode": "hill",
+      "n": 46,
+      "lo": "0.62896728515625",
+      "hi": "0.6295166015625",
+      "width_exact": "9/16384",
+      "width_approx": "0.0005493164062",
+      "upper_slack_bound_approx": "0.0004750434495",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        1,
+        21,
+        22,
+        25,
+        40
+      ],
+      "n_cover": 5,
+      "cover": [
+        1,
+        21,
+        22,
+        25,
+        40
+      ]
+    },
+    {
+      "panel": "SPR_1",
+      "mode": "unit",
+      "n": 596,
+      "lo": "0.47783203124999996",
+      "hi": "0.478173828125",
+      "width_exact": "8544921875001/25000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.000003412592944",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        112,
+        438,
+        594
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        112,
+        438,
+        594
+      ]
+    },
+    {
+      "panel": "SPR_1",
+      "mode": "hill",
+      "n": 596,
+      "lo": "0.03349609375",
+      "hi": "0.03383789062499999",
+      "width_exact": "34179687499999/100000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.00006838646169",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        3,
+        50,
+        157,
+        438,
+        590
+      ],
+      "n_cover": 5,
+      "cover": [
+        3,
+        50,
+        157,
+        438,
+        590
+      ]
+    },
+    {
+      "panel": "SPR_5",
+      "mode": "unit",
+      "n": 450,
+      "lo": "1.8183593749999998",
+      "hi": "1.818701171875",
+      "width_exact": "1708984375001/5000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.00009179375275",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        106,
+        348,
+        448
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        106,
+        348,
+        448
+      ]
+    },
+    {
+      "panel": "SPR_5",
+      "mode": "hill",
+      "n": 450,
+      "lo": "0.03349609375",
+      "hi": "0.03383789062499999",
+      "width_exact": "34179687499999/100000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "6.093204275E-7",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        3,
+        321,
+        448,
+        449
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        3,
+        321,
+        448,
+        449
+      ]
+    },
+    {
+      "panel": "SPR_6",
+      "mode": "unit",
+      "n": 548,
+      "lo": "1.1511718749999997",
+      "hi": "1.1515136718749996",
+      "width_exact": "3417968749999/10000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.00005330591201",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        116,
+        417,
+        547
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        116,
+        417,
+        547
+      ]
+    },
+    {
+      "panel": "SPR_6",
+      "mode": "hill",
+      "n": 548,
+      "lo": "0.03417968749999999",
+      "hi": "0.034521484374999994",
+      "width_exact": "85449218750001/250000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.000004917354483",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        1,
+        8,
+        514,
+        519,
+        546
+      ],
+      "n_cover": 5,
+      "cover": [
+        1,
+        8,
+        514,
+        519,
+        546
+      ]
+    },
+    {
+      "panel": "SPR_7",
+      "mode": "unit",
+      "n": 533,
+      "lo": "1.029150390625",
+      "hi": "1.0294921874999998",
+      "width_exact": "1708984374999/5000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "0.00002225635015",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        143,
+        439,
+        532
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        143,
+        439,
+        532
+      ]
+    },
+    {
+      "panel": "SPR_7",
+      "mode": "hill",
+      "n": 533,
+      "lo": "0.03383789062499999",
+      "hi": "0.03417968749999999",
+      "width_exact": "7/20480",
+      "width_approx": "0.000341796875",
+      "upper_slack_bound_approx": "0.000002551175245",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "ULU"
+      ],
+      "n_support": 4,
+      "support": [
+        234,
+        525,
+        530,
+        531
+      ],
+      "n_cover": 4,
+      "cover": [
+        234,
+        525,
+        530,
+        531
+      ]
+    },
+    {
+      "panel": "SPR_13",
+      "mode": "unit",
+      "n": 407,
+      "lo": "2.2076660156249996",
+      "hi": "2.2080078124999996",
+      "width_exact": "7/20480",
+      "width_approx": "0.000341796875",
+      "upper_slack_bound_approx": "0.00009669361824",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        98,
+        310,
+        406
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        98,
+        310,
+        406
+      ]
+    },
+    {
+      "panel": "SPR_13",
+      "mode": "hill",
+      "n": 407,
+      "lo": "0.03417968749999999",
+      "hi": "0.034521484374999994",
+      "width_exact": "85449218750001/250000000000000000",
+      "width_approx": "0.0003417968750",
+      "upper_slack_bound_approx": "5.713965453E-7",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "ULU"
+      ],
+      "n_support": 4,
+      "support": [
+        174,
+        400,
+        404,
+        405
+      ],
+      "n_cover": 4,
+      "cover": [
+        174,
+        400,
+        404,
+        405
+      ]
+    },
+    {
+      "panel": "ben_A",
+      "mode": "unit",
+      "n": 245,
+      "lo": "9.10888671875",
+      "hi": "9.109375",
+      "width_exact": "1/2048",
+      "width_approx": "0.00048828125",
+      "upper_slack_bound_approx": "0.0001850983739",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        1,
+        117,
+        181,
+        244
+      ],
+      "n_cover": 4,
+      "cover": [
+        1,
+        117,
+        181,
+        244
+      ]
+    },
+    {
+      "panel": "ben_A",
+      "mode": "hill",
+      "n": 245,
+      "lo": "6.86669921875",
+      "hi": "6.8671875",
+      "width_exact": "1/2048",
+      "width_approx": "0.00048828125",
+      "upper_slack_bound_approx": "0.00001031316145",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        70,
+        140,
+        206,
+        244
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        70,
+        140,
+        206,
+        244
+      ]
+    },
+    {
+      "panel": "ben_B",
+      "mode": "unit",
+      "n": 254,
+      "lo": "7.5458984375",
+      "hi": "7.54638671875",
+      "width_exact": "1/2048",
+      "width_approx": "0.00048828125",
+      "upper_slack_bound_approx": "0.00002876098761",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        0,
+        102,
+        190,
+        253
+      ],
+      "n_cover": 4,
+      "cover": [
+        0,
+        102,
+        190,
+        253
+      ]
+    },
+    {
+      "panel": "ben_B",
+      "mode": "hill",
+      "n": 254,
+      "lo": "6.39599609375",
+      "hi": "6.396484375",
+      "width_exact": "1/2048",
+      "width_approx": "0.00048828125",
+      "upper_slack_bound_approx": "0.00004526179665",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        84,
+        145,
+        211,
+        253
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        84,
+        145,
+        211,
+        253
+      ]
+    },
+    {
+      "panel": "ben_C",
+      "mode": "unit",
+      "n": 311,
+      "lo": "2.85498046875",
+      "hi": "2.85546875",
+      "width_exact": "1/2048",
+      "width_approx": "0.00048828125",
+      "upper_slack_bound_approx": "0.00004909472206",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        1,
+        179,
+        267,
+        310
+      ],
+      "n_cover": 4,
+      "cover": [
+        1,
+        179,
+        267,
+        310
+      ]
+    },
+    {
+      "panel": "ben_C",
+      "mode": "hill",
+      "n": 311,
+      "lo": "1.96044921875",
+      "hi": "1.9609375",
+      "width_exact": "1/2048",
+      "width_approx": "0.00048828125",
+      "upper_slack_bound_approx": "0.00008705476594",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        0,
+        128,
+        204,
+        268,
+        310
+      ],
+      "n_cover": 5,
+      "cover": [
+        0,
+        128,
+        204,
+        268,
+        310
+      ]
+    },
+    {
+      "panel": "c1r_A",
+      "mode": "unit",
+      "n": 850,
+      "lo": "0.489990234375",
+      "hi": "0.4903564453125",
+      "width_exact": "3/8192",
+      "width_approx": "0.0003662109375",
+      "upper_slack_bound_approx": "0.0002034671026",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        19,
+        104,
+        475,
+        562
+      ],
+      "n_cover": 4,
+      "cover": [
+        19,
+        104,
+        475,
+        562
+      ]
+    },
+    {
+      "panel": "c1r_A",
+      "mode": "hill",
+      "n": 850,
+      "lo": "0.482666015625",
+      "hi": "0.4830322265625",
+      "width_exact": "3/8192",
+      "width_approx": "0.0003662109375",
+      "upper_slack_bound_approx": "0.00002777601718",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        74,
+        104,
+        475,
+        562,
+        845
+      ],
+      "n_cover": 5,
+      "cover": [
+        74,
+        104,
+        475,
+        562,
+        845
+      ]
+    },
+    {
+      "panel": "c1r_B",
+      "mode": "unit",
+      "n": 743,
+      "lo": "0.4127197265625",
+      "hi": "0.4130859375",
+      "width_exact": "3/8192",
+      "width_approx": "0.0003662109375",
+      "upper_slack_bound_approx": "6.684954929E-7",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        113,
+        393,
+        434,
+        712
+      ],
+      "n_cover": 4,
+      "cover": [
+        113,
+        393,
+        434,
+        712
+      ]
+    },
+    {
+      "panel": "c1r_B",
+      "mode": "hill",
+      "n": 743,
+      "lo": "0.4119873046875",
+      "hi": "0.412353515625",
+      "width_exact": "3/8192",
+      "width_approx": "0.0003662109375",
+      "upper_slack_bound_approx": "0.0001200071872",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        3,
+        113,
+        393,
+        434,
+        712
+      ],
+      "n_cover": 5,
+      "cover": [
+        3,
+        113,
+        393,
+        434,
+        712
+      ]
+    },
+    {
+      "panel": "met_human",
+      "mode": "unit",
+      "n": 700,
+      "lo": "0.0280106787109375",
+      "hi": "0.0284051953125",
+      "width_exact": "80797/204800000",
+      "width_approx": "0.0003945166016",
+      "upper_slack_bound_approx": "0.000005254369092",
+      "proof": "cuts",
+      "traces": [
+        "ULUL"
+      ],
+      "n_support": 4,
+      "support": [
+        35,
+        611,
+        662,
+        676
+      ],
+      "n_cover": 4,
+      "cover": [
+        35,
+        611,
+        662,
+        676
+      ]
+    },
+    {
+      "panel": "met_human",
+      "mode": "hill",
+      "n": 700,
+      "lo": "0.0280106787109375",
+      "hi": "0.0284051953125",
+      "width_exact": "80797/204800000",
+      "width_approx": "0.0003945166016",
+      "upper_slack_bound_approx": "0.000005254369092",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        23,
+        337,
+        611,
+        662,
+        676
+      ],
+      "n_cover": 5,
+      "cover": [
+        23,
+        337,
+        611,
+        662,
+        676
+      ]
+    },
+    {
+      "panel": "met_LS1",
+      "mode": "unit",
+      "n": 648,
+      "lo": "0.031166811523437497",
+      "hi": "0.031561328124999996",
+      "width_exact": "394516601562499/1000000000000000000",
+      "width_approx": "0.0003945166016",
+      "upper_slack_bound_approx": "0.000009584693076",
+      "proof": "cuts",
+      "traces": [
+        "LULU"
+      ],
+      "n_support": 4,
+      "support": [
+        15,
+        55,
+        297,
+        616
+      ],
+      "n_cover": 4,
+      "cover": [
+        15,
+        55,
+        297,
+        616
+      ]
+    },
+    {
+      "panel": "met_LS1",
+      "mode": "hill",
+      "n": 648,
+      "lo": "0.030772294921875",
+      "hi": "0.031166811523437497",
+      "width_exact": "394516601562497/1000000000000000000",
+      "width_approx": "0.0003945166016",
+      "upper_slack_bound_approx": "0.00007392205744",
+      "proof": "cuts",
+      "traces": [
+        "ULUL",
+        "LULU"
+      ],
+      "n_support": 5,
+      "support": [
+        15,
+        55,
+        297,
+        448,
+        644
+      ],
+      "n_cover": 5,
+      "cover": [
+        15,
+        55,
+        297,
+        448,
+        644
+      ]
+    }
+  ]
+}

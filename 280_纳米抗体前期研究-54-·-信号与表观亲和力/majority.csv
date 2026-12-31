@@ -1,0 +1,9 @@
+population,rounding,mean_direction,pairs,both_majority,both_paired,both_unanimous
+0,0,1,42,39,35,31
+0,0,-1,12,8,6,3
+0,1,1,42,39,35,31
+0,1,-1,12,8,6,3
+1,0,1,42,37,34,30
+1,0,-1,12,8,6,3
+1,1,1,42,37,34,30
+1,1,-1,12,8,5,3

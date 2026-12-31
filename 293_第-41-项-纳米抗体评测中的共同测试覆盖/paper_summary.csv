@@ -1,0 +1,48 @@
+﻿block,doi,method,pairs,original,blind,protected,relaxed
+1,10.1021/acs.analchem.1c00677,Circular dichroism,3,2,3,3,3
+2,10.21203/rs.3.rs-625642/v1,DSF (SYPRO),6,6,5,6,6
+3,10.1128/jvi.02438-20,Circular dichroism,21,17,17,17,17
+4,10.1126/science.abe3255,Circular dichroism,1,1,0,1,1
+5,10.1126/science.abe4747,DSF (SYPRO),1,1,0,1,1
+6,10.1016/j.bbrc.2021.05.089,DSF (SYPRO),6,2,4,4,5
+7,10.3390/ijms21010310,nanoDSF,15,12,12,12,12
+8,10.1110/ps.34602,Circular dichroism,3,1,3,3,3
+9,10.1074/jbc.m806889200,Circular dichroism,66,45,52,52,52
+10,10.1016/j.jmb.2008.01.022,Circular dichroism,105,65,82,82,82
+11,10.1074/jbc.m111.242818,Circular dichroism,325,213,252,252,252
+12,10.1371/journal.pone.0030149,Circular dichroism,1,1,1,1,1
+13,10.1186/1475-2859-12-97,nanoDSF,1,1,0,1,1
+14,10.3390/antib2010152,Circular dichroism,66,39,52,52,52
+15,10.3390/ijms20174187,DSF (SYPRO),28,20,21,21,21
+16,10.1021/acs.nanolett.9b02062,nanoDSF,6,5,5,5,5
+17,10.3390/antib7040044,DSF (SYPRO),21,16,15,16,16
+18,10.1186/s12934-017-0837-z,DSF (SYPRO),36,29,30,30,30
+19,10.3390/antib6010003,Circular dichroism,10,7,5,7,7
+20,10.1002/mbo3.581,DSF (SYPRO),1,0,1,1,1
+21,10.3390/antib9040071,Circular dichroism,28,17,21,21,21
+22,10.1038/s41598-018-20599-4,DSF (SYPRO),496,337,381,381,381
+23,10.7554/elife.34317,DSF (SYPRO),6,6,5,6,6
+24,10.2967/jnumed.109.069823,Circular dichroism,3,2,2,2,2
+25,10.1074/jbc.ra119.010902,nanoDSF,3,1,2,2,2
+26,10.1016/j.pep.2021.105906,DSF (SYPRO),3,1,3,3,3
+27,10.1016/j.molimm.2016.09.013,DSF (SYPRO),15,10,13,13,13
+28,10.1016/j.foodchem.2021.129481,DSF (SYPRO),6,4,6,6,6
+29,10.1096/fj.201903231r,Circular dichroism,231,156,176,178,178
+30,10.3390/antib7040036,DSF (SYPRO),6,5,5,5,5
+31,10.3389/fmed.2021.626028,Circular dichroism,66,39,48,48,48
+32,10.1016/j.molimm.2018.11.016,DSF (SYPRO),6,4,5,5,5
+33,10.1371/journal.pone.0149393,DSF (SYPRO),28,19,23,23,23
+34,10.1021/acsomega.9b00730,Circular dichroism,136,86,104,104,104
+35,10.1371/journal.pone.0008818,Circular dichroism,253,182,188,188,188
+36,10.1371/journal.pone.0106263,DSF (SYPRO),136,94,105,105,105
+37,10.1186/s12934-015-0340-3,DSF (SYPRO),28,18,23,23,23
+38,10.1371/journal.pone.0115405,Circular dichroism,3,2,3,3,3
+39,10.1371/journal.pone.0077678,Circular dichroism,36,25,28,28,28
+40,10.1016/j.toxicon.2017.02.008,DSF (SYPRO),15,8,13,14,14
+41,10.1016/j.btre.2015.01.001,DSF (SYPRO),171,113,130,130,130
+42,10.1038/s41598-018-35923-1,DSF (SYPRO),36,20,32,33,33
+43,10.1093/protein/gzaa006,DSC,6,2,3,3,3
+44,10.1016/j.jim.2017.01.005,Circular dichroism,1,0,0,1,1
+45,10.1021/bi011239a,Other,3,0,0,0,2
+46,10.1371/journal.pone.0028218,Circular dichroism,66,44,50,50,50
+47,10.1038/s41598-021-98977-8,DSC,55,33,39,39,39

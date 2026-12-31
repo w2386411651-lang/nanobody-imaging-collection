@@ -1,0 +1,159 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>信号与亲和力能互相代替吗？｜前期研究 54</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+h1{letter-spacing:.01em}header b{letter-spacing:.055em}.accent{color:#a24d26}.figure{background:#f5f8f7;padding:12px 15px;margin-top:13px}svg{display:block;width:100%;height:auto;font-family:Arial,"Microsoft YaHei",sans-serif}.figure p{margin:5px 0 0}.stat{font:600 22px Arial;color:#006855}.mono{font-family:Consolas,monospace;font-size:15px}.actions output{display:block;overflow-wrap:anywhere}.actions label{max-width:100%}select{max-width:100%}p{overflow-wrap:anywhere}.web a{margin-right:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0}.pair>div{border-block-start:2px solid #809c97;padding:10px 0}.pair b{color:#065f55}.pair p{font-size:14.5px;line-height:1.72;margin:5px 0}@media(max-width:600px){.pair{grid-template-columns:1fr;gap:6px}.figure{padding:8px 5px}th,td{font-size:12px;font-variant-numeric:tabular-nums}.mono{font-size:13px}.stat{font-size:18px}.actions{padding:12px}}@media print{.pair p{font-size:14px}th,td{padding:8px 10px}.figure{padding:10px 14px}}
+
+input[type=range]{width:min(340px,100%);vertical-align:middle} .actions output{font-size:14px;margin-top:6px} .accent{color:#a54321} .pairline{margin:0 0 4px}a{margin-right:10px}th,td{padding:6px 8px}h1{font-size:30px}.trio b{font-size:30px} .tag{display:inline-block;padding:2px 7px;background:#f8ebdf;color:#8a3819;border-radius:3px} .figure{padding:10px 12px}.small{margin-top:8px}.math{font:20px Cambria,serif;text-align:center;padding:10px;color:#164440;background:#f1f5f6}
+@media print{h1{font-size:27px}article{padding-top:37px}.trio{margin:14px 0}.trio b{font-size:28px}.trio>div{padding:11px 14px}.figure{margin:10px 0}.note{margin:10px 0}h2{margin:14px 0 6px} th,td{padding:6px 9px}}
+@media(max-width:600px){h1{font-size:24px}.trio b{font-size:22px}.trio>div{padding:8px 6px}.figure{padding:9px 2px}.math{font-size:16px}th,td{padding:6px 3px;font-size:12px}.small{font-size:12.5px}select{max-width:100%}}
+td:first-child{overflow-wrap:anywhere}select{max-width:100%;text-overflow:ellipsis}.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.grid label{display:block;margin:0;min-width:0}.grid select{display:block;width:100%}.sep{font-size:12px;letter-spacing:.1em}.pairbox{font-size:14px;font-weight:bold;margin:7px 0 1px} .trio span{line-height:1.55} @media(max-width:520px){.grid{grid-template-columns:1fr}.trio span{font-size:11.5px}.trio b{font-size:20px}.pairbox{font-size:12px}h1{font-size:22px}}@media print{h2{font-size:17px}.lead{font-size:16px}.trio b{font-size:27px}.small{font-size:13px}.trio>div{padding:10px 12px}}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px 3px;align-items:center} .chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:#e1efeb;color:#00483f;border-radius:3px;padding:2px 8px;font-size:13px}
+.cases{padding:10px 14px;background:#f2f6f5;border-left:3px solid #437979;margin:10px 0}.cases b{color:#006057}.cases p{font-size:14px}.swatches{font-size:13px;color:#425f65}.swatches i{display:inline-block;width:11px;height:11px;background:#05776b;margin:0 4px 0 0}.swatches span{white-space:nowrap;margin-right:14px}input[type=range]{max-width:100%}summary{color:#16534f;cursor:pointer}.list{overflow-x:auto;max-height:380px} .list table{white-space:nowrap}.list table td{font-size:13px;text-align:left}.list th{text-align:left}.accent{font-weight:600}
+@media print{article{padding-top:39px}.web{display:none}.small{font-size:13.4px}.cases{padding:9px 15px}.figure{padding:12px 16px}}
+
+button,textarea{font:inherit;font-size:14px}button{padding:6px 12px;background:#006358;color:white;border:0;border-radius:4px;cursor:pointer}button:disabled{background:#83979a;cursor:default}
+textarea{width:100%;display:block;margin:6px 0;padding:9px;color:#173441;border:1px solid #80a6a6}button.alt{background:#355967}.mono{overflow-wrap:anywhere}td{font-size:14px}.web{overflow-wrap:anywhere}.actions{margin-bottom:14px}h1{font-size:29px}.trio b{font-size:28px}.tight td{padding:5px 6px}.tight th{padding:6px}.eq{font-size:17px;text-align:center;color:#075653;background:#eef5f3;padding:10px}.tint{color:#ab4b21}.note{font-size:15px}.cases p{font-size:15px}
+@media(max-width:580px){.trio b{font-size:19px}h1{font-size:22px}td{font-size:11.5px}th{font-size:11px} .tight td{padding:4px 2px} .tight th{padding:5px 2px}.mono{font-size:12px}.note{font-size:14px}}@media print{h1{font-size:27px}.trio b{font-size:28px}td{font-size:14.2px}}
+
+h1{font-size:28px}.choice{margin:1px 0 7px}.num{font-family:Arial,sans-serif}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two p{font-size:14.5px}.two b{color:#046759}.two>div{border-top:2px solid #91b3ae;padding-top:8px}
+@media(max-width:600px){h1{font-size:22px}.two{grid-template-columns:1fr;gap:6px}header{letter-spacing:0}td,th{font-size:11px}}
+@media print{.two p{font-size:14px}h1{font-size:26px}.web{display:none}.two{gap:20px}}
+button{cursor:pointer;border:1px solid #056a5d;color:#06584c;background:#edf8f3;padding:6px 10px;font:inherit}output{display:block;overflow-wrap:anywhere}.actions label{max-width:100%;margin:0}.actions select{max-width:100%;width:auto} @media(max-width:520px){.trio{grid-template-columns:1fr}.trio>div{display:flex;align-items:center;gap:12px}.trio b{min-width:105px}.trio span{font-size:13px}td,th{font-size:12px}select{width:100%}} @media print{body{font-size:16.5px;line-height:1.85}.small{font-size:15px;line-height:1.78}h2{font-size:19px;margin:19px 0 8px}.note{padding:15px 17px;margin:15px 0}h1{font-size:30px;margin:22px 0 14px}th,td{padding:7px 8px;font-size:14px}.lead{font-size:17.5px}} @media(max-width:600px){table.tight td:first-child{max-width:75px}.tight th,.tight td{font-size:10px}th{overflow-wrap:anywhere;max-width:70px}} </style><style>
+article{border-top:6px solid #0d7066}.score{margin:12px 0 14px;padding:16px 20px 18px;background:#143d49;color:white;border-radius:5px}.score div:first-child{display:flex;gap:16px;align-items:center;justify-content:space-between}.score b{font:600 47px/1.2 Arial;color:#a8efd6;white-space:nowrap}.score .msg{font-size:14px;line-height:1.7;max-width:395px}.track{height:16px;border-radius:3px;display:flex;overflow:hidden;background:#8ba1a9;margin:14px 0 9px}.track i{background:#62c8ab}.track em{background:#ffbe7a}.key{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px}.key span:nth-child(1){color:#b6f0dd}.key span:nth-child(2){color:#ffcf9c}
+button{font:inherit;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 10px;font-size:14px}
+.band{display:grid;grid-template-columns:130px 1fr;align-items:center;gap:8px;font-size:14px;line-height:1.6;margin:9px 3px}.strip{background:repeating-linear-gradient(to right,transparent,transparent calc(6.25% - 1px),#ced8d8 calc(6.25% - 1px),#ced8d8 6.25%),#e5edec;height:24px;display:flex}.strip i,.strip em{background:#077960;height:100%;display:block}.strip em{background:#ba612e}.matrix{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}.matrix>section{background:#f0f6f5;padding:12px 18px}.matrix b{font-size:17px}.matrix table{background:white;text-align:center;margin:8px 0 0}.matrix td,.matrix th{text-align:center;font:600 16px/1.2 Arial;min-width:26px;padding:7px;border:2px solid #f0f6f5}.matrix td:first-child{background:#dbe9e6}.matrix td.win{color:white;background:#007660}.matrix td.lose{background:#f8e5d7;color:#8e4d22}
+input[type=text]{width:66px;padding:5px;border:1px solid #8fa7a9;font:inherit;color:#143d49}.actions{font-size:14px}.actions label{margin:4px 8px 4px 0}.actions input[type=range]{vertical-align:middle;max-width:100%}.shaded td{background:#e9f4ee}
+.planes{display:flex;align-items:center;gap:20px}.planes>div:first-child{width:56%}.planes p{flex:1}.matrix p{margin:3px 0}.plain td{padding-block:7px}.dark{font-weight:bold;color:#153e4c}.caption{font-size:12px;letter-spacing:.06em;color:#51716e}
+@media(max-width:630px){.score{padding:15px}.score div:first-child,.planes{display:block}.score b{font-size:37px}.score .msg{margin-top:6px}.matrix{gap:6px}.matrix>section{padding:7px}.matrix td,.matrix th{font-size:14px;padding:6px 2px;min-width:19px}.matrix b{font-size:14px}.planes>div:first-child{width:100%}.key{font-size:12px;gap:3px 10px}.band{grid-template-columns:100px 1fr;font-size:12px}th,td{overflow-wrap:anywhere}.dense td,.dense th{padding:6px 2px;font-size:11.3px}.actions label{display:block}}
+@media print{article{border:0}.score{margin:13px 0}.score b{font-size:43px}.score .msg{max-width:365px}.tabs{display:none}.matrix{margin:14px 0}.matrix>section{padding:10px 15px}.planes{gap:18px}.planes>div:first-child{width:54%}.plain td{padding-block:6px}.figure{padding:12px 14px}}
+@media print{body{font-size:14.6px;line-height:1.59}article{padding:34px 48px 28px}footer{bottom:29px;left:48px;right:48px}h1{margin:14px 0 10px}h2{font-size:17.5px;margin:14px 0 7px}.lead{font-size:15.6px}.small{line-height:1.57}.figure{padding:10px 13px;margin-top:10px}.score{margin:10px 0}.note{padding:10px 13px;margin:11px 0}.matrix{margin:11px 0}.matrix td,.matrix th{padding:6px 5px}.matrix>section{padding:8px 12px}.plain td{padding-block:6px}article:nth-child(2) .figure p{margin:4px 0!important}article:nth-child(2) p{margin:5px 0}.trio{margin:13px 0}}
+
+.stage{background:#132f47;color:#f6fbfa;padding:18px 22px;margin:16px 0;display:flex;align-items:center;gap:24px;border-radius:4px}.stage b{font:600 44px/1.12 Arial;color:#9ee7d5;white-space:nowrap}.stage p{font-size:15px;margin:0;line-height:1.6}.stage span{display:block;color:#b5cecc;font-size:13px;margin-top:6px}
+.tiles{display:flex;gap:5px;margin:9px 0 12px}.tiles i{background:#adbfc5;flex:1;aspect-ratio:1.55;border-radius:2px}.tiles i.hot{background:#a34727}.tiles i.warm{background:#ebaa68}.mark{font-weight:bold;color:#953e24}.calc{display:flex;gap:15px;flex-wrap:wrap}.calc div{flex:1}.calc b{display:block;color:#164a4f;font:600 26px/1.3 Arial}
+.caption{font-size:13px}.plot{padding:13px;background:#f3f7f5;margin:12px 0}.plot svg{height:auto;width:100%}.plot p{margin:6px 0 0}
+.gauge{display:grid;grid-template-columns:125px 1fr 100px;align-items:center;gap:13px;margin:10px 0;font-size:14px}.gauge b{font:600 16px Arial;text-align:right;color:#164a4f}.gauge i{height:22px;display:block;background:#0a756a}.gauge div{background:#dce5e6}.gauge i.rust{background:#bb6033}.legend{color:#4d6571;font-size:13px}.small b{color:#173f50}.web{line-height:2.1}
+@media(max-width:630px){.stage{display:block;padding:15px 15px}.stage b{font-size:37px}.stage p{margin-top:10px}.gauge{grid-template-columns:89px 1fr 67px;gap:8px;font-size:12px}.gauge b{font-size:12.5px}.tiles{gap:3px}.calc{gap:6px}.calc b{font-size:21px}.plot{padding:9px}.caption{font-size:12px}.tabs button{font-size:13px;padding:6px 10px}th,td{font-size:12px}}
+@media print{.stage{margin:14px 0;padding:16px 20px}.stage b{font-size:42px}.stage p{font-size:14.6px}.stage span{font-size:12px}.plot{padding:11px 14px}h2{margin-top:17px}.legend{font-size:12.5px}}
+@media print{body{font-size:15.35px;line-height:1.68}.small{font-size:13.6px;line-height:1.68}.lead{font-size:16.25px}h1{margin-top:18px}.stage>div{min-width:130px}.stage p{font-size:15px}.note{padding:12px 15px}.plain td{padding-block:7px}article:nth-child(4) .plot{margin:17px 0}article:nth-child(4) .note{margin:17px 0}}
+</style></head><body><article><header><b>纳米抗体前期研究　/　54</b><span>体外测量与排序　·　2026.12.30</span></header>
+<h1>信号更高，亲和力就一定更强吗？</h1>
+<p class="lead">对同一组编号所指的纳米抗体，一张图给出板上信号（ELISA），另一张给出表观解离常数 K<sub>D</sub>（BLI）。K<sub>D</sub> 越小通常表示测得的亲和力越强。如果两种读数能互相代替，信号较高的一方也应有更小的 K<sub>D</sub>。</p>
+<div class="stage"><div><b>3 / 55</b><span>可保证全部反向</span></div><p>11 组可定量的记录共有 55 对。至少有 3 对，即使把每边的三次读数全部交叉比较，板上信号都会一致指向一方，而亲和力读数一致指向另一方。</p></div>
+<h2>先看表里的均值</h2>
+<div class="trio"><div><b>42</b><span>信号高的一方 K<sub>D</sub> 较小</span></div><div><b style="color:#994026">12</b><span>信号高的一方 K<sub>D</sub> 较大</span></div><div><b>1</b><span>K<sub>D</sub> 报告值并列</span></div></div>
+<p>按同向计 1 分，反向计 0 分，并列计半分，整体得分为 42.5 / 55，即 77.3%。它支持原文所说的整体趋势。若用它代替每两组之间的判断，就会漏掉反例。</p>
+<h2>这 12 对反向，有多少能从误差条确认？</h2>
+<div class="figure"><div class="tiles"><i class="hot"></i><i class="hot"></i><i class="hot"></i><i class="warm"></i><i class="warm"></i><i class="warm"></i><i class="warm"></i><i class="warm"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+<p><b class="mark">3 对全部反向</b>　两种测量各自的九次比较都支持本测量的均值方向。</p>
+<p><b style="color:#874709">另有 5 对保证多数反向</b>　两边都至少有五次支持各自的均值方向。</p>
+<p><b>其余 4 对</b>　均值方向相反。仅凭均值与标准差，至少一边无法保证多数。</p></div>
+<p>把误差条分别按样本标准差或总体标准差解释，再允许 K<sub>D</sub> 的均值和标准差各自上下浮动半个末位单位，仍有 3 对保证全部反向，合计 8 对保证多数反向。</p>
+<div class="note">前提是两张表中各组的摘要确由三个数算出。交叉比较重复使用这些数，不代表九次独立实验。这里没有拿到逐次记录，也没有假定两种测量逐次配对。</div>
+<p class="small">来源　<a href="https://www.nature.com/articles/s41467-025-60134-4#Fig1">Dal Maso 等，2025，图 1A、1C</a> · <a href="https://zenodo.org/records/11084812">原始附件</a>。第一条件下有 20 个编号。7 个未检出，2 个只在改变处理后给出约数。主分析保留其余 11 个。大信号能否代表强亲和力仅在这套测量内讨论。</p>
+<footer><span>本地审阅　/　整体趋势与严格反例</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　54</b><span>体外测量与排序　·　2026.12.30</span></header>
+<h1>允许每组读数改变，还能让两张表同序吗？</h1>
+<p class="lead">假设均值能在上下一个标准差内自由移动。同一组只选一次，参加所有比较时都用这个值。检查板上信号从低到高、K<sub>D</sub> 从高到低的两套严格次序，数出有多少对先后相反。</p>
+<div class="tabs" id="modes"><button data-at="0">半个 SD</button><button data-at="1" aria-pressed="true">一个 SD</button><button data-at="2">单次值范围</button><button data-at="3">两个 SD</button></div>
+<div class="plot"><div class="calc" aria-live="polite"><div><b id="lo">4</b><span class="small">最少反向对数</span></div><div><b id="hi">24</b><span class="small">最多反向对数</span></div><div><b id="comb">60,480</b><span class="small">两列排序组合数</span></div></div><div id="bars"></div><p class="small" id="caption"></p></div>
+<h2>至少涉及几组？</h2>
+<p>在各自上下一个标准差（SD）内，仍有 4 对无法同向。删去任意一组都无法消除全部冲突，至少要去掉 2 组，余下 9 组才存在一致的严格次序。这是衡量冲突涉及范围的办法，未在主结果中剔除任何冲突。</p>
+<table class="plain dense"><tr><th>每个均值的允许变化</th><th>反向对数可达范围</th><th>至少需移去几组</th></tr>
+<tr><td>上下 0.5 个 SD</td><td>7–18</td><td>2</td></tr>
+<tr class="shaded"><td>上下 1 个 SD</td><td>4–24</td><td>2</td></tr>
+<tr><td>上下 2/√3 个 SD</td><td>3–24</td><td>2</td></tr>
+<tr><td>上下 2 个 SD</td><td>3–28</td><td>2</td></tr></table>
+<p class="small">若 SD 是样本标准差，每组三数中任意单项都落在均值上下 2/√3 个 SD 以内。该行只讨论每组选一个读数的可能顺序，未假定从同一轮实验中抽取。</p>
+<div class="note">要让 11 组有完全相同的严格次序，允许变化的倍数必须超过约 <b>3.72415</b>。即使可把两个均值推到相同位置，平局仍达不到严格同序。这个倍数没有显著性或置信水平含义。</div>
+<p class="small">较高的整体一致率也不能单独证明近邻更难比较。均值排序相邻的 10 对有 4 对反向。固定总反向数，按所有排列计数，出现至少 4 对相邻反向的比例约 70%–74%，取决于如何拆开那一对平局。</p>
+<footer><span>本地审阅　/　误差条和共同次序</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　54</b><span>体外测量与排序　·　2026.12.30</span></header>
+<h1>换一个测量背景，同样七组发生了什么？</h1>
+<p class="lead">第二个团队报告了荧光标签工具的亲和力和两个背景下的信噪比。以下固定亲和力测法和组的编号，用同一列 K<sub>D</sub> 作参照。背景一来自酵母，背景二来自人源细胞。两次标记的蛋白也不同，不能把差异归给单一因素。</p>
+<div class="tabs" id="contexts"><button data-set="standard" aria-pressed="true">同测法 7 组</button><button data-set="standard_only">排除双方法行</button><button data-set="merged">合并测法 8 组</button></div>
+<div class="plot" aria-live="polite"><b>与亲和力读数的一致得分</b><p class="small">每对同向计 1 分，反向 0 分，平局半分。条长按各自满分换算。</p>
+<div class="gauge"><span>背景一 · 全部</span><div><i id="g0" class=""></i></div><b id="v0"></b></div><div class="gauge"><span>背景一 · 匹配组</span><div><i id="g1" class=""></i></div><b id="v1"></b></div><div class="gauge"><span>背景二 · 匹配组</span><div><i id="g2" class="rust"></i></div><b id="v2"></b></div><p class="small" id="ctext"></p></div>
+<h2>沿着同一对记录，能看到方向如何变化</h2>
+<table class="plain dense" id="matrix"><tr><th>第一背景中的方向</th><th>第二背景同向</th><th>第二背景反向</th><th>第二背景并列</th></tr>
+<tr><td>同向</td><td id="m00"></td><td id="m01"></td><td id="m02"></td></tr><tr><td>反向</td><td id="m10"></td><td id="m11"></td><td id="m12"></td></tr><tr><td>并列</td><td id="m20"></td><td id="m21"></td><td id="m22"></td></tr></table>
+<p class="small" id="mind"></p>
+<h2>只换一组数据处理规则，结果还在吗？</h2>
+<p>主口径按同一种亲和力测法保留 19 组。其中 7 组有第二背景的信号。若排除那条同时报告两种测法的记录，余下 6 组的得分仍从 9.5 / 15 降至 3 / 15。若合并两种测法，8 组则从 17.5 / 28 降至 6 / 28。</p>
+<div class="note">在主口径的 7 组中，允许每个公布数上下浮动半个末位，前后使用同一套 K<sub>D</sub>，得分仍至少下降 <b>5.5 / 21</b>。逐次删除任一组，按表列点值计分也都下降。</div>
+<p>直接比较两种背景的信噪比，不用 K<sub>D</sub>，全部 8 组的 28 对里有 19 对反向、8 对同向、1 对并列。这里改变的是读数次序，不能据此认定抗体本身发生改变。</p>
+<p class="small">来源　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4272012/#T1">Fridy 等，2014，表 1</a> · <a href="https://lab.rockefeller.edu/chait/assets/file/14_Fridy_NM.pdf#page=4">期刊排印版</a>。前 25 行中第一背景有 25 个信噪比，第二背景只有 8 个。ND 表示未测定，未填成零。两篇论文用了不同的测量端点，分开解读。</p>
+<footer><span>本地审阅　/　同组的跨背景比较</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　54</b><span>体外测量与排序　·　2026.12.30</span></header>
+<h1>能从测到的七组，推到全部十九组吗？</h1>
+<p class="lead">只看有两种背景记录的 7 组，亲和力次序与信噪比次序的一致得分确实下降。但第一背景有数据的 19 组中，有 12 组未报告第二背景信噪比。所有涉及这 12 组的比较都可能影响全表结论。</p>
+<div class="plot"><b>第二背景全表可能得多少分？</b><div id="scale"></div>
+<p class="small">绿色区间的两端都能达到。灰线标出第一背景在 19 组上的实际得分。范围只利用已报告的顺序，不假定缺少的信号是哪一种数值。</p></div>
+<div class="actions"><label for="hyp">假定 150 对未定比较中同向的对数</label><input id="hyp" type="range" min="4" max="136" step="1" value="129"><output id="res"></output><p class="small">假设未报告的信号没有新增并列。在保持现有记录次序的前提下，每个整数位置都能达到。</p></div>
+<p>19 组共有 171 对。已知的 21 对贡献 6 分，其余 150 对若要追平第一背景，就需要 129 分，即 86%。这些未定的比较共享同一批组，最多只能贡献 136 分。<strong>全表的高低仍未确定。</strong></p>
+<h2>子集选择能解释多少？</h2>
+<p>把第一背景的 19 组任取 7 组，共有 50,388 种组合。实际留下的 7 组在第一背景得了 12.5 分，2,058 种组合不高于这个数。换到第二背景的 6 分更低，但第一背景仍有 8 种组合也能低到这个水平。原文没有指定随机抽样，这些比例只描述组合数量。</p>
+<h2>一个经不起舍入检验的强结论</h2>
+<p>合并两种亲和力测法，第一背景 25 组任取 8 组的最低分为 8.5 / 28，第二背景已报告 8 组只得 6 / 28。若照表列点值看，第二背景低于所有第一背景子集。</p>
+<div class="note">允许各数上下浮动半个末位后，第一背景某个 8 组子集能低至 7.5 分，第二背景能高至 7.5 分，且可在同一套亲和力取值下同时出现。严格低于所有子集的说法因此不稳。第 3 页同方法、同 7 组的差异则保留。</div>
+<p class="small">分析范围为公开体外数据。无新增实验，不给出分子优劣名单，不能推断临床疗效。原表、缺测解释及方法差异见本地研究报告。资料仅供本地审阅。</p>
+<p class="web"><a href="output/pdf/nanobody_concordance_zh.pdf">四页简报</a><a href="研究结果.md">研究报告</a><a href="methods.md">证明</a><a href="sources.md">资料出处</a><a href="README.md">复算指南</a></p>
+<footer><span>本地审阅　/　缺测和子集选择</span><span>04　/　04</span></footer></article>
+<script>
+const $=id=>document.getElementById(id), put=(id,val)=>$(id).textContent=val, payload={"hist": [{"7": 3, "8": 21, "9": 71, "10": 156, "11": 248, "12": 299, "13": 279, "14": 201, "15": 109, "16": 42, "17": 10, "18": 1}, {"4": 2, "5": 21, "6": 109, "7": 375, "8": 967, "9": 2002, "10": 3474, "11": 5195, "12": 6815, "13": 7931, "14": 8243, "15": 7677, "16": 6409, "17": 4783, "18": 3171, "19": 1846, "20": 924, "21": 383, "22": 123, "23": 27, "24": 3}, {"3": 2, "4": 23, "5": 128, "6": 467, "7": 1268, "8": 2751, "9": 4991, "10": 7802, "11": 10712, "12": 13073, "13": 14288, "14": 14049, "15": 12452, "16": 9938, "17": 7112, "18": 4529, "19": 2534, "20": 1218, "21": 483, "22": 147, "23": 30, "24": 3}, {"3": 10, "4": 100, "5": 530, "6": 1972, "7": 5738, "8": 13826, "9": 28578, "10": 51858, "11": 83940, "12": 122570, "13": 162756, "14": 197626, "15": 220214, "16": 225584, "17": 212462, "18": 183688, "19": 145286, "20": 104538, "21": 67854, "22": 39246, "23": 19868, "24": 8570, "25": 3020, "26": 810, "27": 144, "28": 12}], "sets": {"standard": {"n": "19", "m": "7", "values": [[135.0, 171.0], [12.5, 21.0], [6.0, 21.0]], "delta": 6.5, "matrix": [[2, 10, 0], [4, 4, 0], [0, 1, 0]]}, "standard_only": {"n": "18", "m": "6", "values": [[122.0, 153.0], [9.5, 15.0], [3.0, 15.0]], "delta": 6.5, "matrix": [[1, 8, 0], [2, 3, 0], [0, 1, 0]]}, "merged": {"n": "25", "m": "8", "values": [[254.5, 300.0], [17.5, 28.0], [6.0, 28.0]], "delta": 11.5, "matrix": [[2, 15, 0], [4, 6, 0], [0, 1, 0]]}, "merged_alt": {"n": "25", "m": "8", "values": [[254.5, 300.0], [17.5, 28.0], [6.0, 28.0]], "delta": 11.5, "matrix": [[2, 15, 0], [4, 6, 0], [0, 1, 0]]}}};
+const text=(x,y,s,col='#315663',size=14)=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" font-size="'+size+'" text-anchor="middle">'+s+'</text>';
+function choose(k){
+ const hist=payload.hist[k], keys=Object.keys(hist).map(Number), a=Math.min(...keys), b=Math.max(...keys),top=Math.max(...Object.values(hist)), n=Object.values(hist).reduce((x,y)=>x+y,0);
+ put('lo',a);put('hi',b);put('comb',n.toLocaleString('en-US'));
+ let svg='<svg viewBox="0 0 620 141" role="img" aria-label="反向对数与排序组合数量分布">',dx=592/keys.length;
+ for(let i=a;i<=b;i++){
+  const x=14+(i-a)*dx,h=Math.max(2,hist[i]/top*86);
+  svg+='<rect x="'+(x+2)+'" y="'+(107-h)+'" width="'+(dx-4)+'" height="'+h+'" fill="'+(i===a||i===b?'#ae542f':'#157567')+'"><title>'+i+' 对反向，共 '+hist[i]+' 种排序组合</title></rect>';
+  if(keys.length<24||i%2===0||i===a)svg+=text(x+dx/2,127,i,'#173946',13);
+  if(hist[i]===top)svg+=text(x+dx/2,15,top.toLocaleString('en-US')+' 种');
+ }
+ $('bars').innerHTML=svg+'</svg>';put('caption',['半个标准差','一个标准差','单次值的最大偏离范围','两个标准差'][k]+'以内，横轴为反向对数，柱高表示不同严格排序组合的数量。组合数不代表概率。');
+ document.querySelectorAll('[data-at]').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.at===k)));
+}
+function scene(k){
+ const p=payload.sets[k];
+ p.values.forEach(([score,n],i)=>{$('g'+i).style.width=(100*score/n)+'%';put('v'+i,score+' / '+n)});
+ put('ctext',p.n+' 组中有 '+p.m+' 组可跨背景匹配。只看相同的组，一致得分下降 '+p.delta+' 分。');
+ for(let i=0;i<3;i++)for(let j=0;j<3;j++)put('m'+i+j,p.matrix[i][j])
+ put('mind','按当前口径，原来同向的有 '+(p.matrix[0][0]+p.matrix[0][1]+p.matrix[0][2])+' 对，换背景后其中 '+p.matrix[0][1]+' 对转为反向。另有 '+p.matrix[1][0]+' 对从反向变为同向。');
+ document.querySelectorAll('[data-set]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.set===k)));
+}
+function scale(){
+ let x=v=>23+v*570/171;
+ $('scale').innerHTML='<svg viewBox="0 0 620 110" role="img" aria-label="第二背景可能得10到142分，第一背景实际135分"><path stroke="#d4e0dd" stroke-width="12" d="M23 49H593"/><path stroke="#137567" stroke-width="14" d="M'+x(10)+' 49H'+x(142)+'"/><path stroke="#31465d" stroke-width="3" d="M'+x(135)+' 28v47"/>'+text(x(135)-32,19,'第一背景 135 分')+text(x(10),25,'10 分','#096754',17)+text(x(142)+18,78,'142 分','#096754',17)+text(x(0),79,'0')+text(x(171),79,'171')+text(x(72),91,'第二背景可达范围','#096754',16)+'</svg>';
+}
+function trial(){
+ const n=+$('hyp').value;put('res',n+' 对同向，加上已知的 6 分，第二背景共 '+(n+6)+' 分。'+(n==129?'恰好追平。':(n<129?'比第一背景少 ':'比第一背景多 ')+Math.abs(n-129)+' 分。'));
+}
+document.querySelectorAll('[data-at]').forEach(x=>x.onclick=()=>choose(+x.dataset.at));document.querySelectorAll('[data-set]').forEach(x=>x.onclick=()=>scene(x.dataset.set));$('hyp').oninput=trial;
+choose(1);scene('standard');scale();trial();
+</script></body></html>

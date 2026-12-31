@@ -1,0 +1,4 @@
+table_row,label,model,cd_percent,ratio_printed
+1,cAb-Lys3,hen_lysozyme,90,0.5
+2,cAb-HuL6,human_lysozyme,91,0.63
+6,cAb-R2,dye,80,0.54

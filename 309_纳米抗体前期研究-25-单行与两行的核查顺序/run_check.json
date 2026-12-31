@@ -1,0 +1,28 @@
+{
+ "full": true,
+ "outputs": {
+  "audit.json": "502aa30af591b03ad4753b5009b89ade72418603dbba1a798987c6d77a44d78d",
+  "estimates.json": "ef5ed913c2808542b69c696951530e35a0ef916c8311f812dbf23757b5d248d6",
+  "proof/extra_raw.json": "e60a6e685733b16b5b03bab72454ce051a0bfad6ec51398495d301866fd94e7c",
+  "proof/journal_raw.json": "0412f1d99617d2ea95c4e806be57100255dd7d861434d78248b601888a82a3b6",
+  "proof/main_base.json": "49beb8acdfad2c726262a86f612b2102f9caa345edb394ddb2e7bbdccc82b106",
+  "proof/main_mean.json": "654b0ee10854f2b37fe4542dfb41735112a8cf697aac9d381e2732f6eda4e41c",
+  "proof/main_raw.json": "aa7637d73a0e85b5885df4691edc390a16c9a91c45edc98d9e94a863fd984783",
+  "proof/old_raw.json": "8ce91651c606d3f9fea1915c48215c21358bbd790b94706428132c024b4badb8",
+  "proof/repo_raw.json": "07630cd93eb402e5709a50786016df5ce5cf18aae1a1e70e2949f3b0163de7ae",
+  "proof/shen_raw.json": "c8a75fcc8861073c13d9c5facbdeeffce874763c7b14e7ce9853c1ded42e1168",
+  "refined.json": "98b5879be604569675262c989c8799fda05d881c3fec874fc60bf2f2adf42868",
+  "repairs.json": "64fc04784d1be9e0fd181f03b781dc434aa3d5ca508fb8e02964ea8a72c6df77",
+  "resolution.json": "41f3e7c9c02f18700bbbac7017cfc9f54ae8b25dc61c90c6719098a69a6fae4f",
+  "reuse.json": "73f81706e28ac9f1e53cba6f14a2ed06e6fec132df4187c187021192ed8aa0cb",
+  "rounding_proof.json": "7d1129464fdcc0fd0a1f1755517cc3d102555f61515bc5c9023da70aec9509c4",
+  "source/cells.json": "a1b7c6c52bb4ba5d0c2bd8a755904acb315adb71845b796838e643acff989588",
+  "source/cftr.json": "44b64cfdd33f3d53e62c93ded5110e483a5919bf4aaf3e49a61f31cdeef15068",
+  "source/earlier.json": "64269dd8be16550aef829709b221b6c20e1bc99a2ec594399d0c0b2e478486e5",
+  "source/journal.json": "9de07ca110a17cd6f939c8847508ff0eca21336800ce17bce5f7ab39afc78b6c",
+  "source/journal_normalized.json": "91d844be7717ec42ea5bf10ccecb17dff7f9c050d50e34f7b593a0f3a72a9340",
+  "source/repo.json": "11b24d5e3b9ed4fe8943f07a035d31beee2a19fa2e9ae89bf2c46ed2e69f545b",
+  "source/shen.json": "719219f4df3b4c3682eec24d9417b8b837c9c316357276dae3ec00159be5d7b9",
+  "source_audit.json": "111fb92430d23fb19209e5cc571131f7d663b18fc02587ccf17777faf754888b"
+ }
+}

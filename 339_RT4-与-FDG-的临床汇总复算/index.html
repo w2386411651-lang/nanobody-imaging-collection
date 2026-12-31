@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多检出 240 处，涉及几个人？ | RT4 研究复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#16323b;background:#f4f3ed;font:16px/1.7 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{width:min(960px,94%);margin:2.5rem auto}header,footer,.row,.group,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer{font-size:14px;letter-spacing:.05em;color:#475d60}header{border-bottom:1px solid #97a7a8;padding-bottom:12px}h1,h2,p{margin:0}h1{font:700 clamp(26px,4.65vw,46px)/1.4 'Songti SC',SimSun,serif;margin:.6em 0 .25em}h2{font-size:22px;line-height:1.45;margin-bottom:10px}a{color:#006963;text-underline-offset:3px}button,select{font:inherit;color:inherit;background:transparent;border:1px solid #9bafaa;padding:6px 14px;cursor:pointer;border-radius:5px}button[aria-pressed=true]{background:#173b44;border-color:#173b44;color:white}button:hover,select:hover{outline:1px solid #40756f}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c37029}nav{margin:26px 0 0;gap:0}nav button{font-size:17px;font-weight:bold;border:0;border-radius:6px 6px 0 0;flex:1;padding:12px 4px;color:#3e5256}article{background:#fff;border:1px solid #d7dedb;border-top:4px solid #173b44;padding:clamp(15px,3vw,32px)}footer{margin-top:22px;letter-spacing:0}.label,small{color:#496168;font-size:14px}small{display:block;margin-top:16px}strong{color:#006a60;font-size:1.08em}output{color:#00675c;font-weight:700}input[type=range]{width:100%;accent-color:#08796c;margin:14px 0 0;cursor:ew-resize}section{margin-top:16px}figure{margin:18px 0 12px;display:flex;height:156px;gap:1.65%;border-bottom:1px solid #99abaa;align-items:end;padding:0 1%}figure div{flex:1;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;height:100%;font-weight:600;color:#22605d}figure i{display:block;background:#148376;border-radius:3px 3px 0 0}figure div:first-child i{background:#b85f2f}figure div:first-child{color:#a34f21}.note{border-left:3px solid #157269;background:#eef6f4;padding:14px 18px;margin-top:20px}.group{gap:6px;justify-content:flex-start}.group button{padding:4px 10px;font-size:15px}.matrix{display:flex;gap:5px;flex-wrap:wrap;margin:12px 0 22px}.matrix i{width:15px;height:15px;background:#d9e0e1;border-radius:50%}.matrix i.on{background:#08796c}.bar{height:15px;border-radius:2px;background:#e7ecec;margin:6px 0 12px}.bar i{background:#138174;display:block;height:100%}.metric{font-size:30px;line-height:1.5;color:#01695d}#quick{margin-top:12px}.bar:last-child i{background:#a26435}select{max-width:100%;padding:5px;font-size:15px}
+@media(max-width:570px){body{font-size:15px}main{margin-top:18px}nav button{font-size:15px}h2{font-size:19px}figure{font-size:13px;height:130px}.group button{font-size:14px}.row{gap:7px}.matrix i{width:12px;height:12px}.note{padding:10px 12px}header{gap:2px;font-size:13px}footer{gap:7px}}
+h1,h2{text-wrap:balance}
+</style>
+<main>
+<header><b>纳米抗体影像研究　/　RT4 与 FDG</b><span>本地复核　2026.12.24</span></header>
+<h1>多检出 240 处，涉及几个人？</h1>
+<p>10 人在一周内接受两项检查。按正文和补表 2，RT4 检出 358 处，FDG 检出 118 处。图 6A 存在计数冲突，下列计算采用补表口径。</p>
+<nav aria-label="分析问题"><button aria-pressed="true">检出人数</button><button aria-pressed="false">新增病灶</button><button aria-pressed="false">共同病灶</button></nav>
+<article>
+<h2>已知 1 人多了 10 处，其余 9 人共多了 230 处</h2>
+<p>如果没有单人上限，能确定的范围为 <strong>2 至 10 人</strong>。拖动滑块，看看什么条件可以保证至少 6 人检出更多。</p>
+<section><div class="row"><label for="cap">假设其余每人最多新增</label><output id="cc"></output></div>
+<input type="range" id="cap" min="26" max="230" value="230">
+<div class="row label"><span>26 处</span><span>230 处</span></div></section>
+<div class="group" id="quick"><button>26</button><button>57</button><button>58</button><button>230</button></div>
+<figure id="bars" aria-label="新增病灶数的合成分配，每根柱代表一人"></figure>
+<p class="label">橙色为原文实例的净增数。绿色为将其余新增数尽量集中到少数人身上的合成分配。纵轴随上限调整。</p>
+<div class="note" id="capmsg" aria-live="polite"></div>
+<small>假设每个 FDG 检出灶都在 RT4 中有一一对应。低于 26 处的上限无法容纳 230 处。检出更多不代表分期改变、治疗获益或多确诊了相同数量的病灶。</small>
+</article>
+<article hidden>
+<h2>新增病灶的摄取值，至少能超过多少个 FDG 读数？</h2>
+<p>只用补表 2 的病灶数、均值和标准差即可保守计算，无需读取图中散点。</p>
+<section class="row"><div class="group" id="site"><button>淋巴结</button><button>骨</button></div>
+<div class="group" id="measure"><button>SUVmax</button><button>TBR</button></div></section>
+<section><div class="row"><label for="rank">每处需严格超过的同部位 FDG 读数</label><output id="rr"></output></div>
+<input type="range" id="rank" min="1" max="41" value="37"></section>
+<div class="group" id="rquick"><button>中位数</button><button>至少九成</button><button>全部</button></div>
+<section><div class="row"><span id="pool"></span><output class="metric" id="atleast"></output></div>
+<div class="matrix" id="matrix" aria-hidden="true"></div></section>
+<div class="note" id="readout" aria-live="polite"></div>
+<small>每圆代表一处额外检出，绿色表示能保证的最低数量，顺序与真实病例无关。SUVmax 为最大标准化摄取值，TBR 为靶本比。这里比较的是不同病灶的读数，不能判断病理真假。</small>
+</article>
+<article hidden>
+<h2>同一处病灶，两种检查谁的摄取更高？</h2>
+<p>以下结果有前提。图 6C 每个标记各自代表一个不同的共同病灶，并来自补表推算的 118 对。图注没有写出散点总数。</p>
+<section class="row"><label for="mode">标记半径上限与刻度误差</label><select id="mode" aria-label="选择读图容差方案"></select></section>
+<section id="bounds"></section>
+<div class="note" id="mean" aria-live="polite"></div>
+<small>条形均为各自的下界，不能相加。灰色表示这项计算没有判定方向。即使某些点完全遮挡，两个相距超过直径的证据像素也不可能来自同一个点。另用深蓝像素分摊权重复核，主容差下可保证至少 81 个标记支持 RT4 更高。</small>
+</article>
+<footer><a href="研究结果.md">研究报告与限制条件</a><a href="README.md">复算说明</a><a href="https://link.springer.com/article/10.1186/s12916-025-04589-8" rel="noreferrer">Long 等原文 ↗</a></footer>
+</main>
+<script>
+const data={"ranks":{"SUV":[[27,26,26,26,25,25,25,25,24,24,24,24,23,23,23,23,22,22,22,22,21,21,21,20,20,20,19,19,18,18,17,16,15,14,13,11,9,6,2,0,0],[8,3,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],"TBR":[[14,13,13,13,12,12,12,12,12,11,11,11,11,10,10,10,10,9,9,9,9,8,8,8,7,7,7,6,6,5,4,4,3,2,1,0,0,0,0,0,0],[5,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]]},"markers":[{"radius":7,"error":2,"strict":false,"counts":{"any":103,"higher":97,"double":59,"lower":2},"max_required_FDG_ss":198.59076200618114,"n_for_sum":103,"suv_sum":1540.5494505494505,"common_mean_min":13.055503818215684,"pair_gap_min":8.300503818215683,"sites_lower":[10.720056004224972,6.559155130583702],"bone_mean_max":14.29905395293801,"node_lower_quadratic":14.254539384655146,"unique_mean_max":11.518335622710623,"common_minus_unique_min":1.53716819550506,"identity_failures_tolerated":{"above_FDG":37,"above_all_RT4":2},"higher_min_by_site":[20,56]},{"radius":7,"error":2,"strict":true,"counts":{"any":97,"higher":90,"double":57,"lower":1},"max_required_FDG_ss":194.64869479306637,"n_for_sum":97,"suv_sum":1486.6153846153845,"common_mean_min":12.598435462842243,"pair_gap_min":7.843435462842242,"sites_lower":[9.404590981442874,5.942628799771657],"bone_mean_max":14.29905395293801,"node_lower_quadratic":13.14126259176163,"unique_mean_max":11.743060897435898,"common_minus_unique_min":0.855374565406345,"identity_failures_tolerated":{"above_FDG":34,"above_all_RT4":1},"higher_min_by_site":[13,49]},{"radius":6,"error":0,"strict":false,"counts":{"any":111,"higher":108,"double":68,"lower":2},"max_required_FDG_ss":209.99684726552002,"n_for_sum":109,"suv_sum":1658.5714285714287,"common_mean_min":14.055690072639225,"pair_gap_min":9.300690072639226,"sites_lower":[13.598640834029316,7.730555159126587],"bone_mean_max":14.29905395293801,"node_lower_quadratic":16.568759712705546,"unique_mean_max":11.02657738095238,"common_minus_unique_min":3.0291126916868443,"identity_failures_tolerated":{"above_FDG":43,"above_all_RT4":5},"higher_min_by_site":[31,67]},{"radius":8,"error":3,"strict":false,"counts":{"any":97,"higher":89,"double":57,"lower":1},"max_required_FDG_ss":191.3084435098092,"n_for_sum":97,"suv_sum":1470.2637362637363,"common_mean_min":12.459862171726579,"pair_gap_min":7.704862171726578,"sites_lower":[9.005770289939258,5.800485229056657],"bone_mean_max":14.29905395293801,"node_lower_quadratic":12.884994643681834,"unique_mean_max":11.811192765567766,"common_minus_unique_min":0.648669406158813,"identity_failures_tolerated":{"above_FDG":33,"above_all_RT4":1},"higher_min_by_site":[12,48]},{"radius":9,"error":4,"strict":false,"counts":{"any":90,"higher":84,"double":54,"lower":0},"max_required_FDG_ss":180.24347006181134,"n_for_sum":89,"suv_sum":1359.098901098901,"common_mean_min":11.517787297448315,"pair_gap_min":6.762787297448314,"sites_lower":[6.294432846894496,4.788354502640217],"bone_mean_max":14.29905395293801,"node_lower_quadratic":10.876865838688918,"unique_mean_max":12.274379578754578,"common_minus_unique_min":-0.7565922813062643,"identity_failures_tolerated":{"above_FDG":28,"above_all_RT4":-1},"higher_min_by_site":[7,43]},{"radius":10,"error":4,"strict":false,"counts":{"any":82,"higher":75,"double":50,"lower":0},"max_required_FDG_ss":172.7057892905133,"n_for_sum":82,"suv_sum":1256.7032967032967,"common_mean_min":10.65002793816353,"pair_gap_min":5.8950279381635315,"sites_lower":[4.672075949309402,3.8935350363921795],"bone_mean_max":14.29905395293801,"node_lower_quadratic":9.541480104080454,"unique_mean_max":12.70102793040293,"common_minus_unique_min":-2.050999992239399,"identity_failures_tolerated":{"above_FDG":24,"above_all_RT4":-1},"higher_min_by_site":[0,34]}]};
+const id=x=>document.getElementById(x),all=x=>Array.from(document.querySelectorAll(x));
+function buttons(sel,fn){all(sel+' button').forEach((b,j)=>b.onclick=()=>fn(j,b))}
+function mark(sel,i){all(sel+' button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i))}
+buttons('nav',j=>{mark('nav',j);all('article').forEach((a,k)=>a.hidden=j!==k)})
+function counts(){
+ const cap=+id('cap').value,vals=[10];let rem=230
+ for(let i=0;i<9;i++){vals.push(Math.min(rem,cap));rem-=vals.at(-1)}
+ let n=vals.filter(x=>x).length
+ id('cc').textContent=cap+' 处';mark('#quick',[26,57,58,230].indexOf(cap))
+ id('bars').innerHTML=vals.map(v=>'<div>'+v+'<i style="height:'+79*v/cap+'%"></i></div>').join('')
+ id('capmsg').innerHTML='在此假设下，至少 <strong>'+n+' 人</strong>检出更多。'+(n>=6?'这足以确定超过一半。':'仍有可能只有一半或更少的人检出更多。')+' 临界值在 57 和 58 处之间。'
+}
+buttons('#quick',(j,b)=>{id('cap').value=b.textContent;counts()});id('cap').oninput=counts;counts()
+let site=0,meas=0
+function rank(){
+ const label=meas?'TBR':'SUV',k=+id('rank').value,arr=data.ranks[label][site],f=arr.length,val=arr[k-1],n=site?172:68
+ mark('#site',site);mark('#measure',meas);mark('#rquick',[Math.ceil(f/2),Math.ceil(.9*f),f].indexOf(k))
+ id('rr').textContent=k+' / '+f;id('pool').textContent=n+' 处 RT4 额外检出中';id('atleast').textContent='至少 '+val+' 处'
+ id('matrix').innerHTML=Array.from({length:n},(_,i)=>'<i class="'+(i<val?'on':'')+'"></i>').join('')
+ id('readout').textContent=val?'至少 '+val+' 处的 '+(meas?'TBR':'SUVmax')+' 各自高于 '+f+' 个同部位 FDG 读数中的至少 '+k+' 个。':'仅用这组界限，无法保证有任何一处达到这个门槛。实际数量可能大于零。'
+}
+function chooseRank(i){const f=site?77:41;id('rank').max=f;id('rank').value=[Math.ceil(f/2),Math.ceil(.9*f),f][i];rank()}
+buttons('#rquick',chooseRank);buttons('#site',j=>{site=j;chooseRank(1)});buttons('#measure',j=>{meas=j;rank()});id('rank').oninput=rank;rank()
+const mode=id('mode')
+data.markers.forEach((m,i)=>mode.add(new Option(m.radius+' px　±'+m.error+' px'+(i===0?'　主分析':m.strict?'　仅精确深蓝色':''),i)))
+const down=x=>(Math.floor(x*100)/100).toFixed(2)
+function plot(){
+ const m=data.markers[mode.selectedIndex], c=m.counts;
+ id('bounds').innerHTML=[['RT4 高于 FDG',c.higher],['RT4 严格超过 FDG 两倍',c.double],['FDG 高于 RT4',c.lower]].map(([s,v])=>'<div class="row"><span>'+s+'</span><strong>至少 '+v+' / 118</strong></div><div class="bar"><i style="width:'+100*v/118+'%"></i></div>').join('')
+ id('mean').innerHTML='共同灶的 RT4 平均 SUVmax 至少为 <strong>'+down(m.common_mean_min)+'</strong>，FDG 均值为 4.75。'+(m.common_minus_unique_min>0?'共同灶的 RT4 均值比新增灶至少高 '+down(m.common_minus_unique_min)+'。':'当前容差下，无法确定共同灶与新增灶之间的 RT4 均值高低。')
+}
+mode.onchange=plot;plot()
+</script></html>

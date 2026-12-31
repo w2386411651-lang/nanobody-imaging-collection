@@ -1,0 +1,8 @@
+{
+ "packets": 123,
+ "node": 7472,
+ "curves_paired": 387,
+ "robust_pairs": 18,
+ "exclusions": 3,
+ "log_edges": 25
+}

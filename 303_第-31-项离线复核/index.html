@@ -1,0 +1,135 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>同样的读数，配对方式能否改变结论？</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+button{font:inherit;padding:3px 12px;background:white;border:1px solid #91aca7;border-radius:5px;color:#155049;cursor:pointer}button:hover{background:#dcf2e8}
+output{display:block;margin:5px auto;text-align:center}.num{font-variant-numeric:tabular-nums} .warn{color:#97411e} .fig{max-width:655px;margin-inline:auto}
+@media(max-width:560px){.fig{margin:16px -8px;width:calc(100% + 16px)}.trio b{font-size:18px}th,td{font-size:11.5px;padding:6px 2px}.trio>div{font-size:13px}table{line-height:1.55}article{overflow-wrap:anywhere}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期研究　31</b><span>01　两行就能判定　 ·　 2026.12.28</span></header>
+<h1>读数不变，只换配对就能改变结论吗？</h1>
+<p class="lead">在一组抗 PD-L1 纳米抗体的公开数据中，每个浓度都有三个读数。半高点指曲线从基线升到自身净平台高度一半时的模型浓度。三条曲线能否共用一个半高点？在下述设定中，答案完全取决于两行最低值是否连在一起。</p>
+<div class="actions"><label for="order">第 2 行的对应顺序　<select id="order"></select></label><button onclick="goP(0)">原表顺序</button> <button onclick="goP(1)">交换后两列</button><p class="small">1、2、3 分别指 Z、AA、AB 列。编号表示第 4 行三列各自连接第 2 行哪一列。图中连线是配对假设。</p></div>
+<svg class="fig" viewBox="0 0 672 257" id="pgraph" role="img" aria-label="两个浓度各三个读数，比较两行最小值是否相连"></svg>
+<p class="small">取自 Hu 等图 2D，PV3 表的 Z 至 AB 列。浅绿色标出各行最低值。按原表顺序，AB4 与 AB2 在同一列。只要把 AB2 与 AA2 互换，各行的均值、标准差和所有读数仍不变，模型却不再有解。</p>
+<div class="trio"><div><b>10,077,696</b>跨行配对总数<br><span>忽略整列改名</span></div><div><b>3,359,232</b>有共同解的配对<br><span>恰好占三分之一</span></div><div><b>1 行</b>可改变原判断<br><span>只需交换两格</span></div></div>
+<h2>为什么可以从两行看出结果</h2>
+<p>其余八行仍然参与约束。先用全表推导出半高点必须落入的范围。若这两个最低值分开，范围就变空。若保持相连，可以给出一组共同基线与半高点，其他行怎样配都能解释。<strong>计算只判断模型相容性，不推断真实配对。</strong></p>
+<div class="note">固定 Hill 指数 2，各点向上下各放宽组内读数全距的 17%。原表没有零浓度，允许三条曲线共用一个未知基线，不限制各自净平台的比例。这一判据至少在 16.471% 至 17.030% 的放宽区间内成立。</div>
+<p class="small">来源　<a href="https://www.nature.com/articles/s42003-025-09222-1">Hu 等，Communications Biology</a>。原作者报告三次独立实验。这里检验只获得逐行读数、尚未确定列身份时的信息损失。</p>
+<footer><span>公开体外数据的二次分析　 ·　 本地审阅稿</span><b>01　/　04</b></footer></article>
+<article><header><b>纳米抗体　/　前期研究　31</b><span>02　另一组重复读数　 ·　 2026.12.28</span></header>
+<h1>在另一份表里，36 种关键配对只有 2 种通过</h1>
+<p>TNFR1 功能读数的一个编号块同时记录了零浓度与六个正浓度。固定第 34 行的列顺序，第 33、37 行各有六种顺序。其余三行任意排列都不改变下图的判断。</p>
+<div class="actions"><label for="left">第 33 行　<select id="left"></select></label><label for="right">第 37 行　<select id="right"></select></label><button onclick="goT(0,0)">原表</button> <button onclick="goT(2,1)">可行例子</button></div>
+<svg class="fig" viewBox="0 0 670 318" id="tgraph" role="img" aria-label="两个浓度的六乘六排列矩阵"></svg>
+<output id="response" aria-live="polite"></output>
+<p class="small">1、2、3 依次代表 N、O、P 列。绿色表示三条曲线可以共用同一半高点，叉号表示不行。橙框是当前组合。第 33 行取 213，且第 37 行取 132 或 231 时通过。</p>
+<h2>哪些测量参与了这个判断</h2>
+<p>这是 Liu 等图 2 的一组双价纳米抗体读数，取第二个编号块的三列。零点固定在原表三读数平均值。对下降型信号取反，Hill 指数为 1，净平台之比最多 2.5 倍。与上一页相同，各点放宽全距的 17%。</p>
+<table><thead><tr><th>要求</th><th>至少一种顺序可行</th><th>按原列顺序可行</th><th>全部顺序都可行</th></tr></thead><tbody><tr><td>所需放宽量</td><td>16.958%</td><td>17.290%</td><td>17.306%</td></tr></tbody></table>
+<p><strong>432 / 7,776</strong> 种跨行配对可行，原列顺序不可行。整列改名无关紧要，从原表出发至少重排两行才可能改变判断。放宽量稍有变化，结果就可能不同。</p>
+<p class="small">在 16.960% 至 17.008% 之间，图中的两种可行组合保持不变。配对数只描述不同排列。没有假设所有排列机会均等，也没有把重新排列的示例当作原始实验。</p>
+<footer><span>原表 Figure2g-j　 ·　 N 至 P 列　 ·　 第 31 至 37 行</span><b>02　/　04</b></footer></article>
+<article><header><b>纳米抗体　/　前期研究　31</b><span>03　外部复核　 ·　 2026.12.28</span></header>
+<h1>先前发现的三组冲突，这次没有复现</h1>
+<p>上一项研究发现，CFTR 的 T27 三块读数可能两两都允许同一半高点，三块合在一起却无法共用。新来源中，TNFR1 表格有三个编号块，能够按事前规则复核。</p>
+<h2>把每个编号块作为一条曲线</h2>
+<table><thead><tr><th>原表分组</th><th>主 · 指数 1</th><th>主 · 指数 2</th><th>次 · 指数 1</th><th>次 · 指数 2</th></tr></thead><tbody>
+<tr><td>huNb1</td><td>3 / 是</td><td>3 / 是</td><td>3 / 是</td><td>3 / 是</td></tr>
+<tr><td>huNb21</td><td>3 / 是</td><td>3 / 是</td><td>3 / 是</td><td>3 / 是</td></tr>
+<tr><td>huNb1-huNb1</td><td>3 / 是</td><td>0 / 否</td><td>3 / 是</td><td>2 / 否</td></tr>
+<tr><td>常规抗体对照</td><td>0 / 否</td><td>1 / 否</td><td>0 / 否</td><td>3 / 是</td></tr>
+<tr><td>T27 旧资料</td><td>3 / 是</td><td>2 / 否</td><td>3 / 是</td><td class="warn">3 / 否</td></tr>
+</tbody></table>
+<p class="small">斜线前是通过的配对数，最多 3 对，后面为整组结果。每块固定自己的零点，以同一位置三列的最小到最大为基础区间。主设置最多换算 2.5 倍、两端各扩全距 17%。次设置为 2 倍、21%。</p>
+<div class="note"><strong>为何与第二页不同？</strong> 本页比较三个编号块，第二页只问其中一块内的三列能怎样配对。两种比较使用不同的数据层级，结论可以同时成立。</div>
+<h2>复核时还应知道的三个细节</h2>
+<p><strong>① 重复的数字。</strong> huNb1 第 1 块和第 3 块的 8 行里，有 6 行的三列按原顺序完全相同。另有 1 行三格都相差 2,000。不能仅凭编号认定它们提供了完全独立的信息。</p>
+<p><strong>② 汇总值。</strong> 90 处均值和样本标准差中有 89 处与三列吻合。V15、W15 与 T15、U15 两数的计算吻合。只在此处改用两数，主复核结论保持不变。</p>
+<p><strong>③ 浓度标记。</strong> 常规抗体对照有两列单位。两列的比例在第 44 行与后续行不同。直接改用另一整列，四种设置均能拟合。原始记录才能确定该采用哪一列。</p>
+<p class="small">来源　<a href="https://www.nature.com/articles/s42003-026-10706-x">Liu 等，TNFR1</a>　·　<a href="https://www.nature.com/articles/s41467-019-10714-y">Sigoillot 等，CFTR</a>。表内数值关系未说明数据生成过程，也不足以评价原文的其他实验。</p>
+<footer><span>新来源按原 nM 列复核　 ·　 T27 只作内部对照</span><b>03　/　04</b></footer></article>
+<article><header><b>纳米抗体　/　前期研究　31</b><span>04　如何处理身份不明的重复列　 ·　 2026.12.28</span></header>
+<h1>怎样判断列顺序是否重要？</h1>
+<p>每行从小到大排序，给出了至少一种顺序可行的检验。再把不同浓度行间最不利的两个数逐一比较，就能判断所有顺序是否都可行。两种检验一过一不过时，才有必要追查配对关系。</p>
+<h2>所有结果都按指定设定报告</h2>
+<table><thead><tr><th>基线条件</th><th>指数</th><th>全部通过</th><th>全部不通过</th><th>依赖配对</th></tr></thead><tbody>
+<tr><td>固定零点 · 主</td><td>1</td><td>20</td><td>5</td><td>2</td></tr><tr><td>固定零点 · 主</td><td>2</td><td>18</td><td>8</td><td>1</td></tr>
+<tr><td>固定零点 · 次</td><td>1</td><td>23</td><td>4</td><td>0</td></tr><tr><td>固定零点 · 次</td><td>2</td><td>21</td><td>4</td><td>2</td></tr>
+<tr><td>共同基线未知</td><td>1</td><td>55</td><td>6</td><td>2</td></tr><tr><td>共同基线未知</td><td>2</td><td>53</td><td>8</td><td>2</td></tr>
+</tbody></table>
+<p class="small">固定零点的 27 组含三组沿用相邻图零点解释的敏感性对照。未知基线另含 36 组无实测零点的数据，限正浓度，放宽量 17%，允许任意正幅度。表内有复用数据、阴性对照及多种设置，不能当作独立样本估算发生率。</p>
+<h2>三列数字是否一定代表三个独立重复？</h2>
+<p>在另一篇受体研究的图 1e–g 源表中，共 9 组三列数、每组 12 行。把第三列减去前两列均值，9 组得到同一串偏差，按工作表行序最大差异小于 10⁻¹²。横坐标并非每组完全相同。</p>
+<p>因此按同一行号比较两组时，第三列带来的均值偏移相消。但各组内的标准差仍会改变。原始记录和处理说明才能解释这些数值关系。</p>
+<div class="note">固定指数和共同基线是推导条件。未知基线的情况也能化成两个变量上的直线约束。公开表格足以检验模型相容性，无法确认真实配对、亲和力或疗效。所有重排仅在副本中计算，原表保持不变。</div>
+<p class="small">来源　<a href="https://www.nature.com/articles/s41467-020-14889-7">Che 等，KOR</a>　·　<a href="https://www.nature.com/articles/s41467-026-80055-0">Kabir 等，受体结合</a>　·　<a href="https://www.nature.com/articles/s41467-024-52947-6">Yu 等，受体对照</a>　·　<a href="https://encyclopediaofmath.org/wiki/Helly_theorem">Helly 定理</a></p>
+<p class="web"><a href="output/pdf/nanobody_unpaired_zh.pdf">四页简报</a>　<a href="研究结果.md">完整报告</a>　<a href="theorem.md">证明</a>　<a href="ordering.csv">全表</a>　<a href="sources.md">原始资料</a>　<a href="README.md">复算</a></p>
+<footer><span>
+<script>const el=id=>document.getElementById(id),orders=['123','132','213','231','312','321'];
+const ok='#00695c',no='#a13f23',ink='#153948',gray='#526f78';
+const label=(x,y,t,c=ink,n=17,a='middle')=>'<text x="'+x+'" y="'+y+'" fill="'+c+'" font-size="'+n+'" text-anchor="'+a+'">'+t+'</text>';
+const box=(x,y,w,h,c,r=5,b='none',t=1)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'" stroke="'+b+'" stroke-width="'+t+'" rx="'+r+'"/>';
+function drawP(){
+ let q=orders[+el('order').value],pass=q[2]==='3',s='';
+ const x=[175,369,563],name=['Z','AA','AB'],p=['1.57483','1.59333','1.03543'],r=['1.80793','1.77733','1.70983'];
+ for(let i=0;i<3;i++){
+  let j=q[i]-1,c=i===2?(pass?ok:no):'#749399';
+  s+='<path d="M'+x[i]+' 76 C'+x[i]+' 128 '+x[j]+' 109 '+x[j]+' 162" fill="none" stroke="'+c+'" stroke-width="'+(i===2?5:2.5)+'"/>';
+ }
+ for(let i=0;i<3;i++){
+  s+=label(x[i],20,'原列 '+name[i],gray,16);
+  let b=i===2?'#d2f0e6':'#eff4f4';s+=box(x[i]-78,32,156,45,b)+label(x[i],61,p[i],i===2?ok:ink,20);
+  s+=box(x[i]-78,161,156,45,b)+label(x[i],190,r[i],i===2?ok:ink,20);
+ }
+ s+=label(38,60,'第 4 行',ink,17)+label(38,190,'第 2 行',ink,17);
+ s+=label(335,244,pass?'两行最低值配在一起，存在共同解':'两行最低值分开，无法共用半高点',pass?ok:no,21);
+ el('pgraph').innerHTML=s;el('pgraph').dataset.status=+pass
+}
+function drawT(){
+ let s='',c=+el('left').value,r=+el('right').value;
+ const x=i=>190+79*i,y=j=>61+41*j,pass=(i,j)=>i===2&&(j===1||j===3);
+ for(let i=0;i<6;i++){
+  s+=label(x(i),y(0)-31,orders[i],ink,17)+label(126,y(i)+6,orders[i],ink,17);
+  for(let j=0;j<6;j++){
+   let p=pass(i,j),sel=i===c&&j===r;
+   s+=box(x(i)-35,y(j)-17,70,34,p?ok:'#edf2f1',4,sel?'#ba5227':'none',sel?3:0);
+   s+=label(x(i),y(j)+6,p?'通过':'×',p?'#fff':'#749097',16);
+  }
+ }
+ s+=label(48,168,'第 37 行',gray,16)+label(385,306,'第 33 行的列顺序',gray,16);
+ el('tgraph').innerHTML=s;
+ el('response').textContent='当前组合  '+orders[c]+' / '+orders[r]+'　'+(pass(c,r)?'有共同解':'无共同解');
+ el('response').style.color=pass(c,r)?ok:no;el('response').dataset.status=+pass(c,r)
+}
+for(let s of ['order','left','right']){
+ el(s).innerHTML=orders.map((o,i)=>'<option value="'+i+'">'+o+'</option>').join('');
+ el(s).onchange=s==='order'?drawP:drawT;
+}
+function goP(i){el('order').value=i;drawP()}
+function goT(i,j){el('left').value=i;el('right').value=j;drawT()}
+goP(0);goT(0,0)</script></body></html>

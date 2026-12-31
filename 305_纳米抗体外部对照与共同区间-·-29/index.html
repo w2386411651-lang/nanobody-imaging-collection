@@ -1,0 +1,141 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>判断纳米抗体结合曲线的横移 · 外部对照</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+body{background:#ecf0f5;color:#182e46}header{border-color:#28425a}header b,strong,.trio b,td b,output{color:#00595d}
+.trio>div,.note{background:#edf6f4}.note{border-color:#177274}.trio>div{border-color:#82b1ae}
+.trio b{font-size:32px}.legend{font-size:14px;display:flex;flex-wrap:wrap;gap:8px 22px;color:#006064}.rust{color:#ac451e}.lilac{color:#6c56a3}
+input{width:100%;display:block;accent-color:#006769;cursor:pointer}.actions{padding:13px 16px;border-color:#c5d7d6}.actions label{margin:3px 12px 5px 0}
+nav{display:flex;flex-wrap:wrap;gap:8px 14px}.fig{margin:10px 0}.sub{font-size:14px;line-height:1.65;color:#47616c}td,th{font-variant-numeric:tabular-nums}
+@media screen and (max-width:600px){.trio b{font-size:21px}.trio span{font-size:11px}.legend{font-size:12px;gap:3px 10px}td,th{font-size:12px}.sub{font-size:13px}}
+@media print{body{background:white}.trio b{font-size:31px}.legend{font-size:13px}.sub{font-size:13.5px}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期研究　29</b><span>公开体外读数再分析　　2026.12.28</span></header>
+<h1>曲线只能向右移，信号却可以不升</h1>
+<p class="lead">同一个纳米抗体，在目标受体与三种背景受体之间做比较。按全曲线判断，三组都只容许向右对齐。但在双方共同覆盖的浓度区间内，三组信号可以同时持平，也可以同时上升。</p>
+<div class="trio"><div><b>21 / 24</b><span>两套解完全相同的拟合点</span></div><div><b>80 倍</b><span>共同覆盖的正浓度跨度</span></div><div><b id="ceil">16.42%</b><span>锁定其余点后的共同上限</span></div></div>
+<h2>只改变每条背景曲线最后一个拟合值</h2>
+<div class="legend"><b>━　最大共同上升</b><span class="rust">┅　共同区间持平</span><span class="lilac web">●　当前选择</span></div>
+<svg class="fig" id="plot" viewBox="0 0 680 240" role="img" aria-label="三个背景对照经换算后重合。四个节点中只有最后一点在两套解之间改变。"></svg>
+<p class="small">横轴按对数显示，目标曲线首个正浓度记作 1。纵轴扣除零点、按目标曲线原始极差归一。三条背景曲线换算后重合。点是模型允许的取值，连线为一种插值。平坦解的高度大于零，其上升量为零。</p>
+<div class="actions"><label for="preset">模型条件　<select id="preset"><option value="0">主设置　H=2.5，d=17%</option><option value="1">次设置　H=2，d=21%</option></select></label><label for="blend">上升幅度　<output id="rise"></output></label><input id="blend" type="range" min="0" max="100" step="1" value="50">
+<p class="small" id="note1"></p></div>
+<h2>这个反例说明了什么？</h2>
+<p>原论文指出，这三种受体的结合信号没有超过未转染细胞背景。整体方向仍能由其他浓度点确定。因此只看横移方向，无法判断两侧是否都有足够的特异结合信号可用于比较效价。</p>
+<p class="note">默认主设置下的 16.42% 是固定其余 21 个拟合值时，三组能同时达到的上限。若让目标曲线前两个正浓度点及背景曲线也可重新拟合，共同上升幅度能达到 25.07%。原始读数始终不变。</p>
+<p class="small">数据来自 Yu 等图 1b。默认图示倍率 r=125 是可行例子，未估计真实亲和力。主设置把同一浓度下重复列的范围向两端各放宽整条曲线极差的 17%，纵轴相对换算倍数在 0.4 至 2.5 之间。</p>
+<footer><span>外部数据检验　·　仅供本地审阅</span><span>01　/　04</span></footer></article>
+<article><header><b>01　/　独立来源与对照</b><span>两篇直接结合研究　·　21 条曲线　·　377 个可用读数</span></header>
+<h1>18 对比较中，3 对同时满足两个条件</h1>
+<p>第一个条件是即使允许零点在放宽范围内变化，也只能向一个方向对齐。第二个条件是把零点固定为原有读数的均值后，仍然能让整个共同区间完全平坦。两条曲线须连续、非降，允许平台。</p>
+<table><thead><tr><th>比较对象</th><th>配对数</th><th>固定零点有解</th><th>可平坦</th><th>两条件同时成立</th></tr></thead><tbody>
+<tr><td>目标受体与四组背景</td><td>4</td><td>4</td><td>4</td><td><b>3</b></td></tr>
+<tr><td>四组背景之间</td><td>6</td><td>6</td><td>6</td><td>0</td></tr>
+<tr><td>另一研究的受体与空载体</td><td>6</td><td>5</td><td>5</td><td>0</td></tr>
+<tr><td>阴性纳米抗体的受体与空载体</td><td>2</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td><b>合计</b></td><td>18</td><td>16</td><td>16</td><td><b>3</b></td></tr></tbody></table>
+<p class="small">主、次设置在这四行的计数一致。符合条件的三对共用一条目标曲线。另一个团队的 8 对没有重现这两个条件的组合。18 对共享部分数据，不能按 18 次独立实验计算发生率。</p>
+<h2>这 3 对对放宽范围有多敏感？</h2>
+<p>固定换算上限 H=2.5。下表每行独立求解，d 从小到大变化。左端是第一次允许完全平坦的放宽量，右端是第一次可以不移或向左移的放宽量。左端包含，右端不包含。</p>
+<table><thead><tr><th>与 μOR 比较</th><th>允许平坦起点</th><th>唯一方向失效点</th><th>主设置最大上升</th></tr></thead><tbody>
+<tr><td>δOR</td><td>2.70%</td><td>22.03%</td><td>40.11%</td></tr>
+<tr><td>κOR</td><td>1.11%</td><td>28.64%</td><td>25.07%</td></tr>
+<tr><td>NOPR</td><td>1.39%</td><td>21.10%</td><td>40.71%</td></tr>
+<tr><td>未转染细胞</td><td>5.14%</td><td>9.17%</td><td>95.48%</td></tr></tbody></table>
+<p class="sub">三种其他受体在约 2.70% 至 21.10% 之间均有上述现象。未转染细胞在 d=17% 时已容许不移。单对上限逐一优化，第一页展示的是多对共用同一套拟合值的更强约束。</p>
+<p class="note">改用各浓度的重复均值作为点值时，主设置下符合者从 3 对变为 4 对。另做 31 对同一条件的列间比较，均未同时符合两项条件。结果依赖于如何处理重复读数。</p>
+<footer><span>Yu 等，图 1b　·　Harvey 等，补充图 5A–H</span><span>02　/　04</span></footer></article>
+<article><header><b>02　/　零点对判断的影响</b><span>Schlimgen 等　·　图 1d　·　功能读出</span></header>
+<h1>只放开零点，15 对都允许持平</h1>
+<p>另一项研究报告，不同纳米抗体背景下，受体对配体的响应曲线发生横移。这里把六条曲线两两比较。横轴是配体浓度，原表提供均值和标准误，用于检查分析规则。</p>
+<h2>逐步允许零点偏离原表的均值</h2>
+<p>正浓度读数的容许范围和纵轴换算始终不动。给两边的零点各自留出本侧极差 e 倍的空间，允许它们在各自范围内独立变化。图中每一格为一对曲线第一次能够完全持平时所需的 e。</p>
+<svg class="fig" id="matrix" viewBox="0 0 680 226" role="img" aria-label="六个水平两两比较，15 对首次可平坦的零点容许偏移约为各自极差的 5.41% 至 8.42%。"></svg>
+<div class="actions"><label for="shift">零点容许偏移　<output id="pct"></output></label><label for="shift">可完全持平　<output id="many"></output></label>
+<input id="shift" type="range" min="0" max="1700" step="1" value="700"><p class="small">绿色表示在当前偏移限度内允许持平。切换第 1 页的主、次设置可查看另一组结果。</p></div>
+<p class="small">0 为无纳米抗体背景，1 至 5 为原表随后五个背景水平。默认色块按允许偏移 7% 示意，格内为各对的首次可行值。按原始精度判定，显示值按三位小数四舍五入。</p>
+<table><thead><tr><th>主设置下的零点规则</th><th>允许完全持平</th><th>共同区间必须上升</th></tr></thead><tbody>
+<tr><td>零点固定为表内均值</td><td>0 / 15</td><td>15 / 15</td></tr>
+<tr><td>与其他读数一样放宽 17%</td><td>15 / 15</td><td>0 / 15</td></tr>
+<tr><td>移除零行，自由换算</td><td>15 / 15</td><td>0 / 15</td></tr></tbody></table>
+<div class="note"><strong>主设置下，最早改变发生在 5.41%，最晚在 8.42%。</strong>　若把两侧空间各按本侧零行报告的标准误计算，则各对所需倍数在 3.52 至 5.37 之间。这只比较量级，不能当作显著性检验。</div>
+<p class="small">固定零点时，每对共同上升比例的下限最低约为 7.39%。这与能否判定唯一方向是两个问题。主设置下允许自由基线后，13 对允许不移，其余 2 对虽不能不移，但两个方向都有解。原文使用特定曲线模型。</p>
+<footer><span>敏感性分析　·　同一组均值的 15 种比较</span><span>03　/　04</span></footer></article>
+<article><header><b>03　/　判定方法和证据范围</b><span>有理数计算　·　独立线性规划复核</span></header>
+<h1>判断能否完全持平，可以先看两端</h1>
+<p>假定两条曲线的正浓度范围都从 a 到 b，横轴对齐后必须至少共同覆盖两倍浓度。当第二条曲线向右移时，其位置在比较前要除以横移倍率。</p>
+<h2>为什么只需查首尾各一段？</h2>
+<p>如果已经有平坦解，继续把第二条曲线向左对齐，重叠的范围会缩小。原来必须相等的点只会变少，保留原来的拟合值仍然可行。直到重叠恰好跨两倍时，只剩两端必须对齐。</p>
+<div class="note"><strong>第一条看 a 至 2a，第二条看 b/2 至 b。</strong>　先检查各条曲线能否非降，并让指定端段取同一高度。再检查两段扣除零点后的可行高度能否通过允许的倍数换算相等。左移时交换两条曲线。</div>
+<p>如果没有实测零点，截距可以自由变化，且两端各只含一个采样点，那么单条曲线只要能分别满足非降要求，就一定存在这个方向的平坦解。这说明漏掉零点有时会直接改变问题的答案。</p>
+<h2>复核做到了哪一步？</h2>
+<table><thead><tr><th>核对对象</th><th>规模</th><th>结果</th></tr></thead><tbody>
+<tr><td>主表逐段分类</td><td>2,212 个区间和端点设置</td><td>两种算法一致</td></tr>
+<tr><td>可行范围的上下端</td><td>1,528 个值</td><td>最大差小于 2.23 × 10⁻¹⁶</td></tr>
+<tr><td>两端判据与逐段判定</td><td>424 组设置</td><td>完全一致</td></tr>
+<tr><td>全部分析的逐点构造</td><td>758 套</td><td>通过原值和次序检查</td></tr></tbody></table>
+<p class="sub">这项简化限于两条曲线起止范围相同、其他约束不随本对倍率改变的情况。起止范围不同时可能漏解，完整证明附有反例。</p>
+<h2>如何使用这个结论</h2>
+<p>报告横移时，应同时给出共同区间上的最小和最大上升，以及零点怎样处理。主分析检验的是特异性对照，还没有外部数据直接复现 CFTR 同一抗原两种状态的结果。没有发现新药物或确立临床效应。</p>
+<p class="small">资料均来自 Nature Communications。<a href="https://www.nature.com/articles/s41467-024-52947-6">Yu 等，2024</a>　·　<a href="https://www.nature.com/articles/s41467-026-72093-5">Harvey 等，2026</a>　·　<a href="https://www.nature.com/articles/s41467-024-49000-x">Schlimgen 等，2024</a>　·　<a href="https://www.nature.com/articles/s41467-024-48536-2">Rödström 等，2024</a>。端段证明、共享拟合与零点阈值是见到初步数据后的追加分析。</p>
+<nav class="actions"><a href="output/pdf/nanobody_overlap_zh.pdf">四页简报</a><a href="研究结果.md">研究报告</a><a href="theorem.md">数学证明</a><a href="locked.csv">24 点明细</a><a href="ranges.csv">全部比较</a><a href="anchors.csv">零点边界</a><a href="sources.md">原表索引</a><a href="README.md">复算</a></nav>
+<footer><span>独立程序核对计算　·　同一批读数未重复计为新增实验</span><span>04　/　04</span></footer></article>
+<script>
+const DB=[{"K":8.284141327483958,"P":24.007529675000004,"D":95.756558,"tbl":[["01",7.081311212607979,4.307247046932604],["02",8.424964745126276,4.638136703243192],["03",8.260101319308308,4.927227879633445],["04",7.156214217755001,4.3131193956875284],["05",7.079176138731165,4.1538712710368415],["12",6.774448056404478,4.104318726008765],["13",6.607423037423427,4.371714447022793],["14",5.4892299407647105,3.6793643278480643],["15",5.411204355370787,3.5220342324131524],["23",8.28723043347014,5.253413206467433],["24",7.790197451367662,4.647445631320152],["25",7.713002148189988,4.47965646655609],["34",6.995499137564175,5.322172514623625],["35",6.917043077804168,5.086639706814132],["45",7.369007239062701,5.367748871552005]]},{"K":5.925135462143201,"P":19.981336620000004,"D":95.756558,"tbl":[["01",8.101101125365922,4.8950255370351154],["02",9.349295560205881,5.143563502050063],["03",9.169466765859786,5.543390001697803],["04",7.961934769650006,4.874009487487826],["05",7.877439372498149,4.671471518992491],["12",7.766343706249838,4.671108642645922],["13",7.583945360523973,5.055816710964455],["14",6.359359826743965,4.305600336493472],["15",6.273684210526359,4.10284264571999],["23",9.294117280548043,5.875452597961175],["24",8.602479947797722,5.215947918588153],["25",8.517924322061344,5.003072087653918],["34",7.884564466013821,6.016131500810356],["35",7.798690471038381,5.718689645316128],["45",8.423709768745963,6.171488544652452]]}], el=id=>document.getElementById(id)
+function label(x,y,s,size=14,col='#35536a',align='middle'){
+ return '<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+col+'" text-anchor="'+align+'">'+s+'</text>'}
+function draw(){
+ const obj=DB[+el('preset').value],a=obj.K*100/obj.D,b=obj.P*100/obj.D,c=a+(b-a)*el('blend').value/100
+ const xp=[1,8,10,80].map(v=>65+520*Math.log(v)/Math.log(80)),yp=v=>188-5.9*v
+ let s='<rect x="65" y="18" width="520" height="170" fill="#f0f7f6"/>'
+ for(let v of [0,5,10,15,20,25])s+='<path stroke="#cfdbda" d="M65 '+yp(v)+' h520"/>'+label(53,yp(v)+5,v+'%',14,undefined,'end')
+ for(let i=0;i<4;i++){
+ let x=xp[i];s+='<path d="M'+x+' 18V192" stroke="#c1cecf" stroke-dasharray="4 4"/>'+label(x,212,['目标 1','背景 8','目标 10','背景 80'][i],14,undefined,i===1?'end':i===2?'start':'middle')}
+ function line(v,color,dash,mode){
+ let p=xp.map((x,i)=>x+','+yp(i===3?v:a))
+ return '<g class="'+(mode?'web':'')+'"><polyline fill="none" stroke="'+color+'" stroke-width="3.2" stroke-dasharray="'+dash+'" points="'+p.join(' ')+'"/>'+xp.map((x,i)=>'<circle cx="'+x+'" cy="'+yp(i===3?v:a)+'" r="'+(mode?3:4.6)+'" fill="'+color+'"/>').join('')+'</g>'}
+ s+=line(b,'#006769','none',false)+line(a,'#b14c26','8 5',false)+line(c,'#765aa6','3 4',true)
+ s+=label(597,yp(b)+4,b.toFixed(2)+'%',15,'#006769','start')+label(597,yp(a)+4,a.toFixed(2)+'%',15,'#a54621','start')
+ el('plot').innerHTML=s+label(325,237,'对齐后相对浓度（倍）')
+ el('ceil').textContent=(b-a).toFixed(2)+'%';el('rise').textContent=(c-a).toFixed(3)+'%'
+ el('note1').textContent='起点保持在 '+a.toFixed(2)+'%，末点为 '+c.toFixed(2)+'%。三条背景曲线各自的末点同步变化。'
+ let e=+el('shift').value/100,m='',n=0
+ for(let i=0;i<5;i++){m+=label(49,64+35*i,'水平 '+i,14,undefined,'end')+label(117+i*119,25,'水平 '+(i+1),14)}
+ for(let [p,t,k]of obj.tbl){
+  let x=117+(+p[1]-1)*119,y=59+35*(+p[0]),ok=t<=e
+  n+=ok?1:0
+  m+='<g><title>水平 '+p[0]+' 与 '+p[1]+'，偏移 '+t.toFixed(4)+'% 或 '+k.toFixed(3)+' 倍标准误</title><rect x="'+(x-56)+'" y="'+(y-15)+'" width="112" height="30" rx="3" fill="'+(ok?'#126862':'#e4edf1')+'"/>'+label(x,y+5,t.toFixed(3)+'%',16,ok?'white':'#173b50')+'</g>'}
+ m+=label(72,194,'绿色为允许平坦的组合',14,'#076363','start')
+ el('matrix').innerHTML=m;el('many').textContent=n+' / 15';el('pct').textContent=e.toFixed(2)+'%'
+ el('shift').max=+el('preset').value===0?1700:2100
+ return [n,c-a]
+}
+for(let id of ['blend','preset','shift'])el(id).addEventListener('input',draw)
+function initial(){el('preset').value='0';el('shift').value=700;el('blend').value=50;draw()}
+window.addEventListener('beforeprint',initial);initial()
+</script></body></html>

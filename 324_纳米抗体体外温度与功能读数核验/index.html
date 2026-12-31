@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>纳米抗体前期研究 · 温度排名与结合功能</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+</style></head><body>
+<article>
+<header><b>纳米抗体　/　前期物性研究</b><span>体外数据复核　　2026.12.27</span></header>
+<h1>温差至少 5℃，排名还会相反吗？</h1>
+<p class="lead">会。根据一项 181 个纳米抗体的研究，若原文用全部可配对记录计算秩相关，<strong>至少有一对样品，更晚熔解的那个反而更早出现聚集，两项温差都至少为 5 °C。</strong></p>
+<div class="trio"><div><b>2,170</b>对以上严格反向<br><span>同值的比较不计入</span></div><div><b>418</b>对以上两项都跨箱<br><span>仅跨箱时仍可能很接近</span></div><div><b>239</b>对以上熔解跨箱<br><span>且聚集温差至少 5 °C</span></div></div>
+<p class="small">三项均为可保证的下限。范围逐步缩小，数字不能相加。共享样品的比较也不能当作独立试验。</p>
+<h2>再要求两项温度都拉开距离</h2>
+<table><thead><tr><th>聚集温度最高一档的处理</th><th>两项温差都至少 5 °C 的反向比较</th></tr></thead>
+<tbody><tr><td>允许同档内有不同读数</td><td><b>至少 1 对</b></td></tr>
+<tr><td>额外假设该档 81 条记录都同值</td><td><b>至少 6 对，涉及 12 个不同样品</b></td></tr></tbody></table>
+<p>原文将到量程上限仍未观测到聚集的样品记为 95 °C。第二行需要确认最高一档在计算中全部按同值处理。两行都只描述记录值，不推断超过上限后的真实温度。</p>
+<div class="actions">
+<label>配对行数 <select id="num"><option>173</option><option>174</option><option>175</option></select></label>
+<label><input type="checkbox" id="tie"> 最高一档同值</label><p aria-live="polite" id="change"></p>
+</div>
+<h2>两张直方图和一个相关系数，能算出什么？</h2>
+<p>原论文报告首次熔解温度与开始聚集温度的秩相关为 0.29。两张直方图的柱数分别合计 175 和 179，因此 181 个样品中有 173 至 175 个能配对。我们允许并列和未知的配对关系，逐一检查三种行数。</p>
+<p>每三个样品之间的排序会互相制约。利用这个约束，即使把并列也放进分母，严格反向比较仍至少占全部比较的 <strong>14.58%</strong>。</p>
+<p>每个温度箱宽 5 °C。若两个值中间留出一个完整箱，就能保证两者至少相差 5 °C。再假设所有这类反向比较都能由少数几行解释，检验整组是否还能满足原文的秩相关。290 组整数不等式排除了低于上表下限的情况。</p>
+<div class="note"><strong>这个结果排除了什么？</strong>　不能把全部反向比较归因于读数太近。现有汇总仍不能说明多数差异是否足够大，也没有给出具体样品身份。</div>
+<p class="small">适用条件为同一批样品、每列每个样品至多一条记录、使用全部共有行、并列取平均秩、相关按两位小数四舍五入。若原文另选子集，应重新计算。</p>
+<footer><span>资料　<a href="https://doi.org/10.1080/19420862.2026.2755649">Fricke 等，2026</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13772841/#f0003">图 3G、H</a></span><span>本地审阅　　01 / 02</span></footer>
+</article>
+<article>
+<header><b>纳米抗体　/　前期功能研究</b><span>另一篇论文　　10 条表格记录</span></header>
+<h1>熔解得更晚，结合功能就能保持更久吗？</h1>
+<p class="lead">另一篇论文给出了两组熔解温度和<strong>体外热失活半衰期</strong>。这个时间由剩余结合活性拟合，描述特定受热条件下的功能变化，与药物在人体内的半衰期无关。</p>
+<svg class="fig" viewBox="0 0 690 170" role="img" aria-labelledby="ct"><title id="ct">A 组中一对反向比较。熔解温度较低的一行，热失活半衰期 216 分钟。温度较高的一行只有 100 分钟。</title>
+<rect width="690" height="170" fill="#edf5f3"/>
+<g fill="#204651" font-size="14"><text x="20" y="27" font-weight="bold">A 组中差异最大的一对</text><text x="665" y="27" text-anchor="end">体外热失活半衰期　/　分钟</text>
+<text x="20" y="72">熔解温度较低</text><text x="20" y="114">熔解温度较高</text>
+<path stroke="#c4d8d5" d="M153 42V135 M313 42V135 M473 42V135 M633 42V135"/>
+<path stroke="#38645e" d="M153 42V135H633" fill="none"/>
+<rect x="153" y="53" width="432" height="26" fill="#066b61"/><rect x="153" y="95" width="200" height="26" fill="#a14d2c"/>
+<g font-family="Arial" font-weight="bold" font-size="17"><text x="594" y="72">216</text><text x="363" y="114">100</text></g>
+<g text-anchor="middle" font-family="Arial"><text x="153" y="154">0</text><text x="313" y="154">80</text><text x="473" y="154">160</text><text x="633" y="154">240</text></g></g></svg>
+<p>如果只用熔解温度预测时间，并坚持温度升高时预测值不能变小，这两行就无法同时拟合。即使平均分担倍数误差，所需倍数仍为 <strong>√(216 ÷ 100) ≈ 1.47</strong>。例如真实值为 100 时，允许的预测范围相当于约 68 至 147。</p>
+<h2>把表里的数都用上，再看结论有多稳</h2>
+<table><thead><tr><th>原表分组</th><th>反向比较</th><th>全部中心值</th><th>容许误差与舍入</th><th>再略去最有利的一行</th></tr></thead>
+<tbody><tr><td>A　7 行</td><td>16 / 21</td><td><b>1.470 倍</b></td><td>1.385 倍</td><td>1.112 倍</td></tr>
+<tr><td>B　3 行</td><td>2 / 3</td><td><b>1.130 倍</b></td><td>1.049 倍</td><td>1.000 倍</td></tr></tbody></table>
+<p class="small">倍数下限越接近 1，表格对这种预测方式的反证越弱。B 组另有一对温度并列。误差试算允许半衰期在表列 ± 范围内变化，两列另各加减半个末位单位。该范围不是置信区间。</p>
+<div class="actions">
+<label>预测随温度 <select id="dir"><option value="up">不下降</option><option value="down">不上升</option></select></label>
+<label>误差假设 <select id="mode"><option value="0">中心值</option><option value="1">表列误差与舍入</option><option value="2">两倍表列误差与舍入</option></select></label><p aria-live="polite" id="effect"></p>
+<p class="small"><a href="研究结果.md">完整说明</a>　<a href="证据与计算.md">数学推导</a>　<a href="README.md">复算入口</a>　<a href="output/pdf/nanobody_thermal_gaps_zh.pdf">两页 PDF</a></p></div>
+<h2>能否反过来说，熔解温度越高，功能就越差？</h2>
+<p>证据也不够。A 组还有 5 对方向一致的比较。允许反向预测时，A 组的中心值仍需要 1.169 倍误差。把表列误差放大到两倍并计入舍入后，两组都不能排除反向关系。样本少且有共同背景，不能推出普遍规律。</p>
+<div class="note"><strong>两份证据要分开看。</strong>　第一页的 181 个样品没有对应的热后结合读数。这里的 10 行不能代替那批数据，也不能用来推算临床疗效。</div>
+<p class="small">原作者已指出两个性质不总是同向。这里增加了误差下限和敏感性分析。AI 整理公开数据并计算，尚未经过独立研究者复核，无新增实验。</p>
+<footer><span>资料　<a href="https://doi.org/10.1093/jb/mvv082">Akazawa-Ogawa 等，2016</a>　·　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4882646/#mvv082-T1">表 I</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4882646/#mvv082-F6">图 6</a></span><span>本地审阅　　02 / 02</span></footer>
+</article>
+<script>
+const by=id=>document.getElementById(id);
+function refresh(){
+ const n=Number(by("num").value),i=n-173,m=[2170,2209,2249][i];
+ by("change").textContent="共有 "+n*(n-1)/2+" 对比较。至少 "+m+" 对严格反向，其中至少 "+[418,445,471][i]+" 对两项均跨箱，至少 "+[239,264,289][i]+" 对熔解跨箱且聚集至少相差 5 °C。两项均至少相差 5 °C 的反向比较至少有 "+(by("tie").checked?"6 对，且不共用样品。":"1 对。");
+ const sign=by("dir").value==="up"?1:-1,e=Number(by("mode").value),s=e?0.5:0;
+ function fit(rows){let a=1;for(const [x,h,u] of rows)for(const [y,k,v] of rows)if(sign*x+s<=sign*y-s)a=Math.max(a,(h-e*u-s)/(k+e*v+s));return Math.sqrt(a).toFixed(3)}
+ const f={"A":[[74,100,3],[64,174,11],[56,154,6],[46,216,17],[42,158,12],[39,201,19],[40,179,15]],"B":[[78,213,15],[63,262,17],[63,272,20]]};
+ by("effect").textContent="该假设下，A 组至少需要 "+fit(f.A)+" 倍，B 组至少需要 "+fit(f.B)+" 倍。";
+}
+for(let el of document.querySelectorAll('select,input'))el.addEventListener('change',refresh);refresh()
+</script></body></html>

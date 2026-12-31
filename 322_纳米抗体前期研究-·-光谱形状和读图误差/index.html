@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>纳米抗体前期研究 · 五条光谱能否共用一种形状？</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+.sw{display:grid;grid-template-columns:1fr 32px 1fr;align-items:center;margin:15px 0}
+.sw>div{background:#edf4f5;padding:13px 15px;border-top:3px solid #315d73}
+.sw p{font-size:14px;margin:3px 0 0}.sw>span{text-align:center;font-weight:bold}
+.sw b{font-size:19px}.red{color:#ae354a}.teal{color:#007979}.sw .grey{color:#526c77;font-size:13px}
+.ruler{margin:8px 0 0;width:100%;display:block}
+label{cursor:pointer}input[type=range]{width:100%;margin:8px 0}
+@media(max-width:630px){.sw{display:block}.sw>span{display:block}.sw b{font-size:17px}}
+</style></head><body>
+<article>
+<header><b>纳米抗体　 /　 早期体外研究</b><span>光谱判读　·　2026 年 12 月 27 日</span></header>
+<h1>五条曲线的差别，有多少来自读图？</h1>
+<p class="lead">从论文里看到几条形状不同的曲线，能断定纳米抗体出现了新的分子状态吗？我们把图中的线条当成有宽度的读数，允许每条曲线独立缩放、上下平移和倾斜，再检查它们能否共用一种形状。</p>
+<div class="note"><strong>决定判读的是三个位置。</strong> 在 Z26 的 198 个可见读数里，有 14 个只靠一个着色像素辨认。只改变这 14 项的取舍，能否共用一种谱形，完全取决于下方三项。</div>
+<h2>怎样取舍，五条曲线才能共用一种谱形？</h2>
+<p>固定判色规则和误差范围，保留其余 184 项。下列两项条件同时满足时，且仅在这时，五条曲线能共用一种谱形。删去任意一项都不够。</p>
+<div class="sw">
+<div><span class="grey">条件一　246 nm</span><br><b class="teal">略去青色线的读数</b><p>图例中对应 70 °C 的曲线</p></div>
+<span>且</span>
+<div><span class="grey">条件二　226 nm</span><br><b class="red">红、绿两线至少略去一项</b><p>图例中对应未加热和 30 °C 的曲线</p></div>
+</div>
+<div class="actions"><b>试着切换读数</b><p class="small">勾选表示在检验中略去该项。其他 11 个单像素读数的取舍不影响结论。</p>
+<label><input type="checkbox" id="c">246 nm 青色</label>
+<label><input type="checkbox" id="r">226 nm 红色</label>
+<label><input type="checkbox" id="g">226 nm 绿色</label>
+<p><output aria-live="polite" id="test"></output></p>
+<p class="small"><a href="inputs/figure2.png">查看原图 2C、2D</a>　© 2021 Ikeuchi 等，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。PDF 内嵌原图转存为 PNG。</p></div>
+<table><thead><tr><th>用同一规则重读两组图</th><th>Z18（图 2C）</th><th>Z26（图 2D）</th></tr></thead>
+<tbody><tr><td>采用全部可见读数</td><td>185 项 · 一种可行</td><td><b>198 项 · 至少两种</b></td></tr>
+<tr><td>每项至少两个着色像素</td><td>177 项 · 一种可行</td><td>184 项 · 一种可行</td></tr>
+<tr><td>所有可见读数再放宽半像素</td><td>185 项 · 一种可行</td><td>198 项 · 一种可行</td></tr></tbody></table>
+<h2>保留全部读数，结论也能改变</h2>
+<p>图 2D 每个读数的上下边界各向外再放宽约 <strong>0.403 像素</strong>，五条曲线就能共用一种谱形。这是从图片算出的临界值，实验误差仍未知。</p>
+<svg class="ruler" viewBox="0 0 660 83" role="img" aria-label="额外余量小于约零点四零三像素需两种谱形，达到后一种可行">
+<rect x="8" y="7" width="324.28" height="34" fill="#803c42"/><rect x="332.28" y="7" width="319.72" height="34" fill="#006555"/>
+<g font-size="14" fill="white" text-anchor="middle"><text x="170" y="29">至少需要两种</text><text x="492" y="29">一种就能解释</text></g>
+<g fill="#264854" font-size="14"><text x="8" y="66">0</text><text x="332.28" text-anchor="middle" y="66">约 0.403</text><text x="651" text-anchor="end" y="66">0.8 像素</text></g><path d="M332.28 4 V49" stroke="#19333e" stroke-width="2"/></svg>
+<div class="actions"><label for="pad">独立试算 · 保留全部 198 项，拖动以改变额外纵向余量</label><input id="pad" type="range" min="0" max="800" value="0" step="1"><output id="answer" aria-live="polite"></output></div>
+<p class="small">Z18 和 Z26 是原论文研究的两种纳米抗体。每组五条圆二色光谱记录不同热处理条件下的光学信号。每条曲线取 203–250 nm 的 48 个整数位置，横向检查最近列及左右各一列，纵向在可辨认的像素中心范围外各加半像素。没有补画遮挡部分。两组分别判断。</p>
+<footer><span>原图　<a href="https://www.nature.com/articles/s41598-021-98977-8.pdf#page=3">Ikeuchi 等，Scientific Reports，2021，图 2C、2D</a></span><span>01 / 02</span></footer>
+</article>
+<article>
+<header><b>纳米抗体　 /　 早期体外研究</b><span>复核与局限　·　本地审阅</span></header>
+<h1>另一张图，关键在相邻的两个波长</h1>
+<p class="lead">2007 年的一篇论文画出了天然、展开和复性后的三条光谱。即使事先不指定任何一条作为标准，能否用两种未知谱形的不同组合来画出这三条曲线？</p>
+<div class="trio"><div><b>48</b>个波长位置<br><span>每处都有三条曲线</span></div><div><b>0.592</b>条线宽<br><span>全图取样所需纵向余量</span></div><div><b>0.488</b>条线宽以内<br><span>略去 233、234 nm 后可行</span></div></div>
+<h2>横纵各允许半条线宽，结果如何？</h2>
+<table><thead><tr><th>纳入的波长</th><th>剩余列</th><th>两种谱形能否解释</th></tr></thead>
+<tbody><tr><td>203–250 nm 的所有整数位置</td><td>48</td><td>不能</td></tr>
+<tr><td>任意略去一个波长</td><td>47</td><td>仍不能</td></tr>
+<tr><td>同时略去 233、234 nm</td><td>46</td><td><b>可以</b></td></tr></tbody></table>
+<p>这里略去一列，会同时移除三条曲线在该波长的读数。上一页略去的是单条曲线的一项读数。两项分析的单位和问题都不同。主分析保留了全部可见数据。</p>
+<h2>把检查放到其他资料里</h2>
+<p><strong>同一样品，两种仪器。</strong> 2024 年研究中，两个纳米抗体的常规和同步辐射圆二色光谱各有 54 和 51 个共同可读位置。默认读图范围内不能共用一种形状。放宽窗口后，两组都能。仪器差异、取样和读图误差尚无法分开。</p>
+<p><strong>同一批样品，重复扫描。</strong> 在一个溶菌酶示例里，把每个数字都当成绝对精确值，批内抽取三条扫描的 1,440 种组合全都会排除两种谱形。这些组合共享扫描，只能提醒我们留出测量误差。溶菌酶的数据不能替代纳米抗体的重复实验。</p>
+<div class="note"><strong>能确认的是结论对哪些读数敏感。</strong> 光谱形状的数量不能直接换算成分子状态的数量，也不能据此断定结合功能恢复。要判断差异能否跨测量复现，需要同一批样品的逐次光谱和背景读数。</div>
+<p class="small">复核来源　<a href="https://doi.org/10.1186/1472-6750-7-7">Olichon 等，2007，图 3A</a>　·　<a href="https://doi.org/10.1371/journal.pone.0300453.g002">Godoy Muñoz 等，2024，图 2</a>　·　<a href="https://github.com/pcddb/dichrocompare/blob/main/hewl_far_UV.dcs">PCDDB 示例</a></p>
+<p class="small">2007 年材料用于方法开发。2014 年另一幅图未覆盖原四点，2021 年图也没有相同的三态参照。两页所示最少删点分析均为事后敏感性检查。推导、完整对照和复算程序收录在本地资料包中。</p>
+<footer><span>公开图表再分析　·　未作临床或分子机制推断</span><span>02 / 02</span></footer>
+</article>
+<script>
+const item=id=>document.getElementById(id);
+function update(){
+ const yes=item('c').checked&&(item('r').checked||item('g').checked);
+ item('test').textContent=yes?'一种谱形就能覆盖保留的读数。':'一种谱形仍然不够，两种可以。';
+ const d=Number(item('pad').value);
+ item('answer').textContent='额外放宽 '+(d/1000).toFixed(3)+' 像素，'+(d*2537>=1022000?'一种谱形可行。':'至少需要两种谱形。');
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',update));update();
+</script></body></html>

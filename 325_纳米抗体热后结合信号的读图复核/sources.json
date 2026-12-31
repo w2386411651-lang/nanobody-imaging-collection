@@ -1,0 +1,29 @@
+{
+  "main.xml": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8523659.1/PMC8523659.1.xml",
+    "sha256": "34736fdfa357c3b4522e6c72c197a0201db25bdbb2e780e72e7f56c0e305265a"
+  },
+  "main.pdf": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8523659.1/PMC8523659.1.pdf",
+    "sha256": "9b362d3ef265eddea89affcb7f1edf2ed5086951d942b69db42100044debdd60"
+  },
+  "fig2.jpg": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8523659.1/41598_2021_98977_Fig2_HTML.jpg",
+    "sha256": "fceebadc26f1fcf961bb4b44d4cc4080329ef8f2771bc50849f71a33366f388e"
+  },
+  "extra.pdf": {
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8523659.1/41598_2021_98977_MOESM1_ESM.pdf",
+    "sha256": "90d20eb35a37f70aa1a216c3e98f15a5466fa86a8e9631a911dd03e78c6e5e10"
+  },
+  "transcription": {
+    "url": "https://plueckthun.bioc.uzh.ch/wp-content/uploads/Publications/APpub0219.pdf#page=4",
+    "file": "ewert.csv",
+    "sha256": "2b6f354bcf16ca7cc999acb0c9f0afc4127dcb00f34072839a8bd0ddb9906f9d"
+  },
+  "embedded": {
+    "file": "figure2.png",
+    "page": 3,
+    "resource": "/Im0",
+    "sha256": "6fb17a5efbd0a66381005375dc42af4caf8e2900f14f155be21c3caccde1a610"
+  }
+}

@@ -1,0 +1,137 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src 'self' file:">
+<title>同一份数据，哪条方程能复现论文的数字？</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+svg{width:100%;height:auto;display:block;font-family:'Microsoft YaHei',sans-serif}
+.warm{color:#a2441b;font-weight:600}h1{letter-spacing:-.015em}em{font-style:normal;color:#68411c}
+.key{display:flex;flex-wrap:wrap;gap:10px 21px;align-items:center;font-size:13px;line-height:1.6;margin:12px 0}
+.key span:before{content:'';display:inline-block;vertical-align:middle;width:23px;margin-right:6px;border-top:4px solid #173441}.key .free:before{border-top:3px dotted #10ae92}.key .fixed:before{border-top:3px dashed #b74716}
+.key .points:before{height:8px;width:8px;border:1px solid #173441;border-radius:50%}
+math{font-size:19px}.box{background:#f3f7f6;padding:8px 16px 4px;border-top:1px solid #cad9d4}.chart{font-size:14px}
+.flip{display:grid;grid-template-columns:1fr 1fr;gap:17px}.flip>div{border-top:2px solid #167e70;padding:7px 0}
+.ink{font:600 23px/1.35 Georgia,serif;color:#175564}.chart{font-variant-numeric:tabular-nums}.slim td{padding:6px 9px}
+.web a{margin-right:12px}.tools{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:14px}.tools label{margin-right:10px}
+@media(max-width:560px){.flip{grid-template-columns:1fr}td,th,.slim td{font-size:11.5px;padding:6px 2px}.box{padding:4px}.key{gap:4px 10px;font-size:12px}.tools{font-size:13px}.tools label{margin-right:3px}h1{font-size:23px}}
+@media print{.tools{display:none}.box{padding:7px 13px 3px}h1{font-size:28px}p{orphans:2}.key{margin:6px 0}}
+</style></head><body>
+<article>
+<header><b>纳米抗体　/　前期研究　20</b><span>公开数据复核　·　2026.12.28</span></header>
+<h1>同一份数据，哪条方程能复现论文的数字？</h1>
+<p class="lead">Mycroft-West 等在 2024 年用表面等离子体共振（SPR）测量了五种纳米抗体的结合响应。我们从论文的原始工作簿重新计算，并直接读取出版图上的黑线，检查方法、数字和图形能否相互印证。</p>
+<div class="note"><strong>允许曲线斜率变化，能同时复现表 1 的五个数值、五个标准误和图 2A 的五条线。</strong>按方法中所列的单一位点方程做同样的等权拟合，五个数值均未复现。两种算法得到的点估计排序相同。</div>
+<div class="tools"><label>比较对象　<select id="sample"><option>1</option><option>5</option><option selected>6</option><option>7</option><option>13</option></select></label><label><input type="checkbox" id="fixed" checked>固定斜率</label><label><input type="checkbox" id="free" checked>自由斜率</label><label><input type="checkbox" id="dots" checked>均值与标准差</label></div>
+<div class="box"><div class="key"><span>论文矢量线</span><span class="free">自由斜率</span><span class="fixed">斜率固定为 1</span><span class="points">工作簿均值</span></div>
+<svg id="plot" viewBox="0 0 660 248" role="img" aria-label="论文曲线、工作簿散点与两种方程对照"></svg>
+<p id="compare" class="chart"></p></div>
+<h2>同一列的两个数字都要对上</h2>
+<table class="slim"><thead><tr><th>样本</th><th>表 1 所列</th><th>固定斜率复算</th><th>自由斜率复算</th><th>斜率</th></tr></thead><tbody>
+<tr><td>nAb1</td><td>2.37 ± 0.22</td><td>2.65 ± 0.25</td><td><b>2.37 ± 0.22</b></td><td>1.183</td></tr>
+<tr><td>nAb5</td><td>0.57 ± 0.02</td><td>0.84 ± 0.18</td><td><b>0.57 ± 0.02</b></td><td>2.244</td></tr>
+<tr><td>nAb6</td><td>0.84 ± 0.05</td><td>1.33 ± 0.21</td><td><b>0.84 ± 0.05</b></td><td>1.711</td></tr>
+<tr><td>nAb7</td><td>0.22 ± 0.01</td><td>0.28 ± 0.04</td><td><b>0.22 ± 0.01</b></td><td>1.760</td></tr>
+<tr><td>nAb13</td><td>0.53 ± 0.01</td><td>0.76 ± 0.16</td><td><b>0.53 ± 0.01</b></td><td>2.611</td></tr></tbody></table>
+<p class="small">中间三列为半最大响应对应的横轴数值 ± 拟合标准误，单位 μM。保留各行技术重复，按全部 119 个非零横坐标下的读数做等权最小二乘。图中误差棒另表示各行技术重复的样本标准差。斜率为曲线形状参数。自由斜率所得中点不自动具有单一位点平衡解离常数的物理含义。</p>
+<footer><a href="https://www.nature.com/articles/s41467-024-45419-4">Mycroft-West 等 · Nature Communications 15, 1326</a><span>表与图　　01 / 04</span></footer></article>
+<article><header><b>检验一　/　图上的线</b><span>原文第 4 页 · 图 2A 中列</span></header>
+<h1>只看平滑线，也能排除一种解释</h1>
+<p>原文写明采用 1∶1 模型，并列出 Prism 的 One-site specific binding。按软件说明，方程为 <b>y = Bx / (K + x)</b>。放开斜率后，方程为 <b>y = Bxʰ / (Kʰ + xʰ)</b>。当 h 等于 1，两者重合。图的横轴为对数轴，计算前必须先恢复线性数值。</p>
+<h2>要把曲线对齐，顶点至少得挪多远？</h2>
+<p class="small">从 PDF 读取 2,534 个路径顶点。让每个顶点横纵各自移动，寻找让同一条方程穿过每个小方框的最小半宽。下图中固定斜率已允许任选 B 和 K。自由斜率直接使用前页工作簿的拟合结果。</p>
+<div class="box"><svg id="bars" viewBox="0 0 650 215" role="img" aria-label="固定斜率至少需要0.65至3.14点，自由斜率复算均在0.07点内"></svg></div>
+<p>黑线本身的半宽约 0.63 点。横纵各允许 <strong>0.70 点</strong>时，nAb1 可以用固定斜率解释。其余四条即使把余量加倍到 1.40 点，零点固定的方程仍不相容。这些界限仅衡量图上距离，不能代替实验误差。</p>
+<h2>如果整条曲线的零点也可以移动呢？</h2>
+<p>任选四个递增坐标 a、b、c、d，计算交比 <b>R = (b−a)(d−c) / [(c−a)(d−b)]</b>。单一位点方程即使加任意常数，也必须使横坐标的 R 和纵坐标的 R 相等。用另一套 PDF 解析程序，逐条给出四个点就能检验。</p>
+<table class="slim"><tr><th>每轴 ±0.70 点</th><th>nAb5</th><th>nAb6</th><th>nAb7</th><th>nAb13</th></tr>
+<tr><td>横轴 R 至少</td><td>0.25787</td><td>0.14542</td><td>0.15095</td><td>0.27901</td></tr>
+<tr><td>纵轴 R 至多</td><td>0.14959</td><td>0.10840</td><td>0.12135</td><td>0.12659</td></tr></table>
+<p class="small">四组上下界均不相交。这里检验的是已出版黑线的几何性质，不要求有噪声的实验散点都经过某条方程。独立程序使用坐标轴的首末刻度，主程序使用全部主刻度。保留路径拼接处的重复顶点。</p>
+<footer><span><a href="https://www.graphpad.com/guides/prism/latest/curve-fitting/reg_one_site_specific.htm">Prism 单一位点方程</a>　·　<a href="https://www.graphpad.com/guides/prism/latest/curve-fitting/reg_specific_hill.htm">带 Hill 斜率的方程</a></span><span>图形检验　　02 / 04</span></footer></article>
+<article><header><b>检验二　/　数据出处</b><span>原始工作簿 · Fig 2 和 Supp Fig 3</span></header>
+<h1>两处横轴疑问，能解释多少差异？</h1>
+<p>工作簿左侧是各时间点的响应，右侧是绘图用的汇总值。按同组行序核对，发现两处横轴数字和左侧标签相差约十倍。图中 40 个实心点按横坐标逐一匹配后，横、纵位置与汇总表的偏差都小于 0.071 个 PDF 点。</p>
+<table><tr><th>样本</th><th>曲线列标题</th><th>汇总横轴</th><th>图中位置</th><th>假设替换为</th></tr>
+<tr><td>nAb1</td><td>Q–S　0.4</td><td class="warm">EQ9　0.04096</td><td>0.04074</td><td>0.4096</td></tr>
+<tr><td>nAb6</td><td>CD–CF　0.016</td><td class="warm">FA11　0.16</td><td>0.15882</td><td>0.016</td></tr></table>
+<p class="small">横轴数值单位按图取 μM，工作簿汇总区的标题却写着 Time。nAb1 的假设值由相邻两行的等比间距推得，nAb6 按左侧列标题取值。图中点明显更接近汇总数，单凭公开文件不能确认实际用值。</p>
+<div class="note"><strong>替换和删行都试过。</strong>自由斜率下，nAb1 的中点从 2.368 变为 2.331 或 2.347，nAb6 从 0.836 变为 0.842 或 0.842。固定斜率仍不能复现这两组原表数值。另三条线根本不涉及这两行。</div>
+<h2>四十组里面，有一组只列出两个读数</h2>
+<p>图注概述技术三重复。nAb5 在 0.64 μM 处的标题仅跨 AR 与 AS 两列，下一列 AT 已属于另一组。汇总表 EW7、EX7 有两个数，EY7 为空。两数均值 18.2243 RU，与图上约 18.2206 RU 相符。无法据此判定实际做过几次测量。</p>
+<p>把零值组也计入后，左侧共有 44 条代表轨迹。按各顶点绝对误差的中位数，43 条最接近某一条单列记录。剩下一条最接近均值，但更换误差指标就会改变选择。各行的曲线和右侧均值反映的内容不同。</p>
+<h2>同一篇论文的另一平台没有完整复现</h2>
+<p>补图 3 的生物层干涉（BLI）汇总表标为 μM，首行却写 8000 等数值。按图示量级从 nM 换算后，两种主方程都没有同时复现四组已报告的中点和标准误。nAb5 原文标为无法确定，保留空缺。补图注明每组一次测量。</p>
+<p class="small">另试含自由常数项的四参数曲线，局部结果见计算说明。该试算在一个样本上出现数值不稳定。不能把 SPR 的复算结果直接套用到 BLI，也不能确认作者原软件的选项、数据筛选或作图过程。</p>
+<footer><a href="https://pmc-oa-opendata.s3.amazonaws.com/PMC10864358.1/41467_2024_45419_MOESM7_ESM.xlsx">原始工作簿 · Source Data</a><span>数据边界　　03 / 04</span></footer></article>
+<article><header><b>延伸核对　/　曲线取点</b><span>第 19 项随访资料与另一项 BLI 原始记录</span></header>
+<h1>七个时刻吻合，整段就吻合吗？</h1>
+<p>再看另外两篇研究。如果每条曲线都能写成“各自的恒定偏移 + 各自的倍数 × 共同下降形状”，那么图上的差别未必来自形状本身。用更多时刻检验这个解释，能看出只取几个点会漏掉什么。</p>
+<h2>先看前一专题的 28 个月随访图</h2>
+<p>Moritani 等的七幅图共有 49 条线，包含三组前后对照和一幅无随访的参考图。按图中上下位次读数，在墨迹上下各留 2.5 像素。将 150 至 700 秒的七次取点增至每十秒一次，所有曲线仍可共用同一形状，但代价变大。</p>
+<div class="trio"><div><b>30.90%</b><span>原七个时刻</span></div><div><b>43.05%</b><span>增密至 56 个时刻</span></div><div><b>37.01%</b><span>增密后剔除重叠读数</span></div></div>
+<p>这些数表示至少有一条线需要多大的恒定偏移，以该线起点高度为分母。仅看有随访的六幅图，结果为 37.90%。这些数值不能解释成测得的仪器漂移或失活比例。补图也缺少逐条对应的浓度标签。</p>
+<h2>再用另一篇论文中的原始数值检查</h2>
+<p>Gil 等的 LaM8 工作表提供了八条信号。取图示后段约 100 至 300 秒，让各列有独立偏移时，使它们共用下降形状所需的最小统一读数余量为下表数值。</p>
+<table><tr><th>每条线取点数</th><th>零点固定</th><th>允许各列平移</th></tr>
+<tr><td>等距选 7 点</td><td>0.071872 nm</td><td>0.005496 nm</td></tr>
+<tr><td>全部 1,001 点</td><td>0.073178 nm</td><td><b>0.009866 nm</b></td></tr></table>
+<div class="note"><strong>三行六个数就能复查。</strong>以每个数上下各 0.0075 nm 为例，七点可以吻合。加入第 5619 行，B 列在中途已完成总下降量的至少 52.66%，N 列至多 50.68%。两者不可能来自同一形状。首末行为 5303 和 6303。</div>
+<p class="small">示例余量按结果选定，未当作仪器精度。两篇论文的量纲、样本和时标分开处理。后者的原文模型还允许额外的时间项，这个简单反例不否定其模型。两项核对都没有引入新的生物重复。</p>
+<div class="web actions"><b>本地复核材料</b><p><a href="研究结果.md">研究说明</a><a href="independent.md">四点证明</a><a href="shape_notes.md">随访界限</a><a href="bli_notes.md">三行反例</a><a href="README.md">复算步骤</a></p><p><a href="source/PMC10864358.1.pdf#page=4">原文图表</a><a href="source/41467_2024_45419_MOESM7_ESM.xlsx">原表</a><a href="output/pdf/nanobody_shapecheck_zh.pdf">四页简报</a></p></div>
+<footer><span><a href="https://doi.org/10.3390/antib14020029">Moritani 等，2025</a>　·　<a href="https://doi.org/10.1038/s41467-020-17836-8">Gil 等，2020</a></span><span>读图边界　　04 / 04</span></footer></article>
+<script>
+const data=__JSON__,el=id=>document.getElementById(id),ink='#173441',teal='#00a88b',rust='#ae4219';
+const path=(pts,stroke,width,dash='')=>'<path fill="none" stroke="'+stroke+'" stroke-width="'+width+'" stroke-linecap="round" stroke-dasharray="'+dash+'" d="M'+pts.map(([x,y])=>x.toFixed(2)+' '+y.toFixed(2)).join(' L')+'"/>';
+const label=(x,y,str,anchor='start',c=ink,sz=14)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" fill="'+c+'" font-size="'+sz+'">'+str+'</text>';
+function render(){
+ let n=el('sample').value,v=data[n],ymax=({1:100,5:36,6:100,7:36,13:40})[n],xmax=n==='1'?2:1,
+ X=x=>58+(Math.log10(x)+2)*577/(2+xmax), Y=y=>206-y*174/ymax;
+ let s=label(8,16,'RU')+label(635,18,'nAb'+n,'end',ink,17);
+ for(let i=0;i<5;i++){let y=i*ymax/4;s+=path([[58,Y(y)],[635,Y(y)]],'#cddcda',1)+label(47,Y(y)+4,y,'end')}
+ for(let t=-2;t<=xmax;t++){let x=X(10**t);s+=label(x,228,10**t,'middle')+path([[x,206],[x,211]],ink,1)}
+ s+=label(339,244,'横轴浓度 (μM，按汇总表)','middle',ink,13);
+ if(el('fixed').checked||el('free').checked)for(let i of [0,1]){
+ if(!el(i?'free':'fixed').checked)continue;
+ let [b,k,h]=v.params[i],A=Math.log10(v.sample[0][0]),B=Math.log10(v.sample.at(-1)[0]);
+ let pts=Array.from({length:401},(_,u)=>{let x=10**(A+(B-A)*u/400);return [X(x),Y(b/(1+(k/x)**h))]});
+ if(i===0)s+=path(pts,rust,2.5,'8 5');
+ }
+ s+=path(v.sample.map(([x,y])=>[X(x),Y(y)]),ink,4.2);
+ if(el('free').checked){let [b,k,h]=v.params[1];s+=path(v.sample.map(([x])=>[X(x),Y(b/(1+(k/x)**h))]),'#12c9a5',2.8,'2 5')}
+ if(el('dots').checked)for(let [a,b,d]of v.dots){let x=X(a),y=Y(b);s+=path([[x,Y(b-d)],[x,Y(b+d)]],ink,1.5);for(let t of [-1,1])s+=path([[x-4,Y(b+d*t)],[x+4,Y(b+d*t)]],ink,1.4);s+='<circle cx="'+x+'" cy="'+y+'" r="4.3" stroke="'+ink+'" fill="white" stroke-width="1.8"/>'}
+ el('plot').innerHTML=s;let q=v.params[0][1],p=v.params[1][1];el('compare').innerHTML='<b>nAb'+n+'</b>　固定斜率的中点为 <span class="warm">'+q.toFixed(3)+'</span> μM，比自由斜率的 <strong>'+p.toFixed(3)+'</strong> μM 高 '+((q/p-1)*100).toFixed(1)+'%。';
+}
+function draw(){
+ let x=q=>105+q*147,s=label(105,15,'最小方框半宽（PDF 点）')+label(400,15,'固定斜率可任选参数','start',rust,13)+label(640,15,'自由斜率复算','end','#006a5b',13);
+ for(let i=0;i<=3;i++)s+=path([[x(i),26],[x(i),187]],'#ccdbd8',1)+label(x(i),207,i,'middle');
+ s+=path([[x(.7),24],[x(.7),189]],'#49646d',1.2,'4 3')+label(x(.7),207,'0.70','middle');
+ Object.entries(data).forEach(([n,v],i)=>{let y=39+33*i;s+=label(13,y+6,'nAb'+n)+path([[105,y],[x(v.xy[1]),y]],rust,6)+label(x(v.xy[1])+10,y+4,v.xy[1].toFixed(3),'start',rust,13)+path([[105,y+9],[x(v.variable_source[1]),y+9]],teal,5)+label(x(v.variable_source[1])+6,y+13,v.variable_source[1].toFixed(3),'start','#006a5b',12)});
+ el('bars').innerHTML=s;
+}
+for(let e of document.querySelectorAll('input,select'))e.addEventListener('change',render);
+let sel;window.addEventListener('beforeprint',()=>{sel=[el('sample').value,...Array.from(document.querySelectorAll('input'),e=>e.checked)];el('sample').value='6';for(let e of document.querySelectorAll('input'))e.checked=true;render()});
+window.addEventListener('afterprint',()=>{if(sel){el('sample').value=sel[0];document.querySelectorAll('input').forEach((e,i)=>e.checked=sel[i+1]);render()}});
+draw();render();
+</script></body></html>

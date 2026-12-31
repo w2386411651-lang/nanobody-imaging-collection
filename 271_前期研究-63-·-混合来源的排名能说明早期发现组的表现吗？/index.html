@@ -1,0 +1,154 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>总体相关 0.82，早期发现组还能保住多少？｜纳米抗体前期研究 63</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+</style><style>
+.stage{display:flex;gap:26px;background:#123849;color:#eaf6f3;align-items:center;padding:17px 21px;border-radius:5px;margin:18px 0}.stage p{font-size:15.6px;line-height:1.78;margin:0}.stage b{display:block;color:#a9f1d9;font:600 37px/1.32 Arial;white-space:nowrap}.stage span{display:block;font-size:13px;color:#d0e4e5;white-space:nowrap}.stage strong{color:#a9f1d9}
+.zone{background:#f0f6f5;border-radius:4px;padding:15px 18px;margin:15px 0}.zone svg{max-height:214px}.zone p{margin:6px 0 0}
+button{font:inherit;font-size:14px;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 7px;font-size:14px}input[type=range]{width:100%;margin:9px 0;display:block}.zone label{display:block}
+.lbl{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}.lbl b{font-weight:600}.statline{display:flex;gap:9px;margin-top:12px}.statline div{flex:1;background:white;padding:9px 12px;font-size:13px}.statline b{display:block;font:600 23px/1.4 Arial;color:#006658}
+.neg,.statline .neg{color:#a34724}.muted{color:#627982}h1{font-size:30px}.refs{font-size:13.5px;line-height:1.8;margin:10px 0}.refs a{margin-right:10px}.small b{color:#123849}
+svg text{font:15px Arial,'Microsoft YaHei',sans-serif;fill:#415c69}#places text{font-size:16px}#places{max-height:255px}
+.twocol{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;margin:12px 0}.twocol td,.twocol th{text-align:center}.twocol table{margin:0}.twocol p{font-size:14.8px}#tietable th,#tietable td{padding-inline:6px}.hi{background:#d7eee8}.warm{background:#f6e3d4}
+@media(max-width:630px){.stage{display:block;padding:13px}.stage p{margin:8px 0 0;font-size:14px}.stage b{font-size:29px}.small,.lbl,.statline div{font-size:12px}button{padding:5px 8px;font-size:13px}.zone{padding:11px 8px}.statline{gap:5px}.statline div{padding:6px}.statline b{font-size:16px}.lbl{flex-wrap:wrap;gap:6px}.twocol{display:block}.twocol table{margin-top:11px}svg text,#places text{font-size:19px}h1{font-size:24px}.refs{font-size:12.3px}td,th{font-size:11.6px;overflow-wrap:anywhere}.tabs{gap:5px}.note{padding:10px 13px}}
+@media print{.tabs,.web{display:none!important}body{font-size:15.8px;line-height:1.78}h1{font-size:28px}.stage{margin:16px 0}.zone{margin:15px 0}.small{font-size:13.8px}.zone svg{max-height:198px}#places{max-height:248px}td,th{padding:8px 9px}.note{margin:16px 0;padding:13px 15px}h2{margin:19px 0 8px}.stage p{font-size:15.4px}article{padding:37px 49px}.stage b{font-size:35px}}
+@media print{article:first-child .zone{margin:12px 0;padding-block:11px}article:first-child .note{margin:12px 0;padding-block:10px}article:first-child #curve{max-height:161px}article:first-child table td{padding-block:7px}article:first-child .stage{margin:13px 0}article:nth-child(4) td{padding-block:7px}article:nth-child(4) .note{margin-bottom:12px}}svg{display:block;width:100%;height:auto}</style></head><body><article><header><b>纳米抗体前期研究　/　63</b><span>混合来源与组内相关　·　2026.12.31</span></header>
+<h1>总体相关 0.82，早期发现组还能保住多少？</h1>
+<p class="lead">GDPa5 收录 160 项 VHH-Fc 体外研究记录，124 项来自早期发现库，36 项来自临床阶段项目。数据卡给其中 100 项标了建模资格。作者公布了预测与实测的秩相关。</p>
+<div class="stage"><div><b>+0.2942</b><span>已评分发现组的条件下界</span></div><p>假如 HAC 的 0.82 来自<strong>同一张 100 项、两列均无并列的排名表</strong>，去掉最多 36 项临床来源后，剩下至少 64 项，重排后相关仍为正。</p></div>
+<div class="tabs"><button data-metric="HAC">HAC　0.82</button><button data-metric="HIC">HIC　0.63</button><button data-metric="AC-SINS">AC-SINS　0.62</button></div>
+<div class="zone">
+<div class="lbl"><b id="mlabel"></b><span>取最多 36 项临床来源</span></div>
+<svg id="curve" viewBox="0 0 640 196" role="img" aria-label="评分数量从 70 到 160 项，发现组相关下界随数量增加。"></svg>
+<div class="web"><label for="m">拖动改变假设的评分数　<output id="mm"></output></label><input id="m" type="range" min="70" max="160" value="100"></div>
+<div class="statline"><div>评分总数<b id="n"></b></div><div>发现组最少项数<b id="d"></b></div><div>组内相关下界<b id="lower"></b></div></div>
+<p class="small" id="explain"></p></div>
+<h2>同样按 100 项算，三个指标给出不同答案</h2>
+<table><thead><tr><th>指标</th><th>公布值</th><th>64 项最低相关</th><th>保证正号所需发现项数</th></tr></thead><tbody>
+<tr class="hi"><td>肝素结合 HAC</td><td>0.82</td><td><b>+0.2942</b></td><td>57</td></tr><tr><td>疏水性 HIC</td><td>0.63</td><td>−0.4307</td><td>73</td></tr><tr><td>自缔合 AC-SINS</td><td>0.62</td><td>−0.4689</td><td>73</td></tr></tbody></table>
+<div class="note">100 只表示符合建模条件的记录数。各指标究竟评了多少项、是否按折取平均、并列有多少，仍待核实。表中下界由假设推得，早期组实际相关尚未知。</div>
+<p class="small">按两位小数四舍五入保守处理。曲线只改变评分总数，保持显示相关不变。分析对象为体外指标，临床阶段只描述来源。正相关不等同于预测误差小。</p>
+<footer><span>本地审阅　/　已评分的发现组</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　63</b><span>混合来源与组内相关　·　2026.12.31</span></header>
+<h1>并列名次多到什么程度，会改变结论？</h1>
+<p class="lead">取 100 项、其中至少 64 项来自早期库，HAC 总体相关显示为 0.82。当一列有多个相同数值时，给它们相同的平均名次。两列中任一相同数值出现的最多次数，称为最大并列数。</p>
+<div class="stage"><div><b>44 → 45</b><span>保证正号的分界</span></div><p>两列的最大并列数都不超过 44，已评发现组仍必为正。放宽到 45，同样显示 0.82 的总表中，发现组可以出现<strong>微弱负相关</strong>。</p></div>
+<div class="zone"><div class="lbl"><b>若已评发现组相关不为正，总体最多能有多高？</b><span id="tc"></span></div>
+<svg id="tieplot" viewBox="0 0 640 188" role="img" aria-label="并列越多，总体能达到的相关上界越高。44 项时上界仍小于 0.815。"></svg>
+<div class="web"><label for="cap">调节两列允许的最大并列数</label><input id="cap" type="range" min="1" max="45" value="44"></div>
+<p id="tmsg" class="small"></p></div>
+<h2>一张只需六个数字就能复算的反例</h2>
+<div class="twocol"><table id="tietable"><thead><tr><th>预测 \ 实测</th><th>低</th><th>中</th><th>高</th><th>合计</th></tr></thead><tbody><tr><td>低</td><td>31</td><td>13</td><td>1</td><td class="warm">45</td></tr><tr><td>高</td><td>14</td><td>2</td><td>3</td><td>19</td></tr><tr><td>合计</td><td class="warm">45</td><td>15</td><td>4</td><td>64</td></tr></tbody></table>
+<p>左表为 64 项虚构的发现组计数。再放入 36 项，两列都高于前 64 项，且彼此严格同序。两组之间的差异把总体相关拉高。</p></div>
+<div class="note">合并 100 项得到 <b>+0.815604</b>，显示为 0.82。仅在原 64 项内重新排中秩，得到 <b class="neg">−0.004630</b>。这个反例足以让“必然为正”的推断失效。</div>
+<p class="small">44 是保证正号的最大统一上限。即使存在小量并列，第一页无并列时的 +0.2942 下界也不能直接照用。图中为数学上界，未测得 GDPa5 的实际并列数。</p>
+<footer><span>本地审阅　/　并列名次的影响</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　63</b><span>混合来源与组内相关　·　2026.12.31</span></header>
+<h1>两组内部都正相关，合并后也可能反向</h1>
+<p class="lead">先看覆盖早期库最多的情形。假设已有的 100 项全部来自发现库，预测与实测排名的相关约为 0.82。再加入 24 项，假设这批内部相关恰为 +1。以下两图仅改变组与组的相对位置。</p>
+<div class="tabs"><button data-group="100">已评发现组 100 项</button><button data-group="64">已评发现组 64 项</button></div>
+<div class="zone"><div class="lbl"><b id="plabel"></b><span>横轴为预测名次，纵轴为实测名次</span></div>
+<svg id="places" viewBox="0 0 640 259" role="img" aria-label="两张假想秩散点图。加入同一批橙色点，放在同一端和相反端可使总相关变号。"></svg>
+<div class="statline"><div>已评组内部<b id="known"></b></div><div>整组同向放置<b id="same"></b></div><div>整组反向放置<b class="neg" id="opp"></b></div></div>
+<p class="small" id="placement"></p></div>
+<h2>如果多知道一个汇总数，能否排除反转？</h2>
+<p>各从已评组和补入组取一项。若在预测与实测中都是同一项排在前面，就记为一对跨组同序。下面按总体显示 0.82 的保守边界计算，两列均无并列。</p>
+<table><thead><tr><th>已评与补入</th><th>跨组总对数</th><th>补入组内部未知</th><th>补入组内部全对</th></tr></thead><tbody>
+<tr><td>100 与 24</td><td>2,400</td><td><b>544 对</b></td><td>455 对</td></tr>
+<tr><td>64 与 60</td><td>3,840</td><td><b>2,845 对</b></td><td>2,421 对</td></tr></tbody></table>
+<div class="note">达到表中同序对数即可保证 124 项合并后正相关。低于该数时还需要进一步核对。这里的充分条件可能偏保守。</div>
+<p class="small">以上均为合成名次。补全以其余记录也有可比的预测与实测为前提。若部分记录不适用同一评价标准，必须重新界定可评价的范围。</p>
+<footer><span>本地审阅　/　扩展至整个发现库</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　63</b><span>混合来源与组内相关　·　2026.12.31</span></header>
+<h1>在真实文献里，删几篇会改变方向？</h1>
+<p class="lead">换一组有可用配对的公开数字来核查方法。取 NbThermo 中 88 条有配对的圆二色谱记录，按来源汇成 15 篇论文，每篇用一个平均熔解温度和一个平均结构恢复率。每篇权重相同。</p>
+<div class="stage"><div><b>105 / 105</b><span>保留 13 篇时均为正</span></div><p>15 篇合在一起的 Spearman 相关为 +0.297。任意移去两篇仍为正。若移去三篇，455 种组合中有<strong>四种</strong>转为负相关。</p></div>
+<div class="zone"><div class="lbl"><b>保留多少篇，最差能到多少？</b><span>逐组重排中秩</span></div>
+<svg id="paperplot" viewBox="0 0 640 175" role="img" aria-label="取 10 至 15 篇时最小相关逐步升高，在 12 与 13 篇之间跨过零。"></svg>
+<div class="web"><label for="keep">选择保留篇数<input type="range" id="keep" min="2" max="15" value="12"></label></div>
+<p id="paperresult" class="small"></p></div>
+<p>只凭全组相关和并列信息，通用公式能保证保留 14 篇时方向为正。掌握每篇的配对数据并全部枚举后，可以把结论再推进到 13 篇。</p>
+<h2>要判断 GDPa5 的发现组，最值得补齐什么？</h2>
+<table><thead><tr><th>需要核实的汇总量</th><th>可以回答的问题</th></tr></thead><tbody><tr><td>各指标的有效项数和评分方式</td><td>是否适用单张排名表的推导</td></tr><tr><td>发现组项数和两列最大并列数</td><td>能否保证已评发现组相关为正</td></tr><tr><td>完整发现库的可评分范围及组间比较</td><td>结果能否延伸到其余记录</td></tr></tbody></table>
+<div class="note">这 15 篇来自既往专题，考察的是另一个体外问题。它们可以检验删行界，不能代替 GDPa5 的独立复核。这里没有新增实验或临床疗效结论。</div>
+<p class="refs"><a href="https://huggingface.co/datasets/ginkgo-datapoints/GDPa5">数据卡</a><a href="https://datapoints.ginkgo.bio/updates/vhh-fc-developability-gdpa5">作者说明</a><a href="https://doi.org/10.64898/2026.08.18.745296">预印本</a><a href="https://doi.org/10.1093/database/baad021">NbThermo 原文</a><span class="web"><a href="研究结果.md">研究全文</a><a href="methods.md">证明</a><a href="README.md">复算说明</a></span></p>
+<footer><span>本地审阅　/　文献实例与待核资料</span><span>04　/　04</span></footer></article>
+<script>
+const db={"curves":{"HAC":[-0.6152788388,-0.5450980392,-0.4808236808,-0.4215267899,-0.3668891564,-0.316194332,-0.2694183865,-0.2259581882,-0.1853172352,-0.147538508,-0.1123326286,-0.0791831357,-0.0481652791,-0.019079556,0.0082501086,0.0340816327,0.0584393758,0.0814479638,0.1032186459,0.1238509918,0.1433581094,0.1619047619,0.1795625427,0.1963313456,0.2123411978,0.2275862069,0.2421228119,0.2560549974,0.2693208431,0.2820180492,0.2941849817,0.3058566434,0.3170650245,0.3277995051,0.338092148,0.3480087687,0.3575715161,0.3667337357,0.3755868545,0.3840861409,0.3923139578,0.400227596,0.407874231,0.4152689416,0.4224003844,0.4292843233,0.4359587436,0.4424345077,0.4486781816,0.4547458125,0.460605447,0.4663083838,0.4718241426,0.4771815995,0.4823887852,0.4874361593,0.4923323867,0.4971014493,0.5017338902,0.5062516786,0.5106310732,0.514893617,0.5190586001,0.5231038292,0.5270355565,0.5308843537,0.5346294629,0.5382760629,0.5418403062,0.5453037825,0.5486930545,0.5520008294,0.5552308739,0.5583867239,0.5614717006,0.564479659,0.5674233032,0.5702965953,0.5731113541,0.5758616674,0.5785585549,0.5811883532,0.5837619652,0.5862893195,0.5887575369,0.5911764706,0.5935481631,0.5958677686,0.5981442134,0.6003727541,0.6025554681],"HIC":[-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-0.9579591837,-0.908667467,-0.8619909502,-0.817894647,-0.7760845025,-0.7364589289,-0.6988455988,-0.663089542,-0.629051076,-0.5966040173,-0.5657510228,-0.5362600722,-0.5080909572,-0.4811513183,-0.4553571429,-0.4306776557,-0.4070367133,-0.3843648888,-0.3625987709,-0.3416803451,-0.321592985,-0.3022482722,-0.2836686787,-0.2657405621,-0.2484882142,-0.2318400592,-0.2157894737,-0.2002734108,-0.1853146853,-0.1708291708,-0.1568403116,-0.1433192686,-0.1302168022,-0.1175542278,-0.1052642626,-0.0933684317,-0.0818252883,-0.0706354073,-0.0597798352,-0.0492409566,-0.0390023834,-0.0290488538,-0.0193979933,-0.0100026201,-0.0008653875,0.0080265867,0.0166853303,0.0251085187,0.0333079108,0.0412944934,0.0490785405,0.056669667,0.0640652301,0.0712859978,0.0783178843,0.0851915075,0.0918930126,0.0984406882,0.1048315994,0.1110825307,0.1171809842,0.1231521764,0.128983854,0.1346824068,0.1402621598,0.1457119135,0.1510534207,0.1562757083,0.1613915989,0.1663982412,0.1713003846,0.1761025071,0.1808088335,0.1854233513,0.1899369285,0.1943666404],"AC-SINS":[-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-1.0,-0.9595678271,-0.9116742081,-0.8663877743,-0.8234155781,-0.7827329903,-0.7441558442,-0.7073820916,-0.6724786103,-0.6391768433,-0.6074810053,-0.5772158933,-0.5482813326,-0.5206365994,-0.4941916283,-0.4688644689,-0.4445804196,-0.421271266,-0.3989544257,-0.3774859717,-0.3568505663,-0.3369958884,-0.3179074447,-0.2995047913,-0.2817783537,-0.2646871529,-0.2481934566,-0.2322898154,-0.2169146643,-0.202063759,-0.1877069133,-0.1738162213,-0.1603658537,-0.1473536422,-0.1347340582,-0.1225270831,-0.1106703146,-0.0991839238,-0.0880294525,-0.0772075658,-0.066700715,-0.0564925711,-0.0465679248,-0.0369280089,-0.0275431948,-0.0184156341,-0.0095464726,-0.0008952794,0.0075215653,0.0157285032,0.0237229437,0.0315151515,0.0391030868,0.0465193864,0.053738523,0.0607916355,0.0676757205,0.0743985692,0.0809674954,0.0873798432,0.0936428505,0.0997633163,0.1057564058,0.1116103461,0.1173314924,0.122933922,0.12841474,0.1337792642,0.1390250116,0.14417188,0.1492023928,0.1541357039,0.1589622002,0.1636998093,0.168339116,0.172884343]},"cap":[0.7378937894,0.7380355064,0.7382659126,0.7386029191,0.7390024038,0.7394912502,0.7401321729,0.7408813216,0.7416319884,0.7423483248,0.7433355498,0.744325404,0.7456885051,0.7464217644,0.7479927007,0.7501372537,0.7505584785,0.751751458,0.7536127079,0.7560405779,0.7589335308,0.7601157141,0.7607976094,0.7620375534,0.7638125408,0.7661013993,0.7688844704,0.7721433146,0.7758604372,0.7800190295,0.7846027219,0.789595346,0.7897576201,0.7902448429,0.7910582181,0.7921997603,0.7936723076,0.7954795389,0.7976259973,0.8001171189,0.8029592676,0.8061597766,0.8097269962,0.81367035,0.8180003991],"plates":{"64":{"case":"base","metric":"HAC","m":"100","d":"64","D":"15415","pooled":"0.8150015002","subset":"0.2941849817","all_reverse":"-0.8220928403","all_opposite":"-0.5955625492","all_same":"0.9029740362","synthetic_y_by_x":"41 42 43 44 45 40 39 38 37 36 35 34 33 32 31 30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 46 6 5 4 3 2 1 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100"},"100":{"case":"center","metric":"HAC","m":"100","d":"100","D":"14998","pooled":"0.8200060006","subset":"0.8200060006","all_reverse":"-0.0454634146","all_opposite":"-0.0309866247","all_same":"0.9055987411","synthetic_y_by_x":"42 43 41 40 44 39 38 37 36 35 34 33 32 31 30 29 28 27 45 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100"}},"papers":[{"d":"2","sets":"105","undefined":"2","negative":"39","zero":"0","positive":"64","min_r":"-1.0000000000","max_r":"1.0000000000","effective_bound":"-1","min_set":"P01 P10"},{"d":"3","sets":"455","undefined":"0","negative":"151","zero":"12","positive":"292","min_r":"-1.0000000000","max_r":"1.0000000000","effective_bound":"-1","min_set":"P01 P10 P11"},{"d":"4","sets":"1365","undefined":"0","negative":"398","zero":"93","positive":"874","min_r":"-1.0000000000","max_r":"1.0000000000","effective_bound":"-1","min_set":"P01 P10 P11 P12"},{"d":"5","sets":"3003","undefined":"0","negative":"824","zero":"132","positive":"2047","min_r":"-1.0000000000","max_r":"1.0000000000","effective_bound":"-1","min_set":"P05 P10 P11 P12 P13"},{"d":"6","sets":"5005","undefined":"0","negative":"1216","zero":"39","positive":"3750","min_r":"-0.8285714286","max_r":"1.0000000000","effective_bound":"-1","min_set":"P01 P05 P10 P11 P12 P13"},{"d":"7","sets":"6435","undefined":"0","negative":"1275","zero":"103","positive":"5057","min_r":"-0.7748062179","max_r":"1.0000000000","effective_bound":"-1","min_set":"P02 P06 P07 P09 P11 P14 P15"},{"d":"8","sets":"6435","undefined":"0","negative":"1010","zero":"103","positive":"5322","min_r":"-0.6586944441","max_r":"0.9940297974","effective_bound":"-1","min_set":"P02 P06 P07 P09 P10 P11 P14 P15"},{"d":"9","sets":"5005","undefined":"0","negative":"592","zero":"35","positive":"4378","min_r":"-0.4873949580","max_r":"0.9790880682","effective_bound":"-1","min_set":"P02 P06 P07 P09 P10 P11 P12 P14 P15"},{"d":"10","sets":"3003","undefined":"0","negative":"245","zero":"5","positive":"2753","min_r":"-0.2682926829","max_r":"0.9118583155","effective_bound":"-1","min_set":"P01 P02 P06 P07 P09 P10 P11 P12 P14 P15"},{"d":"11","sets":"1365","undefined":"0","negative":"60","zero":"1","positive":"1304","min_r":"-0.1278538813","max_r":"0.8428267880","effective_bound":"-0.7909090909","min_set":"P02 P05 P06 P07 P09 P10 P11 P12 P13 P14 P15"},{"d":"12","sets":"455","undefined":"0","negative":"4","zero":"0","positive":"451","min_r":"-0.0175438596","max_r":"0.7460606888","effective_bound":"-0.3776223776","min_set":"P01 P02 P05 P06 P07 P09 P10 P11 P12 P13 P14 P15"},{"d":"13","sets":"105","undefined":"0","negative":"0","zero":"0","positive":"105","min_r":"0.0661157025","max_r":"0.6308539945","effective_bound":"-0.0824175824","min_set":"P01 P02 P04 P05 P06 P07 P09 P10 P11 P12 P13 P14 P15"},{"d":"14","sets":"15","undefined":"0","negative":"0","zero":"0","positive":"15","min_r":"0.1674008811","max_r":"0.5066079295","effective_bound":"0.1340659341","min_set":"P01 P02 P03 P04 P05 P06 P07 P09 P10 P11 P12 P13 P14 P15"},{"d":"15","sets":"1","undefined":"0","negative":"0","zero":"0","positive":"1","min_r":"0.2969588551","max_r":"0.2969588551","effective_bound":"0.2964285714","min_set":"P01 P02 P03 P04 P05 P06 P07 P08 P09 P10 P11 P12 P13 P14 P15"}]}, el=k=>document.getElementById(k), put=(k,v)=>el(k).textContent=v, format=x=>(+x>0?'+':+x<0?'−':'')+Math.abs(x).toFixed(4)
+const G='#006f63',B='#193c52',R='#ab4b23',L='#bacfce',f=(x,y,s,a="middle",c=B)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" style="fill:'+c+'">'+s+'</text>',
+ln=(x,y,a,b,c=L,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" '+d+'/>',
+dot=(x,y,c,r=4)=>'<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>',
+path=(a,X,Y,c=G)=>'<polyline fill="none" stroke-width="3" stroke="'+c+'" points="'+a.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'
+function select(key,value){document.querySelectorAll('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',b.dataset[key]==value?'true':'false'))}
+let met='HAC'
+function plot(){
+const n=+el('m').value,v=db.curves[met],z=v[n-70],X=i=>60+i*6.13,Y=t=>88-t*73
+let s=''
+for(let y of [-1,-.5,0,.5,1])s+=ln(60,Y(y),612,Y(y),y===0?'#536877':L)+f(47,Y(y)+5,y,'end')
+for(let i=0;i<=90;i+=15)s+=f(X(i),186,70+i)
+s+=path(v,X,Y)+ln(X(n-70),15,X(n-70),161,B,'stroke-dasharray="4 3"')+dot(X(n-70),Y(z),z<0?R:G,6)
+el('curve').innerHTML=s
+put('n',n);put('mm',n+' 项');put('d',n-36);put('lower',format(z));el('lower').className=z<0?'neg':''
+put('mlabel',met+'　发现组下界随评分数变化')
+put('explain','在这组假设下，评分达到 '+(70+v.findIndex(t=>t>0))+' 项时即可保证已评发现组为正。横轴为假设的总评分项数。')
+select('metric',met)}
+function tied(){
+const t=+el('cap').value,q=db.cap[t-1],X=i=>65+12.15*i,Y=r=>148-(r-.68)*850
+let s=''
+for(let r of [.70,.75,.80])s+=ln(65,Y(r),600,Y(r))+f(56,Y(r)+5,r.toFixed(2),'end')
+for(let i of [1,10,20,30,40,45])s+=f(X(i-1),175,i)
+s+=ln(65,Y(.815),600,Y(.815),R,'stroke-dasharray="6 4"')+f(66,22,'0.815　显示为 0.82 的下沿','start',R)
+s+=path(db.cap,X,Y)+ln(X(t-1),Y(q),X(t-1),149,B,'stroke-dasharray="3 4"')+dot(X(t-1),Y(q),q<.815?G:R,6)
+el('tieplot').innerHTML=s;put('tc','最大并列 '+t+' 项')
+put('tmsg','上界为 '+q.toFixed(5)+(q<.815?'，低于 0.815。总体若显示 0.82，发现组只能为正。':'，已超过 0.815。下方计数表给出能实际达到的反例。')+'横轴为最大并列数。')}
+function show(d){
+const rec=db.plates[d],e=124-d,arr=rec.synthetic_y_by_x.split(' ').map(Number).slice(0,d)
+let s=''
+for(let k of [0,1]){
+ let X=x=>47+315*k+x*1.87,Y=y=>240-1.63*y
+ s+=f(X(62),21,k?'两组顺序相反':'两组顺序相同')
+ for(let a of [0,62,124])s+=ln(X(a),Y(0),X(a),Y(124))+ln(X(0),Y(a),X(124),Y(a))
+ for(let i=1;i<=124;i++){
+ let r=i<=d?arr[i-1]+k*e:i-k*d
+ s+=dot(X(i),Y(r),i<=d?G:'#c45724',2.2)}}
+el('places').innerHTML=s;put('plabel','绿点为已评 '+d+' 项，橙点为补入 '+e+' 项')
+put('known',format(rec.subset));put('same',format(rec.all_same));put('opp',format(rec.all_opposite))
+put('placement',d===100?'原 100 项在两图中内部顺序完全一致。右图中橙点的预测名次高于绿点，实测名次则全部低于绿点。':'假设评分表含 36 项临床来源和 64 项早期来源。先取出 64 项，保留其顺序，再补入同一批 60 项。两图都只画早期库。')
+select('group',d)}
+function paper(){
+const d=+el('keep').value,r=db.papers[d-2],v=db.papers.slice(8)
+let X=i=>60+103*i,Y=t=>79-t*186,s=ln(9,Y(0),630,Y(0),L)
+v.forEach((z,i)=>{
+ let u=+z.min_r,y=Y(u),x=X(i)
+ s+='<rect x="'+(x-27)+'" y="'+Math.min(y,79)+'" width="54" height="'+Math.abs(y-79)+'" fill="'+(u<0?R:G)+'" opacity="'+(+z.d===d?1:.74)+'"/>'
+ s+=f(x,y+(u<0?18:-7),(u<0?'−':'+')+Math.abs(u).toFixed(3))+f(x,172,z.d+' 篇')})
+el('paperplot').innerHTML=s;put('paperresult','图示保留 10 至 15 篇时的最低相关。保留 '+d+' 篇有 '+r.sets+' 种，'+r.positive+' 种为正，'+r.negative+' 种为负，'+r.zero+' 种为零，'+r.undefined+' 种无法定义。最低为 '+format(r.min_r)+'。')}
+el('m').oninput=plot;el('cap').oninput=tied;el('keep').oninput=paper
+document.querySelectorAll('[data-metric]').forEach(b=>b.onclick=()=>{met=b.dataset.metric;plot()})
+document.querySelectorAll('[data-group]').forEach(b=>b.onclick=()=>show(+b.dataset.group))
+window.onbeforeprint=()=>{met='HAC';el('m').value=100;el('cap').value=44;el('keep').value=12;plot();tied();show(100);paper()}
+plot();tied();show(100);paper()
+</script></body></html>

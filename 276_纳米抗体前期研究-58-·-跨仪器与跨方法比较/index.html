@@ -1,0 +1,203 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>同一份测量，四种读法能统一吗？｜前期研究 58</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+h1{letter-spacing:.01em}header b{letter-spacing:.055em}.accent{color:#a24d26}.figure{background:#f5f8f7;padding:12px 15px;margin-top:13px}svg{display:block;width:100%;height:auto;font-family:Arial,"Microsoft YaHei",sans-serif}.figure p{margin:5px 0 0}.stat{font:600 22px Arial;color:#006855}.mono{font-family:Consolas,monospace;font-size:15px}.actions output{display:block;overflow-wrap:anywhere}.actions label{max-width:100%}select{max-width:100%}p{overflow-wrap:anywhere}.web a{margin-right:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0}.pair>div{border-block-start:2px solid #809c97;padding:10px 0}.pair b{color:#065f55}.pair p{font-size:14.5px;line-height:1.72;margin:5px 0}@media(max-width:600px){.pair{grid-template-columns:1fr;gap:6px}.figure{padding:8px 5px}th,td{font-size:12px;font-variant-numeric:tabular-nums}.mono{font-size:13px}.stat{font-size:18px}.actions{padding:12px}}@media print{.pair p{font-size:14px}th,td{padding:8px 10px}.figure{padding:10px 14px}}
+
+input[type=range]{width:min(340px,100%);vertical-align:middle} .actions output{font-size:14px;margin-top:6px} .accent{color:#a54321} .pairline{margin:0 0 4px}a{margin-right:10px}th,td{padding:6px 8px}h1{font-size:30px}.trio b{font-size:30px} .tag{display:inline-block;padding:2px 7px;background:#f8ebdf;color:#8a3819;border-radius:3px} .figure{padding:10px 12px}.small{margin-top:8px}.math{font:20px Cambria,serif;text-align:center;padding:10px;color:#164440;background:#f1f5f6}
+@media print{h1{font-size:27px}article{padding-top:37px}.trio{margin:14px 0}.trio b{font-size:28px}.trio>div{padding:11px 14px}.figure{margin:10px 0}.note{margin:10px 0}h2{margin:14px 0 6px} th,td{padding:6px 9px}}
+@media(max-width:600px){h1{font-size:24px}.trio b{font-size:22px}.trio>div{padding:8px 6px}.figure{padding:9px 2px}.math{font-size:16px}th,td{padding:6px 3px;font-size:12px}.small{font-size:12.5px}select{max-width:100%}}
+td:first-child{overflow-wrap:anywhere}select{max-width:100%;text-overflow:ellipsis}.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.grid label{display:block;margin:0;min-width:0}.grid select{display:block;width:100%}.sep{font-size:12px;letter-spacing:.1em}.pairbox{font-size:14px;font-weight:bold;margin:7px 0 1px} .trio span{line-height:1.55} @media(max-width:520px){.grid{grid-template-columns:1fr}.trio span{font-size:11.5px}.trio b{font-size:20px}.pairbox{font-size:12px}h1{font-size:22px}}@media print{h2{font-size:17px}.lead{font-size:16px}.trio b{font-size:27px}.small{font-size:13px}.trio>div{padding:10px 12px}}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px 3px;align-items:center} .chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:#e1efeb;color:#00483f;border-radius:3px;padding:2px 8px;font-size:13px}
+.cases{padding:10px 14px;background:#f2f6f5;border-left:3px solid #437979;margin:10px 0}.cases b{color:#006057}.cases p{font-size:14px}.swatches{font-size:13px;color:#425f65}.swatches i{display:inline-block;width:11px;height:11px;background:#05776b;margin:0 4px 0 0}.swatches span{white-space:nowrap;margin-right:14px}input[type=range]{max-width:100%}summary{color:#16534f;cursor:pointer}.list{overflow-x:auto;max-height:380px} .list table{white-space:nowrap}.list table td{font-size:13px;text-align:left}.list th{text-align:left}.accent{font-weight:600}
+@media print{article{padding-top:39px}.web{display:none}.small{font-size:13.4px}.cases{padding:9px 15px}.figure{padding:12px 16px}}
+
+button,textarea{font:inherit;font-size:14px}button{padding:6px 12px;background:#006358;color:white;border:0;border-radius:4px;cursor:pointer}button:disabled{background:#83979a;cursor:default}
+textarea{width:100%;display:block;margin:6px 0;padding:9px;color:#173441;border:1px solid #80a6a6}button.alt{background:#355967}.mono{overflow-wrap:anywhere}td{font-size:14px}.web{overflow-wrap:anywhere}.actions{margin-bottom:14px}h1{font-size:29px}.trio b{font-size:28px}.tight td{padding:5px 6px}.tight th{padding:6px}.eq{font-size:17px;text-align:center;color:#075653;background:#eef5f3;padding:10px}.tint{color:#ab4b21}.note{font-size:15px}.cases p{font-size:15px}
+@media(max-width:580px){.trio b{font-size:19px}h1{font-size:22px}td{font-size:11.5px}th{font-size:11px} .tight td{padding:4px 2px} .tight th{padding:5px 2px}.mono{font-size:12px}.note{font-size:14px}}@media print{h1{font-size:27px}.trio b{font-size:28px}td{font-size:14.2px}}
+
+h1{font-size:28px}.choice{margin:1px 0 7px}.num{font-family:Arial,sans-serif}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two p{font-size:14.5px}.two b{color:#046759}.two>div{border-top:2px solid #91b3ae;padding-top:8px}
+@media(max-width:600px){h1{font-size:22px}.two{grid-template-columns:1fr;gap:6px}header{letter-spacing:0}td,th{font-size:11px}}
+@media print{.two p{font-size:14px}h1{font-size:26px}.web{display:none}.two{gap:20px}}
+button{cursor:pointer;border:1px solid #056a5d;color:#06584c;background:#edf8f3;padding:6px 10px;font:inherit}output{display:block;overflow-wrap:anywhere}.actions label{max-width:100%;margin:0}.actions select{max-width:100%;width:auto} @media(max-width:520px){.trio{grid-template-columns:1fr}.trio>div{display:flex;align-items:center;gap:12px}.trio b{min-width:105px}.trio span{font-size:13px}td,th{font-size:12px}select{width:100%}} @media print{body{font-size:16.5px;line-height:1.85}.small{font-size:15px;line-height:1.78}h2{font-size:19px;margin:19px 0 8px}.note{padding:15px 17px;margin:15px 0}h1{font-size:30px;margin:22px 0 14px}th,td{padding:7px 8px;font-size:14px}.lead{font-size:17.5px}} @media(max-width:600px){table.tight td:first-child{max-width:75px}.tight th,.tight td{font-size:10px}th{overflow-wrap:anywhere;max-width:70px}} </style><style>
+article{border-top:6px solid #0d7066}.score{margin:12px 0 14px;padding:16px 20px 18px;background:#143d49;color:white;border-radius:5px}.score div:first-child{display:flex;gap:16px;align-items:center;justify-content:space-between}.score b{font:600 47px/1.2 Arial;color:#a8efd6;white-space:nowrap}.score .msg{font-size:14px;line-height:1.7;max-width:395px}.track{height:16px;border-radius:3px;display:flex;overflow:hidden;background:#8ba1a9;margin:14px 0 9px}.track i{background:#62c8ab}.track em{background:#ffbe7a}.key{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px}.key span:nth-child(1){color:#b6f0dd}.key span:nth-child(2){color:#ffcf9c}
+button{font:inherit;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 10px;font-size:14px}
+.band{display:grid;grid-template-columns:130px 1fr;align-items:center;gap:8px;font-size:14px;line-height:1.6;margin:9px 3px}.strip{background:repeating-linear-gradient(to right,transparent,transparent calc(6.25% - 1px),#ced8d8 calc(6.25% - 1px),#ced8d8 6.25%),#e5edec;height:24px;display:flex}.strip i,.strip em{background:#077960;height:100%;display:block}.strip em{background:#ba612e}.matrix{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}.matrix>section{background:#f0f6f5;padding:12px 18px}.matrix b{font-size:17px}.matrix table{background:white;text-align:center;margin:8px 0 0}.matrix td,.matrix th{text-align:center;font:600 16px/1.2 Arial;min-width:26px;padding:7px;border:2px solid #f0f6f5}.matrix td:first-child{background:#dbe9e6}.matrix td.win{color:white;background:#007660}.matrix td.lose{background:#f8e5d7;color:#8e4d22}
+input[type=text]{width:66px;padding:5px;border:1px solid #8fa7a9;font:inherit;color:#143d49}.actions{font-size:14px}.actions label{margin:4px 8px 4px 0}.actions input[type=range]{vertical-align:middle;max-width:100%}.shaded td{background:#e9f4ee}
+.planes{display:flex;align-items:center;gap:20px}.planes>div:first-child{width:56%}.planes p{flex:1}.matrix p{margin:3px 0}.plain td{padding-block:7px}.dark{font-weight:bold;color:#153e4c}.caption{font-size:12px;letter-spacing:.06em;color:#51716e}
+@media(max-width:630px){.score{padding:15px}.score div:first-child,.planes{display:block}.score b{font-size:37px}.score .msg{margin-top:6px}.matrix{gap:6px}.matrix>section{padding:7px}.matrix td,.matrix th{font-size:14px;padding:6px 2px;min-width:19px}.matrix b{font-size:14px}.planes>div:first-child{width:100%}.key{font-size:12px;gap:3px 10px}.band{grid-template-columns:100px 1fr;font-size:12px}th,td{overflow-wrap:anywhere}.dense td,.dense th{padding:6px 2px;font-size:11.3px}.actions label{display:block}}
+@media print{article{border:0}.score{margin:13px 0}.score b{font-size:43px}.score .msg{max-width:365px}.tabs{display:none}.matrix{margin:14px 0}.matrix>section{padding:10px 15px}.planes{gap:18px}.planes>div:first-child{width:54%}.plain td{padding-block:6px}.figure{padding:12px 14px}}
+@media print{body{font-size:14.6px;line-height:1.59}article{padding:34px 48px 28px}footer{bottom:29px;left:48px;right:48px}h1{margin:14px 0 10px}h2{font-size:17.5px;margin:14px 0 7px}.lead{font-size:15.6px}.small{line-height:1.57}.figure{padding:10px 13px;margin-top:10px}.score{margin:10px 0}.note{padding:10px 13px;margin:11px 0}.matrix{margin:11px 0}.matrix td,.matrix th{padding:6px 5px}.matrix>section{padding:8px 12px}.plain td{padding-block:6px}article:nth-child(2) .figure p{margin:4px 0!important}article:nth-child(2) p{margin:5px 0}.trio{margin:13px 0}}
+
+.stage{background:#132f47;color:#f6fbfa;padding:18px 22px;margin:16px 0;display:flex;align-items:center;gap:24px;border-radius:4px}.stage b{font:600 44px/1.12 Arial;color:#9ee7d5;white-space:nowrap}.stage p{font-size:15px;margin:0;line-height:1.6}.stage span{display:block;color:#b5cecc;font-size:13px;margin-top:6px}
+.tiles{display:flex;gap:5px;margin:9px 0 12px}.tiles i{background:#adbfc5;flex:1;aspect-ratio:1.55;border-radius:2px}.tiles i.hot{background:#a34727}.tiles i.warm{background:#ebaa68}.mark{font-weight:bold;color:#953e24}.calc{display:flex;gap:15px;flex-wrap:wrap}.calc div{flex:1}.calc b{display:block;color:#164a4f;font:600 26px/1.3 Arial}
+.caption{font-size:13px}.plot{padding:13px;background:#f3f7f5;margin:12px 0}.plot svg{height:auto;width:100%}.plot p{margin:6px 0 0}
+.gauge{display:grid;grid-template-columns:125px 1fr 100px;align-items:center;gap:13px;margin:10px 0;font-size:14px}.gauge b{font:600 16px Arial;text-align:right;color:#164a4f}.gauge i{height:22px;display:block;background:#0a756a}.gauge div{background:#dce5e6}.gauge i.rust{background:#bb6033}.legend{color:#4d6571;font-size:13px}.small b{color:#173f50}.web{line-height:2.1}
+@media(max-width:630px){.stage{display:block;padding:15px 15px}.stage b{font-size:37px}.stage p{margin-top:10px}.gauge{grid-template-columns:89px 1fr 67px;gap:8px;font-size:12px}.gauge b{font-size:12.5px}.tiles{gap:3px}.calc{gap:6px}.calc b{font-size:21px}.plot{padding:9px}.caption{font-size:12px}.tabs button{font-size:13px;padding:6px 10px}th,td{font-size:12px}}
+@media print{.stage{margin:14px 0;padding:16px 20px}.stage b{font-size:42px}.stage p{font-size:14.6px}.stage span{font-size:12px}.plot{padding:11px 14px}h2{margin-top:17px}.legend{font-size:12.5px}}
+@media print{body{font-size:15.35px;line-height:1.68}.small{font-size:13.6px;line-height:1.68}.lead{font-size:16.25px}h1{margin-top:18px}.stage>div{min-width:130px}.stage p{font-size:15px}.note{padding:12px 15px}.plain td{padding-block:7px}article:nth-child(4) .plot{margin:17px 0}article:nth-child(4) .note{margin:17px 0}}
+.seg{display:flex;gap:2px;height:32px;margin:8px 0 18px}.seg span{display:flex;justify-content:center;align-items:center;color:white;font:600 15px Arial}.p{background:#0b7064}.r{background:#485a9b}.ds{background:#dfad59;color:#172f43!important}.co{background:#933d39}.na{background:#61717d}.seg span:empty{display:none}.key5{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13px}.key5 i{display:inline-block;width:9px;height:9px;margin-right:5px}.lbl{display:flex;font-size:14px;justify-content:space-between;align-items:center}.readout{background:#f2f7f6;padding:11px 15px;margin:12px 0;border-radius:5px}.readout strong{font-size:22px;display:block}.pick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.pick button{min-width:37px;height:37px;font:600 14px Arial;padding:5px;border:0;color:white}.pick button[aria-pressed=true]{outline:3px solid #16344a;outline-offset:1px}.mono{font:600 17px/1.7 Consolas,monospace;color:#135f55}.control label{display:block;margin:0}.control{display:grid;grid-template-columns:1fr 1fr;gap:16px}.control input{width:100%}.panel{padding:15px;background:#f0f6f5;margin:16px 0}.panel p{margin:5px 0}.printtitle{font:600 23px/1.6 SimSun,serif}.p2 th,.p2 td{text-align:center}.p2 th:first-child,.p2 td:first-child{text-align:left}.p2 th{font-size:14px}.p2 td{font:600 17px/1.5 Arial}.p2 td:first-child{font:14px/1.5 'Microsoft YaHei',sans-serif}.wrap{overflow-wrap:anywhere}#values td{font:14px/1.4 Consolas,monospace}#values td:first-child{font-family:'Microsoft YaHei',sans-serif}.cell{background:#e6f4ee}.darkrow td{background:#d1e9e4}
+@media(max-width:630px){.seg span{font-size:11px}.key5{font-size:11.5px;gap:4px 10px}.p2 td,.p2 th{font-size:13px}.p2 td:first-child{font-size:12px}.control{gap:8px}.lbl{font-size:12px}.mono{font-size:14px}.actions{padding:10px}#values td{font-size:12px}.stage b{font-size:35px}}
+@media print{.seg{margin:6px 0 13px}.panel{padding:11px 15px;margin:12px 0}.key5{font-size:13px}.mono{font-size:16px}h1{font-size:29px}.large td{padding:8px 10px}}
+.Y1{background:#006e64}.Y2{background:#ba5c34}.Y3{background:#50568d}.Y0{background:#5b7079}.testline{display:grid;grid-template-columns:118px 1fr 64px;gap:14px;align-items:center;margin:13px 0}.testline i{display:block;background:#076e68;height:20px}.testline span{background:#dce7e8}.testline b{font:600 16px Arial;text-align:right}.testline:nth-child(2) i{background:#ad5430}.testline:nth-child(3) i{background:#53598a}.showitem{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.showitem b{font-size:18px}.pick button{min-width:34px;height:34px}.pick button[aria-pressed=true]{outline-offset:1px}.panel .readout{background:white}.measures .num{font:600 25px/1.3 Arial;color:#0d625c}.measures>div{border-top:2px solid #699d96}.measures p{font-size:13px;line-height:1.6}.measures b{font-size:23px}.grade{background:#e9f5f0}.demo{margin:16px 0}.demo div{padding:6px 10px;display:grid;grid-template-columns:105px 1fr;align-items:center;border-bottom:1px solid #cbd9d8}.demo div b{color:#016457}.demo div span{font:600 18px/1.7 Consolas,monospace;word-spacing:.12em}.resultbars{margin-top:12px}.tilemini{font-size:13px;background:#e7eff2;border-radius:5px;padding:3px 8px}
+@media(max-width:630px){.testline{grid-template-columns:92px 1fr 44px;gap:8px;font-size:13px}.testline b{font-size:13px}.demo div{grid-template-columns:76px 1fr}.demo div span{font-size:14px}.measures b{font-size:18px}.measures p{font-size:12px}.showitem{flex-wrap:wrap}.pick button{min-width:31px;height:32px}.wrap td,.wrap th{font-size:12px}.stage>div{min-width:0} .control select{max-width:100%;font-size:13px} .control{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stage>div b{font-size:34px}}
+@media print{.demo{margin:10px 0}.measures{margin:10px 0}.measures>div{padding:10px 12px}.panel{margin:12px 0}h2{margin-top:15px}.stage{padding:15px 18px}.stage p{font-size:14.6px}.stage b{font-size:39px}.trio b{font-size:28px}.trio span{font-size:13.5px}.measure td{padding:7px 9px}.testline{margin:10px 0}}
+textarea{display:block;resize:vertical;width:100%;font:15px/1.65 Consolas,monospace;padding:10px;border:1px solid #679a94;background:white;color:#173441}textarea[readonly]{background:#edf3f3}.actions #go{background:#00675b;color:white}#msg{color:#924827;font-weight:bold}#simtab{table-layout:fixed;overflow-wrap:anywhere}#simtab td{font-variant-numeric:tabular-nums}@media(max-width:630px){#simtab td,#simtab th{font-size:12px}}@media print{article:first-child .stage>div{min-width:154px}}
+.zone{background:#f0f6f6;border:1px solid #e0ebea;padding:14px 20px;margin:15px 0 10px}
+.zone svg{display:block;width:100%;height:auto}
+input[type=range]{width:100%;accent-color:#006858;margin:8px 0;display:block}
+#compare{table-layout:fixed}#compare td,#compare th{text-align:center}#compare td{font-size:20px;font-weight:600;padding:11px 0;color:#0a655c}#compare td:first-child{font-size:15px}#compare td.out{background:#fcebdc;color:#944124}#compare td.miss{color:#97a6aa}#compare td.on{background:#daede7}#compare th{font-size:14px}
+#read{color:#00635e;font-size:18px;line-height:1.6;font-weight:bold}
+.numtiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.numtiles div{padding:10px;background:white;font-size:13px}
+.numtiles b{font-size:23px;display:block;color:#006458;line-height:1.3}
+.darkrow td{font-weight:bold}.ink{color:#934221;font-weight:bold}
+.disc{font-size:13px;line-height:1.7;color:#48626b}
+@media(max-width:630px){.zone{padding:9px}.stage>div b{font-size:29px}#compare th,#compare td:first-child{font-size:12px}#compare td{font-size:16px}th,td{padding:6px 3px!important}.numtiles div{padding:6px;font-size:12px}.numtiles b{font-size:18px}.numtiles{gap:5px}.stage{padding:13px}.lbl{flex-wrap:wrap;gap:5px}.zone svg{margin:10px 0}}
+@media print{.zone{padding:11px 16px}.zone svg{max-height:192px}.stage b{font-size:37px}.stage{margin:12px 0}h1{margin:15px 0 9px}.note{margin:12px 0}table{margin:10px 0}td,th{padding:7px 8px}h2{margin:16px 0 6px}.tabs,.web{display:none!important}.disc{font-size:13px}article:first-child .stage>div{min-width:211px}}
+@media(min-width:631px),print{.stage>div{flex:none;min-width:max-content!important}.stage span{white-space:nowrap}}@media print{article:nth-child(2) .stage,article:nth-child(3) .stage{gap:19px}article:nth-child(3) .stage b{font-size:33px}article:nth-child(2) td{padding-block:6px}article:nth-child(2) .zone{margin-block:10px}article:nth-child(3) td{padding-block:6.5px}}@media(max-width:630px){.stage b{font-size:27px!important}#pairs{table-layout:fixed}#pairs th{font-size:11px}#pairs td{font-size:11px}#pairs td:last-child,#pairs th:last-child{width:25%}}#marks{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:12px 0}
+#marks button{font:600 15px/1.3 Arial;padding:9px 0;color:white;border:0;min-width:0;border-radius:3px}
+#marks .yes{background:#097166}#marks .no{background:#a24828}#marks .off{background:#647681}
+#marks button:focus-visible,#marks button:hover{outline:2px solid #102f43;outline-offset:1px}
+#marks+div{font-size:13px}
+#loop{display:flex;gap:14px;align-items:center;justify-content:space-between;font-size:15px}
+#loop span{flex:1;text-align:center;padding:12px 0;background:white;color:#214154}
+#loop b{display:block;font:600 25px/1.5 Arial;color:#006756}
+#loop b.bad{color:#9b4326}.prooftiles{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:12px 0}
+.prooftiles div{padding:8px;background:#fceee5;color:#8d3c1c;text-align:center;font:600 15px/1.7 Arial}
+.prooftiles span{display:block;color:#904d36;font-size:13px}
+.prooftiles strong{color:inherit}
+#barrow{display:flex;gap:8px;align-items:end}
+#barrow div{flex:1;background:#dfeaea;display:flex;flex-direction:column;justify-content:flex-end;height:142px}
+#barrow i{width:100%;background:#096c61;display:block}
+#barrow b{font:600 16px Arial;text-align:center;margin-bottom:4px}
+#barrow span{text-align:center;background:white;line-height:2;font-size:13px}
+@media(max-width:630px){#marks{grid-template-columns:repeat(5,1fr)}#marks button{font-size:13px}#loop{gap:5px}#loop b{font-size:17px}#loop span{font-size:12px}.prooftiles{grid-template-columns:repeat(2,1fr)}#barrow{gap:4px}#barrow span{font-size:11px}th,td{word-break:normal!important;overflow-wrap:anywhere}.stage span{white-space:normal}}
+@media print{#marks button{padding:7px 0}article:nth-child(2) .zone{padding:12px 16px}.prooftiles div{padding:6px}.prooftiles span{font-size:12px}.note{font-size:15px}article:first-child .stage>div{min-width:145px!important}}
+</style></head><body><article><header><b>纳米抗体前期研究　/　58</b><span>跨仪器与跨方法比较　·　2026.12.30</span></header>
+<h1>同一份纳米抗体测量，四种读法能统一吗？</h1>
+<p class="lead">34 个研究组用 40 台仪器研究同一对参照材料。一份记录有两路信号，各由两套软件分析，得到四个解离常数 K<sub>D</sub> 估计值。其中 39 台保留了完整的四列结果。</p>
+<div class="stage"><div><b id="score"></b><span id="subtitle"></span></div><p id="message"></p></div>
+<p>我们允许每一列乘一个固定的正数。这四个数必须用于所有仪器。只有同一台校正后的最大值不超过最小值的指定倍数，才计入覆盖。</p>
+<div class="tabs"><button data-err="0">图中点值</button><button data-err="1">允许上下 1 像素</button></div>
+<div class="tabs"><button data-fold="5/4">1.25 倍</button><button data-fold="3/2">1.5 倍</button><button data-fold="2">2 倍</button><button data-fold="3">3 倍</button><button data-fold="5">5 倍</button><button data-fold="10">10 倍</button></div>
+<div class="zone"><div class="lbl"><b>一组达到上限的仪器组合</b><span>一格代表一台仪器</span></div><div id="marks"></div><div>绿色为纳入，棕色为未纳入，灰色为原文缺一项的 N14。最优组合可能不止一种。</div>
+<p class="web small" id="readone" aria-live="polite"></p></div>
+<h2>放宽差距，最多能覆盖多少台？</h2>
+<div id="barrow"></div>
+<p class="disc" id="barcap"></p>
+<div class="note"><b>关键边界</b>　把两幅图分开读取，按点值都只能覆盖 27 台。允许每个数朝最有利方向移动两像素，两幅图也都只能覆盖 28 台。至少 11 台不能同时纳入同一套两倍换算。</div>
+<p>两倍是便于核对的分析尺度。这个结论针对公开的点估计，不能据此判定仪器合格率、实验室质量或真实常数之间的差异。</p>
+<p class="disc"><a href="https://link.springer.com/article/10.1007/s00249-021-01532-6#Fig10">López-Méndez 等，2021，图 10、11、13</a>　·　多实验室公开资料的二次分析</p>
+<footer><span>本地审阅　/　共同换算的覆盖范围</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　58</b><span>跨仪器与跨方法比较　·　2026.12.30</span></header>
+<h1>两两都能换算，三种读法合起来却不行</h1>
+<p class="lead">只取三个仪器编号和三列，矛盾就能用乘法核对。A 为第一路信号经 MOAA 得到的读数，C、D 为第二路信号分别经 MOAA、PALMIST 得到的读数。此例在查看数据后选出。</p>
+<table><thead><tr><th>编号</th><th>A，nM</th><th>C，nM</th><th>D，nM</th><th>取一组比值</th></tr></thead><tbody>
+<tr><td>N18</td><td class="cell">212.21</td><td class="cell">212.85</td><td>209.85</td><td>A / C</td></tr>
+<tr><td>N31</td><td>97.01</td><td class="cell">255.46</td><td class="cell" id="dval">100.00</td><td>C / D</td></tr>
+<tr><td>N11</td><td class="cell">94.44</td><td>356.96</td><td class="cell">359.96</td><td>D / A</td></tr></tbody></table>
+<div class="zone"><div class="web"><label for="d">试改 N31 的 D 值，单位 nM</label><input id="d" type="range" min="80" max="180" step="1" value="100">
+<div class="tabs"><button id="orig">恢复图中估计</button><button id="bar">改到误差条内的 150</button></div></div>
+<div id="loop"><span>N18　A / C<b></b></span>×<span>N31　C / D<b></b></span>×<span>N11　D / A<b></b></span></div>
+<p id="prod" aria-live="polite"></p></div>
+<p>设三列各乘 a、c、d。乘积里多出的三个因子是 a/c、c/d、d/a，乘在一起恰好为 1。若三台的每组比都能压到两倍以内，三个比的乘积最多为 2 × 2 × 2＝8。</p>
+<h2>原始点值下，最小可达的最大偏差</h2>
+<div class="numtiles" style="background:#e8f2f0;padding:9px"><div>只换算 A、C<b>1.941 倍</b></div><div>只换算 A、D<b>1.963 倍</b></div><div>只换算 C、D<b>1.605 倍</b></div></div>
+<p>逐对分别校正都能通过。要求三列共用一套换算时，最小可达偏差升至 <strong>2.133 倍</strong>。允许矢量图每个点上下浮动一个等效像素，逐对最不利值仍低于 2，联合最有利值仍有 2.101 倍。</p>
+<h2>为什么不能把三个最优倍数直接拼到一起？</h2><p>分别换算时，每对都可以自选一个比例。共同换算时，A 到 C 的比例乘以 C 到 D 的比例，必须等于 A 到 D 的比例。这里缺的正是这条一致性。</p><div class="note"><b>一个读数就可以改变结论。</b> 在拟合误差条内，将 N31 的 D 假设为 150 nM，其他八项保持不动。A 不变，C 和 D 各乘 0.52，三台都能达到两倍要求。这是敏感性情景，不能替换原始记录。</div>
+<p class="disc">图中数值为读图近似，计算使用未按表面精度舍入的坐标。此处没有使用第四列 B。</p>
+<footer><span>本地审阅　/　三台仪器的反例</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　58</b><span>跨仪器与跨方法比较　·　2026.12.30</span></header>
+<h1>如何证明最多只能覆盖 28 台？</h1>
+<p class="lead">按图 13 的矢量坐标，允许每个数在上下一个等效像素以内自由移动。即使先挑最有利的读数，再选最有利的四个乘数，结果也有一个可直接核对的上限。</p>
+<div class="stage"><div><b>39 − 10 − 1 ＝ 28</b><span>每组至少排除一台</span></div><p>下方十对共用到 20 台仪器。上一页的三台与它们无一重合。剩下 16 台即使全部满足要求，也越不过 28 台。</p></div>
+<h2>十对不能同时纳入的仪器</h2>
+<div class="prooftiles" id="witness"></div>
+<p class="disc">每格下方为使用的列和两个反向比值乘积的下界。显示数值向下截断。B 为第一路信号经 PALMIST 得到的读数。每个乘积都严格超过 4。</p>
+<p>以第一格为例，取 P01 的 C/A 和 N09 的 A/C。两列校正因子在乘积中恰好抵消。若两台都通过，乘积至多为 2 × 2＝4。下界比 4 还大，因此这两台不能同时通过。其他九对同理。</p>
+<h2>上限能达到，也能用另一张图核对</h2>
+<table><thead><tr><th>读图误差</th><th>图 10 最多</th><th>图 13 最多</th><th>图 13 固定校正最少保证</th></tr></thead><tbody>
+<tr><td>按图中点值</td><td>27</td><td>27</td><td>27</td></tr>
+<tr><td>上下半像素</td><td>28</td><td>28</td><td>26</td></tr>
+<tr class="darkrow"><td>上下一个像素</td><td>28</td><td>28</td><td>26</td></tr>
+<tr><td>上下两个像素</td><td>28</td><td>28</td><td>25</td></tr></tbody></table>
+<p>图 13 上下一个像素时，四列依次乘约 1、1.09162、0.50373、0.50373，有 28 台可在允许范围内达标。若预先固定系数，要求同一批仪器在读数怎样偏移时都达标，最优保证为 26 台。</p>
+<div class="note">图 10 直接按仪器号读数。图 13 没有仪器号，用两个坐标同图 10 匹配。在一个像素范围内，两套散点各 39 个点都能唯一匹配。两图来自同一次研究。</div>
+<p class="disc">图 10 每像素约 2.67 nM。图 13 按 300 dpi 折算，每个等效像素约 1.27 nM。读图范围不代表实验置信区间。</p>
+<footer><span>本地审阅　/　上限证明</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　58</b><span>跨仪器与跨方法比较　·　2026.12.30</span></header>
+<h1>把读图精度和拟合不确定性分开</h1>
+<p class="lead">同一个数在图上画在哪里，和它作为测量估计有多精确，是两个问题。前者用像素衡量，后者需要回到论文对拟合区间的定义。</p>
+<div class="stage"><div><b>≥ 33 / 39</b><span>拟合误差条内的一种可能</span></div><p>允许四个估计在图中可辨的误差条内移动，能举出一组同时覆盖 33 台的数值。因此，11 台这个下限不能套在真实常数上。</p></div>
+<p>这里把每条可辨认的水平线向内缩短后再找例子，允许各项分别取值。原文标注的 68.3% 是各自拟合区间的水平。33 台只说明存在一种选择，没有联合覆盖概率的含义。</p>
+<h2>四份其他公开表格给出的对照</h2>
+<table><thead><tr><th>文献与测量对</th><th>匹配行</th><th>点值下限</th><th>允许一个所报误差</th></tr></thead><tbody>
+<tr><td>Birchenough，SPR 与 ITC</td><td>7</td><td>2.54 倍</td><td>1.01 倍</td></tr>
+<tr><td>El Turk，SPR 平衡值与 ITC</td><td>5</td><td>2.84 倍</td><td>2.04 倍</td></tr>
+<tr><td>Guardiola，SPR 两种算法</td><td>2</td><td>1.51 倍</td><td>1.13 倍</td></tr>
+<tr><td>Tso，SPR 与 ITC</td><td>3</td><td>2.14 倍</td><td>未统一定义</td></tr></tbody></table>
+<p class="disc">每行均为用一个乘数换算两列后，最坏偏差最少还剩多少倍。各表误差定义不同，最后一列按有利方向选值。Tso 分别对每组的三行取算术均值。各来源不合并计算。</p>
+<h2>另有一处表图差异待查</h2>
+<p>多实验室论文表 4 的用户自报栏写 272 nM。图 10b 和 10d 的八个绿色点分别给出均值约 239、234 nM。两图最小点本身也有约 40 nM 的分歧。仅凭图表无法判断原因，这列没有进入四列主分析。</p>
+<p>表中还给出标准差 64、标准误 26 nM。如果按八台计算通常的标准误，应约为 22.6 nM。用六台计算则约为 26.1 nM。部分六台组合能解释这些数字，仍无法确定作者实际采用的范围。</p><div class="note"><b>可以支持的判断</b>　即便每一对读法都能单独换算，也要检查这些换算能否在同一批数据上同时成立。这项分析没有判定哪一种读法最接近真值。</div>
+<p class="disc">公开体外资料的二次统计分析　·　没有新增实验或临床判断　·　仅供本地审阅，未经同行评议</p>
+<p class="web small"><a href="研究结果.md">研究全文</a>　<a href="methods.md">证明与复核</a>　<a href="sources.md">原表来源</a>　<a href="consensus.csv">覆盖表</a>　<a href="README.md">复算说明</a>　<a href="output/pdf/nanobody_agreement_zh.pdf">四页简报</a></p>
+<footer><span>本地审阅　/　拟合不确定性与对照</span><span>04　/　04</span></footer></article>
+<script>
+const data={"t": {"N01": [4.066482605, 8.990681006, 167.668684331, 169.808318958], "N02": [304.926164641, 400.001706054, 204.71142147, 209.851419873], "N03": [116.065013074, 100.002980906, 164.668903992, 159.960126597], "N04": [104.500358358, 100.002980906, 421.200724038, 400.002252231], "N05": [101.505716383, 109.854249374, 162.528623969, 169.808318958], "N06": [129.767635307, 139.832351571, 329.979518312, 319.91608784], "N07": [88.440962318, 79.876184505, 201.071251281, 200.002644075], "N08": [85.659891712, 89.943574224, 287.368017094, 299.999239911], "N09": [191.653358784, 209.853160242, 243.471223072, 279.870988791], "N10": [95.938093101, 109.854249374, 242.18544157, 239.828409348], "N11": [94.44075345, 89.943574224, 356.961890589, 359.963445753], "N12": [129.556625405, 129.986355358, 207.494511569, 219.916848479], "N13": [47.333170285, 47.973798146, 274.093765539, 279.870988791], "N14": [1170.0, 399.156007, 441.89325, 398.721254], "N15": [41.549586644, 25.912059546, 119.060044977, 100.002920674], "N16": [1.285412003, 19.912269954, 395.291538661, 319.91608784], "N17": [113.281220096, 109.854249374, 285.222514303, 289.939098353], "N18": [212.210936759, 139.832351571, 212.8486806, 209.851419873], "N19": [70.881788726, 69.81406704, 208.568281905, 209.851419873], "N20": [70.670816158, 79.876184505, 651.821745226, 700.00265127], "N21": [83.519362727, 79.876184505, 255.459695451, 259.959465348], "N22": [58.252085779, 79.876184505, 251.393827513, 600.000730953], "N23": [137.053756193, 119.918965639, 151.180057396, 149.894114559], "N24": [223.77241087, 219.918359219, 498.719359147, 500.004172548], "N25": [122.918879868, 89.943574224, 171.0942618, 169.808318958], "N26": [63.173685375, 69.81406704, 199.787989401, 189.939858998], "N27": [395.076987645, 400.001706054, 197.216970354, 200.002644075], "N29": [40.906359984, 59.962959471, 248.610737425, 319.91608784], "N30": [83.089670102, 89.943574224, 182.442828374, 179.874331001], "N31": [97.008376259, 100.002980906, 255.459695451, 100.002920674], "N33": [124.416182192, 100.002980906, 313.919530818, 349.893722716], "P01": [48.617062134, 79.876184505, 268.308251583, 219.916848479], "P02": [105.143461495, 119.918965639, 176.659796596, 179.874331001], "P03": [74.738340091, 69.81406704, 250.322700705, 249.896518916], "P04": [164.888655946, 159.961746773, 232.548230325, 229.979794906], "P05": [45.614511778, 39.830767243, 161.457435198, 169.808318958], "P06": [107.927291753, 119.918965639, 224.41145524, 269.808203709], "P07": [97.651640242, 119.918965639, 202.785895523, 69.809079597], "P08": [107.073216095, 100.002980906, 216.062669006, 219.916848479], "P09": [121.202857493, 59.962959471, 196.791336631, 189.939858998]}, "cases": [{"read": "vector", "width": "0", "scope": "complete", "mode": "possible", "n": "39", "limit": "5/4", "maximum": "8", "omitted": "31", "multipliers": "A=1|B=5353743232/5621473389|C=107074864640/299999239911|D=107074864640/299999239911", "witness": "N06|N07|N08|N10|N17|N19|N21|N26", "factors": [1.0, 0.9523736681696493, 0.35691711976258883, 0.35691711976258883]}, {"read": "vector", "width": "0", "scope": "complete", "mode": "possible", "n": "39", "limit": "3/2", "maximum": "16", "omitted": "23", "multipliers": "A=1|B=691212075900894325987/606343235671720531486|C=52250179179/140400241346|D=52250179179/140400241346", "witness": "N04|N06|N07|N08|N10|N11|N15|N17|N19|N21|N24|N26|N33|P03|P05|P08", "factors": [1.0, 1.1399683137145156, 0.3721516336302837, 0.3721516336302837]}, {"read": "vector", "width": "0", "scope": "complete", "mode": "possible", "n": "39", "limit": "2", "maximum": "27", "omitted": "12", "multipliers": "A=1|B=691212075900894325987/606343235671720531486|C=34833452786/70200120673|D=34833452786/70200120673", "witness": "N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N15|N17|N19|N21|N23|N24|N25|N26|N30|N33|P02|P03|P04|P05|P06|P08|P09", "factors": [1.0, 1.1399683137145156, 0.4962021781737116, 0.4962021781737116]}, {"read": "vector", "width": "0", "scope": "complete", "mode": "possible", "n": "39", "limit": "3", "maximum": "32", "omitted": "7", "multipliers": "A=1|B=321574978017980200051/386245521761213597851|C=48617062134/89436083861|D=48617062134/89436083861", "witness": "N02|N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N15|N17|N18|N19|N21|N23|N24|N25|N26|N30|N31|N33|P01|P02|P03|P04|P05|P06|P07|P08|P09", "factors": [1.0, 0.8325662302870289, 0.5435956052096353, 0.5435956052096353]}, {"read": "vector", "width": "0", "scope": "complete", "mode": "possible", "n": "39", "limit": "5", "maximum": "37", "omitted": "2", "multipliers": "A=1|B=209110843524653657894/245773174814034320427|C=291260428895/600000730953|D=291260428895/600000730953", "witness": "N02|N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N13|N15|N17|N18|N19|N20|N21|N22|N23|N24|N25|N26|N27|N29|N30|N31|N33|P01|P02|P03|P04|P05|P06|P07|P08|P09", "factors": [1.0, 0.8508285889331844, 0.48543345677659744, 0.48543345677659744]}, {"read": "vector", "width": "0", "scope": "complete", "mode": "possible", "n": "39", "limit": "10", "maximum": "38", "omitted": "1", "multipliers": "A=1|B=4066482605/8990681006|C=20332413025/84904159479|D=20332413025/84904159479", "witness": "N01|N02|N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N13|N15|N17|N18|N19|N20|N21|N22|N23|N24|N25|N26|N27|N29|N30|N31|N33|P01|P02|P03|P04|P05|P06|P07|P08|P09", "factors": [1.0, 0.45229973149822594, 0.23947487555104968, 0.23947487555104968]}, {"read": "vector", "width": "1", "scope": "complete", "mode": "possible", "n": "39", "limit": "5/4", "maximum": "10", "omitted": "29", "multipliers": "A=1|B=16669768740344245818805/16108142465016018894928|C=322195132555/794076391232|D=322195132555/794076391232", "witness": "N06|N07|N10|N17|N19|N21|N24|N26|N30|P08", "factors": [1.0, 1.034865986351187, 0.4057482833044792, 0.4057482833044792]}, {"read": "vector", "width": "1", "scope": "complete", "mode": "possible", "n": "39", "limit": "3/2", "maximum": "17", "omitted": "22", "multipliers": "A=1|B=6229131865931902593848/5706327834742126363745|C=158648549241/419931832445|D=158648549241/419931832445", "witness": "N04|N06|N07|N08|N10|N11|N15|N17|N19|N21|N24|N26|N30|N33|P03|P05|P08", "factors": [1.0, 1.0916182957464802, 0.3777959587328469, 0.3777959587328469]}, {"read": "vector", "width": "1", "scope": "complete", "mode": "possible", "n": "39", "limit": "2", "maximum": "28", "omitted": "11", "multipliers": "A=1|B=6229131865931902593848/5706327834742126363745|C=211531398988/419931832445|D=211531398988/419931832445", "witness": "N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N15|N17|N18|N19|N21|N23|N24|N25|N26|N30|N33|P02|P03|P04|P05|P06|P08|P09", "factors": [1.0, 1.0916182957464802, 0.5037279449771292, 0.5037279449771292]}, {"read": "vector", "width": "1", "scope": "complete", "mode": "possible", "n": "39", "limit": "3", "maximum": "32", "omitted": "7", "multipliers": "A=1|B=6229131865931902593848/5706327834742126363745|C=317297098482/419931832445|D=317297098482/419931832445", "witness": "N02|N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N15|N17|N18|N19|N21|N23|N24|N25|N26|N27|N30|N31|N33|P02|P03|P04|P05|P06|P07|P08|P09", "factors": [1.0, 1.0916182957464802, 0.7555919174656938, 0.7555919174656938]}, {"read": "vector", "width": "1", "scope": "complete", "mode": "possible", "n": "39", "limit": "5", "maximum": "37", "omitted": "2", "multipliers": "A=1|B=8317367094923804301291/9716402979102506605952|C=59517426915/119746367872|D=59517426915/119746367872", "witness": "N02|N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N13|N15|N17|N18|N19|N20|N21|N22|N23|N24|N25|N26|N27|N29|N30|N31|N33|P01|P02|P03|P04|P05|P06|P07|P08|P09", "factors": [1.0, 0.8560129826657386, 0.49702907881615016, 0.49702907881615016]}, {"read": "vector", "width": "1", "scope": "complete", "mode": "possible", "n": "39", "limit": "10", "maximum": "38", "omitted": "1", "multipliers": "A=1|B=5331823741/10256022142|C=10663647482/33707885473|D=10663647482/33707885473", "witness": "N01|N02|N03|N04|N05|N06|N07|N08|N09|N10|N11|N12|N13|N15|N17|N18|N19|N20|N21|N22|N23|N24|N25|N26|N27|N29|N30|N31|N33|P01|P02|P03|P04|P05|P06|P07|P08|P09", "factors": [1.0, 0.5198724873228731, 0.3163546847381328, 0.3163546847381328]}], "disjoint": [["P01", "N09", "C/A", "A/C", 4.164495164728873], ["N13", "N03", "D/A", "A/D", 4.0818670190220745], ["N29", "N05", "D/A", "A/D", 4.4273056434606675], ["N20", "N07", "D/A", "A/D", 4.20704524373747], ["N22", "N06", "D/A", "A/D", 4.024795889580913], ["P07", "N04", "A/D", "D/A", 5.112319753710483], ["N02", "N08", "A/C", "C/A", 4.852144424599298], ["N27", "N10", "A/C", "C/A", 4.917495876171478], ["N01", "N12", "C/A", "A/C", 19.17872719742323], ["N16", "N15", "B/A", "A/B", 10.835930227276291]]},$=id=>document.getElementById(id)
+const levels=['5/4','3/2','2','3','5','10'],labels=['1.25','1.5','2','3','5','10']
+let width='0',limit='2'
+function draw(){
+ const tab=data.cases.filter(z=>z.width===width),row=tab.find(z=>z.limit===limit),selected=row.witness.split('|')
+ document.querySelectorAll('[data-fold]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.fold===limit))
+ document.querySelectorAll('[data-err]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.err===width))
+ $('score').textContent=row.maximum+' / 39'
+ $('subtitle').textContent='相差不超过 '+labels[levels.indexOf(limit)]+' 倍'
+ $('message').textContent=(width==='0'?'按图 13 的点估计':'允许每个点在一个等效像素内取最有利的值')+'，即使给四列选出最有利的乘数，也至多让 '+row.maximum+' 台通过。至少 '+row.omitted+' 台无法同时纳入。'
+ $('marks').innerHTML=Object.keys(data.t).map(id=>'<button class="'+(id==='N14'?'off':selected.includes(id)?'yes':'no')+'" aria-label="'+id+(id==='N14'?'缺一项':selected.includes(id)?' 纳入':' 未纳入')+'">'+id+'</button>').join('')
+ $('readone').textContent='点击仪器编号，查看图中估计和此组合的换算系数。'
+ document.querySelectorAll('#marks button').forEach(b=>b.onclick=()=>{
+ let k=b.textContent,v=data.t[k]
+ $('readone').textContent=k==='N14'?'N14 缺第一项，主分析按 39 台完整记录处理。':k+'　A / B / C / D 原估计为 '+v.map(q=>Number(q).toFixed(2)).join('、')+' nM。这组乘数为 '+row.factors.map(q=>q.toFixed(4)).join('、')+'。'
+ })
+ $('barrow').innerHTML=levels.map((l,i)=>{let v=tab.find(q=>q.limit===l).maximum;return '<div><b>'+v+'</b><i style="height:'+v*2.2+'px;background:'+(l===limit?'#00695d':'#7b9ba5')+'"></i><span>'+labels[i]+' 倍</span></div>'}).join('')
+ $('barcap').textContent='同一批 39 台，逐档独立优化。'+(width==='0'?'使用图 13 的点估计。':'允许一个等效像素的读图偏移。')
+}
+document.querySelectorAll('[data-fold]').forEach(b=>b.onclick=()=>{limit=b.dataset.fold;draw()})
+document.querySelectorAll('[data-err]').forEach(b=>b.onclick=()=>{width=b.dataset.err;draw()})
+function change(d){
+ let v=data.t,x=v.N18[0]/v.N18[2],y=v.N31[2]/d,z=v.N11[3]/v.N11[0],p=x*y*z
+ $('d').value=Math.round(d);$('dval').textContent=d.toFixed(2)
+ document.querySelectorAll('#loop b').forEach((b,j)=>b.textContent=[x,y,z][j].toFixed(3))
+ $('prod').innerHTML='<b>三个比相乘约为 '+p.toFixed(3)+'</b>。'+(p>8?'超过 8，任何一套固定换算都无法通过。':(d===150?'150 nM 时可以给出通过的具体换算。':'没有超过 8，这条乘积检验本身不能排除共同换算。'))
+}
+$('d').oninput=b=>change(+b.target.value)
+$('orig').onclick=()=>change(data.t.N31[3]);$('bar').onclick=()=>change(150)
+$('witness').innerHTML=data.disjoint.map(q=>'<div>'+q[0]+' · '+q[1]+'<span>'+q[2]+' × '+q[3]+' ≥ '+(Math.floor(100*q[4])/100).toFixed(2)+'</span></div>').join('')
+draw();change(data.t.N31[3])
+</script></body></html>

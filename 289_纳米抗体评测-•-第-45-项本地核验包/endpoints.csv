@@ -1,0 +1,109 @@
+﻿scope,weight,contrast,keep,endpoint,exact_fraction,pp,dropped
+any,papers,pos_minus_bay,83,min,432997/2869020,15.09215690,
+any,papers,pos_minus_bay,82,min,114217/2550240,4.47867652,26
+any,papers,pos_minus_bay,81,min,-98303/2550240,-3.85465682,26 70
+any,papers,pos_minus_bay,80,min,-204563/2231460,-9.16722684,13 14 26
+any,papers,pos_minus_bay,79,min,-417083/2231460,-18.69103636,13 14 26 70
+any,papers,pos_minus_bay,78,min,-490453/2231460,-21.97901822,13 14 26 63 70
+any,papers,pos_minus_bay,77,min,-603797/2231460,-27.05838330,13 14 26 62 63 70
+any,papers,pos_minus_bay,76,min,-667553/2231460,-29.91552616,13 14 26 62 63 64 70
+any,papers,pos_minus_bay,83,max,432997/2869020,15.09215690,
+any,papers,pos_minus_bay,82,max,539257/2869020,18.79586061,71
+any,papers,pos_minus_bay,81,max,656143/2869020,22.86993468,29 31
+any,papers,pos_minus_bay,80,max,762403/2869020,26.57363839,29 31 71
+any,papers,pos_minus_bay,79,max,762403/2550240,29.89534318,29 31 70 71
+any,papers,pos_minus_bay,78,max,413459/1275120,32.42510509,29 31 70 71 75
+any,papers,pos_minus_bay,77,max,1043233/2869020,36.36199817,29 31 62 64 65 66
+any,papers,pos_minus_bay,76,max,1149493/2869020,40.06570188,29 31 62 64 65 66 71
+any,papers,key_minus_bay,83,min,76655/286902,26.71818252,
+any,papers,key_minus_bay,82,min,44777/255024,17.55795533,26
+any,papers,key_minus_bay,81,min,202633/1275120,15.89128866,26 30
+any,papers,key_minus_bay,80,min,12899/223146,5.78052038,13 14 26
+any,papers,key_minus_bay,79,min,43243/1115730,3.87575847,13 14 26 30
+any,papers,key_minus_bay,78,min,8339/557865,1.49480609,13 14 26 30 32
+any,papers,key_minus_bay,77,min,-1520/111573,-1.36233677,13 14 26 62 63 67
+any,papers,key_minus_bay,76,min,-18979/223146,-8.50519391,13 14 26 62 63 64 67
+any,papers,key_minus_bay,83,max,76655/286902,26.71818252,
+any,papers,key_minus_bay,82,max,415153/1434510,28.94040474,29
+any,papers,key_minus_bay,81,max,247424/717255,34.49596029,29 31
+any,papers,key_minus_bay,80,max,256279/717255,35.73052819,29 31 65
+any,papers,key_minus_bay,79,max,30928/79695,38.80795533,29 31 70 71
+any,papers,key_minus_bay,78,max,256279/637560,40.19684422,29 31 65 70 71
+any,papers,key_minus_bay,77,max,327119/717255,45.60707140,29 31 62 64 65 66
+any,papers,key_minus_bay,76,max,24559/53130,46.22435535,29 31 34 62 64 65 66
+any,papers,key_minus_pos,83,min,30323/260820,11.62602561,
+any,papers,key_minus_pos,82,min,20663/260820,7.92232191,71
+any,papers,key_minus_pos,81,min,3527/65205,5.40909439,71 75
+any,papers,key_minus_pos,80,min,3949/130410,3.02814201,67 71 75
+any,papers,key_minus_pos,79,min,10981/956340,1.14823180,42 67 71 75
+any,papers,key_minus_pos,78,min,-889/136620,-0.65071000,42 67 71 73 75
+any,papers,key_minus_pos,77,min,-1993/65205,-3.05651407,73 75 76 77 78 80
+any,papers,key_minus_pos,76,min,-4408/65205,-6.76021777,71 73 75 76 77 78 80
+any,papers,key_minus_pos,83,max,30323/260820,11.62602561,
+any,papers,key_minus_pos,82,max,49643/260820,19.03343302,70
+any,papers,key_minus_pos,81,max,49643/231840,21.41261215,26 70
+any,papers,key_minus_pos,80,max,66757/283360,23.55907679,26 43 70
+any,papers,key_minus_pos,79,max,72413/260820,27.76359175,62 63 65 70
+any,papers,key_minus_pos,78,max,72413/231840,31.23404072,26 62 63 65 70
+any,papers,key_minus_pos,77,max,94587/283360,33.38050536,26 43 62 63 65 70
+any,papers,key_minus_pos,76,max,72413/202860,35.69604653,13 14 26 62 63 65 70
+any,pairs,pos_minus_bay,83,min,-9/283,-3.18021201,
+any,pairs,pos_minus_bay,82,min,-18/269,-6.69144981,57
+any,pairs,pos_minus_bay,81,min,-24/259,-9.26640927,43 57
+any,pairs,pos_minus_bay,80,min,-9/83,-10.84337349,18 43 57
+any,pairs,pos_minus_bay,79,min,-29/237,-12.23628692,18 43 51 57
+any,pairs,pos_minus_bay,78,min,-31/228,-13.59649123,16 43 51 57 69
+any,pairs,pos_minus_bay,77,min,-32/213,-15.02347418,16 43 45 55 57 69
+any,pairs,pos_minus_bay,76,min,-34/205,-16.58536585,18 25 43 45 55 57 68
+any,pairs,pos_minus_bay,83,max,-9/283,-3.18021201,
+any,pairs,pos_minus_bay,82,max,0,0.00000000,42
+any,pairs,pos_minus_bay,81,max,1/38,2.63157895,42 75
+any,pairs,pos_minus_bay,80,max,12/251,4.78087649,42 52 75
+any,pairs,pos_minus_bay,79,max,17/237,7.17299578,42 58 60 75
+any,pairs,pos_minus_bay,78,max,1/11,9.09090909,42 58 60 73 75
+any,pairs,pos_minus_bay,77,max,12/109,11.00917431,42 52 58 60 73 75
+any,pairs,pos_minus_bay,76,max,27/209,12.91866029,42 53 58 59 60 73 75
+any,pairs,key_minus_bay,83,min,21/283,7.42049470,
+any,pairs,key_minus_bay,82,min,15/268,5.59701493,45
+any,pairs,key_minus_bay,81,min,11/258,4.26356589,25 45
+any,pairs,key_minus_bay,80,min,7/244,2.86885246,25 45 46
+any,pairs,key_minus_bay,79,min,1/58,1.72413793,25 45 46 54
+any,pairs,key_minus_bay,78,min,1/220,0.45454545,25 45 46 52 54
+any,pairs,key_minus_bay,77,min,-2/209,-0.95693780,25 45 46 52 54 55
+any,pairs,key_minus_bay,76,min,-4/199,-2.01005025,25 45 46 49 52 54 55
+any,pairs,key_minus_bay,83,max,21/283,7.42049470,
+any,pairs,key_minus_bay,82,max,25/269,9.29368030,59
+any,pairs,key_minus_bay,81,max,29/255,11.37254902,58 59
+any,pairs,key_minus_bay,80,max,32/245,13.06122449,34 58 59
+any,pairs,key_minus_bay,79,max,33/235,14.04255319,20 34 58 59
+any,pairs,key_minus_bay,78,max,17/113,15.04424779,20 34 37 58 59
+any,pairs,key_minus_bay,77,max,35/218,16.05504587,20 34 37 39 58 59
+any,pairs,key_minus_bay,76,max,7/41,17.07317073,20 34 37 39 58 59 60
+any,pairs,key_minus_pos,83,min,30/283,10.60070671,
+any,pairs,key_minus_pos,82,min,22/273,8.05860806,42
+any,pairs,key_minus_pos,81,min,7/129,5.42635659,42 52
+any,pairs,key_minus_pos,80,min,7/251,2.78884462,42 52 75
+any,pairs,key_minus_pos,79,min,1/119,0.84033613,42 52 54 75
+any,pairs,key_minus_pos,78,min,-1/75,-1.33333333,42 45 52 54 75
+any,pairs,key_minus_pos,77,min,-2/73,-2.73972603,42 45 52 54 73 75
+any,pairs,key_minus_pos,76,min,-9/214,-4.20560748,42 45 52 54 67 73 75
+any,pairs,key_minus_pos,83,max,30/283,10.60070671,
+any,pairs,key_minus_pos,82,max,37/273,13.55311355,43
+any,pairs,key_minus_pos,81,max,43/259,16.60231660,43 57
+any,pairs,key_minus_pos,80,max,9/49,18.36734694,43 57 59
+any,pairs,key_minus_pos,79,max,47/234,20.08547009,43 51 57 59
+any,pairs,key_minus_pos,78,max,3/14,21.42857143,18 43 51 57 59
+any,pairs,key_minus_pos,77,max,12/53,22.64150943,18 43 51 57 58 59
+any,pairs,key_minus_pos,76,max,48/203,23.64532020,18 41 43 51 57 58 59
+locked,papers,pos_minus_bay,76,min,9271/231840,3.99887854,3 4 5 13 14 15 18
+locked,papers,pos_minus_bay,76,max,3949/77280,5.10998965,3 4 5 13 14 15 20
+locked,papers,key_minus_bay,76,min,3895/23184,16.80037957,3 4 5 13 14 15 25
+locked,papers,key_minus_bay,76,max,4217/23184,18.18926846,3 4 5 13 14 15 20
+locked,papers,key_minus_pos,76,min,9893/77280,12.80150104,3 4 5 13 14 15 25
+locked,papers,key_minus_pos,76,max,30967/231840,13.35705659,3 4 5 13 14 15 18
+locked,pairs,pos_minus_bay,76,min,-1/18,-5.55555556,3 4 5 13 14 15 18
+locked,pairs,pos_minus_bay,76,max,-11/270,-4.07407407,3 4 5 13 14 15 20
+locked,pairs,key_minus_bay,76,min,7/135,5.18518519,3 4 5 13 14 15 25
+locked,pairs,key_minus_bay,76,max,19/270,7.03703704,3 4 5 13 14 15 20
+locked,pairs,key_minus_pos,76,min,29/270,10.74074074,3 4 5 13 14 15 25
+locked,pairs,key_minus_pos,76,max,31/270,11.48148148,3 4 5 13 14 15 18

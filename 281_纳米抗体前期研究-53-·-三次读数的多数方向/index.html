@@ -1,0 +1,185 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>三次读数能确定多数方向吗？｜纳米抗体前期研究 53</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+h1{letter-spacing:.01em}header b{letter-spacing:.055em}.accent{color:#a24d26}.figure{background:#f5f8f7;padding:12px 15px;margin-top:13px}svg{display:block;width:100%;height:auto;font-family:Arial,"Microsoft YaHei",sans-serif}.figure p{margin:5px 0 0}.stat{font:600 22px Arial;color:#006855}.mono{font-family:Consolas,monospace;font-size:15px}.actions output{display:block;overflow-wrap:anywhere}.actions label{max-width:100%}select{max-width:100%}p{overflow-wrap:anywhere}.web a{margin-right:14px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:12px 0}.pair>div{border-block-start:2px solid #809c97;padding:10px 0}.pair b{color:#065f55}.pair p{font-size:14.5px;line-height:1.72;margin:5px 0}@media(max-width:600px){.pair{grid-template-columns:1fr;gap:6px}.figure{padding:8px 5px}th,td{font-size:12px;font-variant-numeric:tabular-nums}.mono{font-size:13px}.stat{font-size:18px}.actions{padding:12px}}@media print{.pair p{font-size:14px}th,td{padding:8px 10px}.figure{padding:10px 14px}}
+
+input[type=range]{width:min(340px,100%);vertical-align:middle} .actions output{font-size:14px;margin-top:6px} .accent{color:#a54321} .pairline{margin:0 0 4px}a{margin-right:10px}th,td{padding:6px 8px}h1{font-size:30px}.trio b{font-size:30px} .tag{display:inline-block;padding:2px 7px;background:#f8ebdf;color:#8a3819;border-radius:3px} .figure{padding:10px 12px}.small{margin-top:8px}.math{font:20px Cambria,serif;text-align:center;padding:10px;color:#164440;background:#f1f5f6}
+@media print{h1{font-size:27px}article{padding-top:37px}.trio{margin:14px 0}.trio b{font-size:28px}.trio>div{padding:11px 14px}.figure{margin:10px 0}.note{margin:10px 0}h2{margin:14px 0 6px} th,td{padding:6px 9px}}
+@media(max-width:600px){h1{font-size:24px}.trio b{font-size:22px}.trio>div{padding:8px 6px}.figure{padding:9px 2px}.math{font-size:16px}th,td{padding:6px 3px;font-size:12px}.small{font-size:12.5px}select{max-width:100%}}
+td:first-child{overflow-wrap:anywhere}select{max-width:100%;text-overflow:ellipsis}.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.grid label{display:block;margin:0;min-width:0}.grid select{display:block;width:100%}.sep{font-size:12px;letter-spacing:.1em}.pairbox{font-size:14px;font-weight:bold;margin:7px 0 1px} .trio span{line-height:1.55} @media(max-width:520px){.grid{grid-template-columns:1fr}.trio span{font-size:11.5px}.trio b{font-size:20px}.pairbox{font-size:12px}h1{font-size:22px}}@media print{h2{font-size:17px}.lead{font-size:16px}.trio b{font-size:27px}.small{font-size:13px}.trio>div{padding:10px 12px}}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px 3px;align-items:center} .chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:#e1efeb;color:#00483f;border-radius:3px;padding:2px 8px;font-size:13px}
+.cases{padding:10px 14px;background:#f2f6f5;border-left:3px solid #437979;margin:10px 0}.cases b{color:#006057}.cases p{font-size:14px}.swatches{font-size:13px;color:#425f65}.swatches i{display:inline-block;width:11px;height:11px;background:#05776b;margin:0 4px 0 0}.swatches span{white-space:nowrap;margin-right:14px}input[type=range]{max-width:100%}summary{color:#16534f;cursor:pointer}.list{overflow-x:auto;max-height:380px} .list table{white-space:nowrap}.list table td{font-size:13px;text-align:left}.list th{text-align:left}.accent{font-weight:600}
+@media print{article{padding-top:39px}.web{display:none}.small{font-size:13.4px}.cases{padding:9px 15px}.figure{padding:12px 16px}}
+
+button,textarea{font:inherit;font-size:14px}button{padding:6px 12px;background:#006358;color:white;border:0;border-radius:4px;cursor:pointer}button:disabled{background:#83979a;cursor:default}
+textarea{width:100%;display:block;margin:6px 0;padding:9px;color:#173441;border:1px solid #80a6a6}button.alt{background:#355967}.mono{overflow-wrap:anywhere}td{font-size:14px}.web{overflow-wrap:anywhere}.actions{margin-bottom:14px}h1{font-size:29px}.trio b{font-size:28px}.tight td{padding:5px 6px}.tight th{padding:6px}.eq{font-size:17px;text-align:center;color:#075653;background:#eef5f3;padding:10px}.tint{color:#ab4b21}.note{font-size:15px}.cases p{font-size:15px}
+@media(max-width:580px){.trio b{font-size:19px}h1{font-size:22px}td{font-size:11.5px}th{font-size:11px} .tight td{padding:4px 2px} .tight th{padding:5px 2px}.mono{font-size:12px}.note{font-size:14px}}@media print{h1{font-size:27px}.trio b{font-size:28px}td{font-size:14.2px}}
+
+h1{font-size:28px}.choice{margin:1px 0 7px}.num{font-family:Arial,sans-serif}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.two p{font-size:14.5px}.two b{color:#046759}.two>div{border-top:2px solid #91b3ae;padding-top:8px}
+@media(max-width:600px){h1{font-size:22px}.two{grid-template-columns:1fr;gap:6px}header{letter-spacing:0}td,th{font-size:11px}}
+@media print{.two p{font-size:14px}h1{font-size:26px}.web{display:none}.two{gap:20px}}
+button{cursor:pointer;border:1px solid #056a5d;color:#06584c;background:#edf8f3;padding:6px 10px;font:inherit}output{display:block;overflow-wrap:anywhere}.actions label{max-width:100%;margin:0}.actions select{max-width:100%;width:auto} @media(max-width:520px){.trio{grid-template-columns:1fr}.trio>div{display:flex;align-items:center;gap:12px}.trio b{min-width:105px}.trio span{font-size:13px}td,th{font-size:12px}select{width:100%}} @media print{body{font-size:16.5px;line-height:1.85}.small{font-size:15px;line-height:1.78}h2{font-size:19px;margin:19px 0 8px}.note{padding:15px 17px;margin:15px 0}h1{font-size:30px;margin:22px 0 14px}th,td{padding:7px 8px;font-size:14px}.lead{font-size:17.5px}} @media(max-width:600px){table.tight td:first-child{max-width:75px}.tight th,.tight td{font-size:10px}th{overflow-wrap:anywhere;max-width:70px}} </style><style>
+article{border-top:6px solid #0d7066}.score{margin:12px 0 14px;padding:16px 20px 18px;background:#143d49;color:white;border-radius:5px}.score div:first-child{display:flex;gap:16px;align-items:center;justify-content:space-between}.score b{font:600 47px/1.2 Arial;color:#a8efd6;white-space:nowrap}.score .msg{font-size:14px;line-height:1.7;max-width:395px}.track{height:16px;border-radius:3px;display:flex;overflow:hidden;background:#8ba1a9;margin:14px 0 9px}.track i{background:#62c8ab}.track em{background:#ffbe7a}.key{display:flex;justify-content:space-between;flex-wrap:wrap;font-size:13px}.key span:nth-child(1){color:#b6f0dd}.key span:nth-child(2){color:#ffcf9c}
+button{font:inherit;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 10px;font-size:14px}
+.band{display:grid;grid-template-columns:130px 1fr;align-items:center;gap:8px;font-size:14px;line-height:1.6;margin:9px 3px}.strip{background:repeating-linear-gradient(to right,transparent,transparent calc(6.25% - 1px),#ced8d8 calc(6.25% - 1px),#ced8d8 6.25%),#e5edec;height:24px;display:flex}.strip i,.strip em{background:#077960;height:100%;display:block}.strip em{background:#ba612e}.matrix{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}.matrix>section{background:#f0f6f5;padding:12px 18px}.matrix b{font-size:17px}.matrix table{background:white;text-align:center;margin:8px 0 0}.matrix td,.matrix th{text-align:center;font:600 16px/1.2 Arial;min-width:26px;padding:7px;border:2px solid #f0f6f5}.matrix td:first-child{background:#dbe9e6}.matrix td.win{color:white;background:#007660}.matrix td.lose{background:#f8e5d7;color:#8e4d22}
+input[type=text]{width:66px;padding:5px;border:1px solid #8fa7a9;font:inherit;color:#143d49}.actions{font-size:14px}.actions label{margin:4px 8px 4px 0}.actions input[type=range]{vertical-align:middle;max-width:100%}.shaded td{background:#e9f4ee}
+.planes{display:flex;align-items:center;gap:20px}.planes>div:first-child{width:56%}.planes p{flex:1}.matrix p{margin:3px 0}.plain td{padding-block:7px}.dark{font-weight:bold;color:#153e4c}.caption{font-size:12px;letter-spacing:.06em;color:#51716e}
+@media(max-width:630px){.score{padding:15px}.score div:first-child,.planes{display:block}.score b{font-size:37px}.score .msg{margin-top:6px}.matrix{gap:6px}.matrix>section{padding:7px}.matrix td,.matrix th{font-size:14px;padding:6px 2px;min-width:19px}.matrix b{font-size:14px}.planes>div:first-child{width:100%}.key{font-size:12px;gap:3px 10px}.band{grid-template-columns:100px 1fr;font-size:12px}th,td{overflow-wrap:anywhere}.dense td,.dense th{padding:6px 2px;font-size:11.3px}.actions label{display:block}}
+@media print{article{border:0}.score{margin:13px 0}.score b{font-size:43px}.score .msg{max-width:365px}.tabs{display:none}.matrix{margin:14px 0}.matrix>section{padding:10px 15px}.planes{gap:18px}.planes>div:first-child{width:54%}.plain td{padding-block:6px}.figure{padding:12px 14px}}
+@media print{body{font-size:14.6px;line-height:1.59}article{padding:34px 48px 28px}footer{bottom:29px;left:48px;right:48px}h1{margin:14px 0 10px}h2{font-size:17.5px;margin:14px 0 7px}.lead{font-size:15.6px}.small{line-height:1.57}.figure{padding:10px 13px;margin-top:10px}.score{margin:10px 0}.note{padding:10px 13px;margin:11px 0}.matrix{margin:11px 0}.matrix td,.matrix th{padding:6px 5px}.matrix>section{padding:8px 12px}.plain td{padding-block:6px}article:nth-child(2) .figure p{margin:4px 0!important}article:nth-child(2) p{margin:5px 0}.trio{margin:13px 0}}
+</style></head><body><article><header><b>纳米抗体前期研究　/　53</b><span>体外读数的统计复核　·　2026.12.30</span></header>
+<h1>只看均值和误差条，能确定多少次比较？</h1>
+<p class="lead">一篇纳米抗体体外研究只公布了三次实验的均值和标准差。若把均值较高组的三个读数与另一组逐一交叉比较，九次中至少有五次严格较高，就记这一对<strong>多数同向</strong>。原表没给逐次值，但有些结论仍能确定。</p>
+<div class="tabs"><button id="all" aria-pressed="true">系列内全部比较</button><button id="adj" aria-pressed="false">只看均值相邻组</button></div>
+<div class="score" aria-live="polite"><div><b id="num">353 / 380</b><div class="msg" id="msg">至少 92.9% 的比较多数同向。两个系列各 20 组，分别在系列内比较，共 380 对。</div></div>
+<div class="track"><i id="base" style="width:91.05263%"></i><em id="extra" style="width:1.84211%"></em></div><div class="key"><span id="k1">逐对确定 346</span><span id="k2">合起来至少再有 7</span><span id="k3">至多 27 对未达多数</span></div></div>
+<h2>那额外的七对从哪里来？</h2>
+<p>单看每一对，有 34 对都能构造出均值较低的一方反而赢得多数的例子。但同一组参加多次比较，必须一直用同样的三个数。<strong>让某一对反向的取值，有时会排除另一对也反向的可能。</strong></p>
+<div class="figure"><div class="caption">示例　/　第一系列按均值从低到高编号，比较中都用第 3 组</div>
+<div class="band"><span>第 3 与第 1 组</span><div class="strip"><i style="width:43.75%;margin-left:56.25%"></i></div></div>
+<div class="band"><span>第 4 与第 3 组</span><div class="strip"><em style="width:12.5%"></em></div></div>
+<p class="small">横轴表示第 3 组标准化中位数 t，从 −1 到 1。两条色带分别覆盖各对未达多数时 t 可能落入的区间。上条要求 t ≥ 1/8，下条要求 t ≤ −3/4。没有交集，所以两对至少一对必定同向。</p></div>
+<h2>只比较势均力敌的组，结论会变弱</h2>
+<table class="plain"><tr><th>比较范围</th><th>总对数</th><th>可逐对确定</th><th>联合下限</th><th>可达上限</th></tr>
+<tr><td>系列内全部</td><td>380</td><td>346</td><td><b>353</b></td><td>380</td></tr><tr><td>均值排序相邻</td><td>38</td><td>18</td><td><b>21</b></td><td>38</td></tr></table>
+<p>相邻组只有 55.3% 保证同向。两项下限可以由同一套全为正数的假设读数达到。额外保证的是总数，不能点名是哪七对。</p>
+<div class="note">这里把误差条理解为样本标准差。353 是满足摘要的所有三次读数中能证明的最低数目。没有获得该论文的逐次读数，实际多少对同向仍未知。</div>
+<p class="small">来源　Dal Maso 等，2025，图 1A。工作表 C、E 两列分别比较，未混入背景列。交叉比较重复使用同一批读数，不能当成新增实验。相邻组分析与联合下限均为探索性扩展。</p>
+<footer><span>本地审阅　/　多数方向的联合下限</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　53</b><span>体外读数的统计复核　·　2026.12.30</span></header>
+<h1>同样的均值和标准差，能给出相反的多数</h1>
+<p class="lead">下面是为说明原理而写的整数。B 始终为 3、3、9，均值为 5。A 的两种写法均值都是 6。三组的样本标准差恰好都等于 √12。每个格子只问左边的数是否严格大于上面的数。</p>
+<div class="matrix"><section><b>A 组　2、8、8</b><p class="small">九次中有 <strong>4</strong> 次 A 较高</p><table aria-label="A 与 B 交叉比较"><tr><th>A \ B</th><th>3</th><th>3</th><th>9</th></tr><tr><td>2</td><td class="lose">×</td><td class="lose">×</td><td class="lose">×</td></tr><tr><td>8</td><td class="win">✓</td><td class="win">✓</td><td class="lose">×</td></tr><tr><td>8</td><td class="win">✓</td><td class="win">✓</td><td class="lose">×</td></tr></table></section><section><b>A 组　4、4、10</b><p class="small">九次中有 <strong>7</strong> 次 A 较高</p><table aria-label="A 与 B 交叉比较"><tr><th>A \ B</th><th>3</th><th>3</th><th>9</th></tr><tr><td>4</td><td class="win">✓</td><td class="win">✓</td><td class="lose">×</td></tr><tr><td>4</td><td class="win">✓</td><td class="win">✓</td><td class="lose">×</td></tr><tr><td>10</td><td class="win">✓</td><td class="win">✓</td><td class="win">✓</td></tr></table></section></div>
+<p>左边较大的两个 8 都不及 9，右边的 10 则超过了 B 的全部读数。<strong>均值始终是 A 较高，多数方向却能改变。</strong> 只知道上述摘要时，A 的严格胜数最少为 4，最多为 7。两个端点都能达到。</p>
+<h2>怎样判断多数是否已确定？</h2>
+<div class="figure"><p>令 d 为均值差乘 √3，M 和 m 分别是较大和较小的样本标准差。A 在九次交叉比较中<strong>必定至少五胜</strong>的充要条件为</p>
+<p style="font:600 21px/1.7 Georgia,serif;text-align:center;color:#006659;margin:12px 0">d &gt; max { 2m − M,　[√(4M² − 3m²) − m] / 2 }</p>
+<p class="small">相等时仍可能不足五胜。分析九个格子能同时出现哪些排列，可以得到所有胜数的上下界。即使两端能达到，中间整数也未必都能达到。</p></div>
+<div class="actions"><b>用你的摘要试算</b>　仅支持每组恰好三个实数，SD 为样本标准差。<br>
+<label>A 均值 <input id="ma" type="text" inputmode="decimal" value="6" maxlength="20"></label>
+<label>A 的 SD <input id="sa" type="text" inputmode="decimal" value="3.46" maxlength="20"></label>
+<label>B 均值 <input id="mb" type="text" inputmode="decimal" value="5" maxlength="20"></label>
+<label>B 的 SD <input id="sb" type="text" inputmode="decimal" value="3.46" maxlength="20"></label>
+<output id="calc" aria-live="polite"></output><p class="small">示范输入将 √12 写成 3.46。按输入的小数精确比较，允许负均值。这里不估计总体概率，也不限制原始值必须是非负数。</p></div>
+<h2>先问清楚，想知道哪一种“更高”</h2>
+<table class="plain"><tr><th>对所有相容读数的要求</th><th>严格条件</th><th>原表可逐对确认</th></tr>
+<tr><td>九次交叉中至少五胜</td><td>d &gt; 上式右端</td><td><b>346 / 380</b></td></tr>
+<tr><td>任意一一配对都至少两胜</td><td>d &gt; M + m</td><td>304 / 380</td></tr>
+<tr><td>九次交叉全部胜出</td><td>d &gt; 2(M + m)</td><td>255 / 380</td></tr></table>
+<div class="note">九次交叉比较只涉及六个原始数。即使每组的三次实验相互独立，交叉得出的九项也共用这些数。九胜不等于九次独立重复成功。</div>
+<p class="small">平局对任一方向都不计胜。以上结论适用于每组恰有三个实数、样本方差分母为 2、没有额外配对或取整约束的情形。标准误不能直接代入。</p>
+<footer><span>本地审阅　/　三次读数的精确界</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　53</b><span>体外读数的统计复核　·　2026.12.30</span></header>
+<h1>有逐次读数时，摘要漏掉了多少信息？</h1>
+<p class="lead">在另一篇荧光研究中，原表保留了实验编号。先用均值和样本标准差计算范围，再打开三次读数逐项计数。74 对同条件比较中，<strong>摘要保证 40 对多数同向，原始读数显示 61 对同向。</strong></p>
+<div class="trio"><div><b>40</b><span>仅凭摘要必定多数同向</span></div><div><b>21</b><span>看过三次读数才确认同向</span></div><div><b>13</b><span>实际未达到五次严格胜</span></div></div>
+<h2>交叉比较与按实验编号配对，回答不同的问题</h2>
+<div class="figure"><p>在图 1f 的一对记录中，均值较高组在九次交叉中有 <strong>6 次</strong>较高，若按实验编号逐一配对，三次中只有 <b class="accent">1 次</b>较高。交叉胜数的理论范围为 5 至 7，依然不能决定按编号配对的多数。</p>
+<p class="small">全部 74 对中，按编号有 57 对至少两胜。若只知道摘要，并要求无论怎样配对都至少两胜，则只能保证 29 对。例子对应明细 B1f-1069，与下方 F7 无关。</p></div>
+<h2>用四篇公开原表交叉核验</h2>
+<table class="dense plain"><tr><th>来源</th><th>均值不同</th><th>基准保证</th><th>精确保证</th><th>实际多数</th></tr>
+<tr><td>Hu 图 2D</td><td>849</td><td>704</td><td><b>761</b></td><td>835</td></tr>
+<tr><td>Hu 图 3D</td><td>9</td><td>7</td><td>9</td><td>9</td></tr>
+<tr><td>Kabir 图 4C–E</td><td>33</td><td>24</td><td>26</td><td>33</td></tr>
+<tr><td>Liu 编号块</td><td>52</td><td>49</td><td>50</td><td>52</td></tr>
+<tr class="shaded"><td>Barykina 图 1</td><td>74</td><td>30</td><td><b>40</b></td><td>61</td></tr></table>
+<p class="small">基准逐对取单侧方差界与单格极值界中更强者。各图分别取数，Liu 仅为块内重复。加上跨对象 33 对、跨条件 26 对和均值相等 3 对，共核对 1,079 对，实际胜数均在范围内。这检验了算法实现，不能据此估计在独立样本上的预测准确率。</p>
+<h2>一个需要保留原样的异常值</h2>
+<p>Barykina 图 1e 的 F7 储存为 1,444,870，格式显示为日期。直接算出的三值均值约 481,632，图上约 12.41。另八列的均值与柱顶相符。现有资料无法判断原因，也无法确定 F7 应填什么。</p>
+<div class="note">未用图形猜数补表。整列排除后，同条件比较从 74 对变为 72 对，摘要能确认的仍有 40 对，实际达到多数的仍有 61 对。分母变了，两个计数没变。</div>
+<footer><span>本地审阅　/　逐次核验与配对</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　53</b><span>体外读数的统计复核　·　2026.12.30</span></header>
+<h1>如果原始读数只记到小数点后四位</h1>
+<p class="lead">原表不少均值以循环的 3 或 6 结尾，提示我们检查一种可能。假设三次读数都是 0.0001 的整数倍，并允许发表的均值与标准差各有 ±10⁻¹² 的数字误差，哪些摘要还能由三个数算出？</p>
+<h2>80 组都符合样本标准差的算法</h2>
+<p>40 个主分析组和 40 个背景组都找得到符合样本标准差的三数。换成总体标准差，80 组均无解。精度放宽到小数点后五位，结果相同。仅允许三位小数时，按样本标准差也只有一组相容。</p>
+<p class="small">这是看过数字后提出的精度假设。论文图注写明标准差，但没有说明原始读数的记录精度。主结果不依赖四位小数假设。背景组仅作精度核对。</p>
+<table class="dense plain"><tr><th>主分析组的假设</th><th>全部下限 / 380</th><th>相邻下限 / 38</th><th>可同时达到</th></tr>
+<tr class="shaded"><td>样本 SD，连续实数</td><td><b>353</b></td><td><b>21</b></td><td>是</td></tr>
+<tr><td>总体 SD，连续实数</td><td>350</td><td>18</td><td>是</td></tr>
+<tr><td>样本 SD，四位小数</td><td>370</td><td>31</td><td>否</td></tr>
+<tr><td>四位小数且非负，样本 SD</td><td>372</td><td>32</td><td>否</td></tr></table>
+<h2>两个下限能否出现在同一张表里？</h2>
+<div class="tabs"><button id="free" aria-pressed="true">四位小数</button><button id="pos" aria-pressed="false">四位小数且非负</button></div>
+<div class="figure planes"><div id="plot"></div><p class="small" id="plabel" aria-live="polite"></p></div>
+<p class="small">横轴为全部比较中多数同向的对数，纵轴为其中均值相邻的对数。每个绿点表示至少有一种取值能同时实现该组合。点的多少不代表概率。橙色叉标出不能同时达到的两个单项下限。</p>
+<div class="note">读前期研究的柱状图时，应先确认每组有几个数、误差条表示什么、是否按实验编号配对。这些范围描述原表允许出现的结果，不能外推下一次实验、疗效或临床成功率。</div>
+<p class="small">资料　<a href="https://www.nature.com/articles/s41467-025-60134-4#Fig1">Dal Maso 等，图 1A</a>　<a href="https://zenodo.org/records/11084812">Zenodo 原表</a>　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11379940/#Fig1">Barykina 等，图 1</a>。本地复算包另附六篇论文的来源、证明、数表和核验程序。未取得 Dal Maso 等的逐次值，未开展新实验。</p>
+<p class="web"><a href="output/pdf/nanobody_triplicates_zh.pdf">四页简报</a><a href="研究结果.md">完整报告</a><a href="proof.md">逐对证明</a><a href="joint_method.md">联合证明</a><a href="sources.md">原始出处</a><a href="README.md">复算指南</a></p>
+<footer><span>本地审阅　/　小数精度与适用范围</span><span>04　/　04</span></footer></article>
+<script>
+const el=id=>document.getElementById(id),set=(id,v)=>el(id).textContent=v;
+function mode(adj){
+ const [a,b,n]=adj?[18,21,38]:[346,353,380];
+ set("num",b+" / "+n);set("msg",adj?"至少 55.3% 的比较多数同向。两个系列各按均值排序，只比较前后相邻的组，每列 19 对。":"至少 92.9% 的比较多数同向。两个系列各 20 组，分别在系列内比较，共 380 对。");
+ el("base").style.width=100*a/n+"%";el("extra").style.width=100*(b-a)/n+"%";
+ set("k1","逐对确定 "+a);set("k2","合起来至少再有 "+(b-a));set("k3","至多 "+(n-b)+" 对未达多数");
+ for(const id of ["all","adj"])el(id).setAttribute("aria-pressed",String((id==="adj")===adj));
+}
+el("all").onclick=()=>mode(false);el("adj").onclick=()=>mode(true);
+const fields=["ma","sa","mb","sb"];
+function calc(){
+ let raw=fields.map(id=>el(id).value.trim());
+ if(raw.some(x=>!/^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(x)))return set("calc","请填入四个十进制数。");
+ const max=Math.max(...raw.map(s=>(s.split(".")[1]||"").length));
+ const [a,u,b,v]=raw.map(s=>BigInt(s.replace(".","")+"0".repeat(max-(s.split(".")[1]||"").length)));
+ if(u<0n||v<0n)return set("calc","标准差应当大于或等于零。");
+ const [M,m]=u>v?[u,v]:[v,u],R=4n*M*M-3n*m*m;
+ const s=x=>x>0n?1:x<0n?-1:0;
+ function tri(x,y){ // sign of x sqrt(3)+y
+  if(!x)return s(y);if(!y||s(x)===s(y))return s(x);
+  return s(x)*s(3n*x*x-y*y)
+ }
+ function rad(x,y,k){ // sign of x sqrt(3)+y-k sqrt(R)
+  const t=tri(x,y);if(!R||!k)return t;if(t!==s(k))return s(t-s(k));
+  return t*tri(2n*x*y,3n*x*x+y*y-k*k*R)
+ }
+ function rel(x){
+  const f=y=>tri(x,-y);
+  return [f(2n*(M+m)),f(2n*M+m),Math.min(f(2n*M-m),f(M+m)),f(M+m),
+   Math.min(f(2n*m-M),rad(2n*x,m,1n)),f(M-m),f(m-M),rad(2n*x,m,-1n),f(-M-m)]
+ }
+ const l=rel(a-b),r=rel(b-a),low=l.filter(x=>x>0).length,high=r.filter(x=>x<0).length;
+ const pp=[0,3,6],lo=pp.filter(j=>l[j]>0).length,hi=pp.filter(j=>r[j]<0).length;
+ set("calc","A 严格较高的次数　交叉比较最少 "+low+" 次，最多 "+high+" 次。任意配对最少 "+lo+" 次，最多 "+hi+" 次。"+(low>=5?"交叉多数确定。":high<5?"A 不可能在交叉比较中取得多数。":"交叉多数未定。"))
+}
+for(const i of fields)el(i).oninput=calc;calc();
+const pts=[[[370, 32], [371, 31], [371, 32], [371, 33], [372, 31], [372, 32], [372, 33], [372, 34], [373, 31], [373, 32], [373, 33], [373, 34], [373, 35], [374, 32], [374, 33], [374, 34], [374, 35], [374, 36], [375, 33], [375, 34], [375, 35], [375, 36], [376, 34], [376, 35], [376, 36], [376, 37], [377, 35], [377, 36], [377, 37], [378, 36], [378, 37], [378, 38], [379, 37], [379, 38], [380, 38]], [[372, 33], [373, 32], [373, 33], [373, 34], [374, 32], [374, 33], [374, 34], [374, 35], [375, 33], [375, 34], [375, 35], [375, 36], [376, 34], [376, 35], [376, 36], [376, 37], [377, 35], [377, 36], [377, 37], [378, 36], [378, 37], [378, 38], [379, 37], [379, 38], [380, 38]]];
+function plot(pos){
+ let v=pts[+pos],x=i=>37+26*(i-370),y=j=>151-(j-31)*19;
+ let h='<svg viewBox="0 0 322 183" role="img" aria-label="全部和相邻的可达同向对数，详见右侧说明"><g fill="#375462" font-size="11" text-anchor="middle">';
+ for(let j=31;j<=38;j++)h+='<path stroke="#cfdbd6" d="M27 '+y(j)+'h284"/><text x="12" y="'+(y(j)+4)+'">'+j+'</text>';
+ for(let i=370;i<=380;i++)h+='<text x="'+x(i)+'" y="174">'+i+'</text>';
+ for(let [a,b] of v)h+='<circle cx="'+x(a)+'" cy="'+y(b)+'" r="5.5" fill="#007664"><title>全部 '+a+' 对，相邻 '+b+' 对</title></circle>';
+ h+='<path stroke="#b35823" stroke-width="2.5" d="M'+(x(pos?372:370)-5)+' '+(y(pos?32:31)-5)+'l10 10m0 -10l-10 10"/></g></svg>';
+ el("plot").innerHTML=h;
+ set("plabel",pos?"另要求非负时，有 25 种组合。全部比较若只有 372 对同向，相邻组至少有 33 对同向。若相邻组只有 32 对同向，全部就至少有 373 对同向。":"只要求四位小数时，有 35 种组合。全部比较若只有 370 对同向，相邻组至少有 32 对同向。若相邻组只有 31 对同向，全部就至少有 371 对同向。");
+ for(const id of ["free","pos"])el(id).setAttribute("aria-pressed",String((id==="pos")===pos));
+}
+el("free").onclick=()=>plot(false);el("pos").onclick=()=>plot(true);plot(false);
+</script></body></html>

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checked": 8752,
+  "mismatches": 0,
+  "groups": {
+    "G1": {
+      "checked": 4376,
+      "mismatches": 0,
+      "examples": [],
+      "plus": 4955,
+      "minus": 41462,
+      "min_by_sign": [
+        583,
+        12866
+      ],
+      "max_by_sign": [
+        4402,
+        14578
+      ]
+    },
+    "G2": {
+      "checked": 4376,
+      "mismatches": 0,
+      "examples": [],
+      "plus": 6177,
+      "minus": 32972,
+      "min_by_sign": [
+        480,
+        10372
+      ],
+      "max_by_sign": [
+        5674,
+        12089
+      ]
+    }
+  }
+}

@@ -1,0 +1,4377 @@
+{
+ "T11 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T11 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T11 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T11 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T11 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T11 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T12 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T12 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T12 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T12 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T12 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T13 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T13 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T13 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T13 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T13 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S1 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S1 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T21 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T21 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T21 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T21 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T21 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T21 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T21 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T21 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T21 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T21 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T22 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T22 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T22 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T22 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T22 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T22 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T22 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T22 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T22 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T22 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T23 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T23 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T23 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T23 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T23 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T23 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T23 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T23 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T23 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T23 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S2 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T31 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T31 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T31 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T31 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T31 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T31 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T31 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T31 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T31 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T31 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T32 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T32 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T32 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T32 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T32 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T32 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T32 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T32 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T32 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T32 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T33 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T33 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T33 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T33 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T33 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T33 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T33 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T33 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T33 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T33 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S3 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S3 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S3 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T41 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T41 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T41 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T41 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T41 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T42 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T42 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T42 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T42 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T42 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T43 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T43 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T43 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "T43 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "T43 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S4 1 1": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S4 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "S4 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "S4 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb1 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb1 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb1 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb1 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb2 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kb3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kb3 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc1 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc1 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc1 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc1 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc2 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc2 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "Kc3 1 0": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "Kc3 1 1": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    211892321846,
+    1177558478533,
+    863479695559,
+    212695890709,
+    162061365091,
+    150161101323,
+    148301336731
+   ]
+  }
+ },
+ "Kc3 1 2": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    48619435655,
+    172867560440,
+    585101829002,
+    332921761761,
+    133720321986,
+    54511985414,
+    28439541941
+   ]
+  }
+ },
+ "Kc3 1 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "Kc3 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc3 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc3 2 0": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "Kc3 2 1": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    90081037995,
+    1070454431776,
+    786452209313,
+    101424648948,
+    108127321812,
+    111729370928,
+    117633514331
+   ]
+  }
+ },
+ "Kc3 2 2": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    37950957194,
+    46392836571,
+    506380430300,
+    289722711427,
+    44181846587,
+    37990367520,
+    37814733115
+   ]
+  }
+ },
+ "Kc3 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "Kc3 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "Kc3 2 5": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "U0 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U0 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U1 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "U2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U2 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "U3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U3 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "U4 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U4 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U4 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U4 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "U4 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U4 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U4 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "U4 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C1 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C1 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C2 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4C2 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4C2 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D1 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4D2 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4D2 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E1 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R4E2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R4E2 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C1 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C2 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 1 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "R2C3 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "R2C3 2 9": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_1 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_2 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_3 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_3 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_4 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_4 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_5 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_5 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_6 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_6 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_7 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_7 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_8 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_8 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_9 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_9 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_9 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_9 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_9 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_9 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_9 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_10 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_10 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P2_11 1 0": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 1 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 1 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 1 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 1 4": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 1 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 1 7": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 1 8": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 2 0": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    339101619956,
+    1538052298415,
+    215037120744,
+    17498019609,
+    4620239755,
+    3802786253,
+    3768179881,
+    3765641194,
+    3765705285,
+    3765712515
+   ]
+  }
+ },
+ "P2_11 2 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 2 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 2 4": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P2_11 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 2 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 2 7": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P2_11 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_1 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_1 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_2 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_2 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_3 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_3 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_4 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_4 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_4 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_4 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_4 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_4 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_4 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_5 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_5 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_5 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_5 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_5 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_5 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_5 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_6 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_6 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_6 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_6 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_6 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_6 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_6 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_7 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_7 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_7 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_7 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_7 2 5": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_7 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_7 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_7 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_8 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_8 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_9 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_9 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_9 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_9 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_9 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_9 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_9 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_10 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_10 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_10 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_10 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_10 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_10 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_10 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3_11 1 0": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 1 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 1 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 1 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 1 4": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 1 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 1 7": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 1 8": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 2 0": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    339101608257,
+    1538052343128,
+    215037107797,
+    17497996991,
+    4620216493,
+    3802761807,
+    3768155640,
+    3765612933,
+    3765677000,
+    3765683799
+   ]
+  }
+ },
+ "P3_11 2 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 2 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 2 4": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3_11 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 2 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 2 7": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3_11 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D1 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D1 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D1 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D1 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D1 2 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D2 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D2 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D2 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D2 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D3 1 0": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    55974791912,
+    211162885095,
+    139639552504,
+    60682018564,
+    35698753168,
+    28367535481,
+    27658932667,
+    26559879431,
+    26556448069,
+    21400222499
+   ]
+  }
+ },
+ "P3D3 1 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3D3 1 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3D3 1 3": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    10300930612,
+    57720261278,
+    232431421062,
+    506666092920,
+    501987151066,
+    161142582761,
+    55424107047,
+    12563698188,
+    8369878766,
+    1656582278
+   ]
+  }
+ },
+ "P3D3 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 1 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 1 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 1 7": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 1 8": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 2 0": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    147987363498,
+    358172877171,
+    141614816193,
+    109359104602,
+    107258267587,
+    107123755404,
+    107120480776,
+    107112744362,
+    107112821460,
+    107071008369
+   ]
+  }
+ },
+ "P3D3 2 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3D3 2 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3D3 2 3": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "P3D3 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 2 5": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 2 6": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 2 7": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D3 2 8": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D4 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D4 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D5 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D5 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D5 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D5 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 2 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "P3D5 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D5 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "P3D5 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X1 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X1 1 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X1 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X1 2 2": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X1 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X2 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X2 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X2 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X2 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X2 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X2 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X2 2 2": {
+  "choice": "left",
+  "proof": {
+   "sign": -1,
+   "diag": [
+    67517133212,
+    68725127305,
+    -96370259262,
+    521347434468,
+    1205574146459
+   ]
+  }
+ },
+ "X2 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X3 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X3 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X3 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X3 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X3 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X3 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X3 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X4 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X4 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X4 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X4 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X4 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X4 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X4 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X4 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X4 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X4 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X5 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X5 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X6 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 1 4": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X6 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X6 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X6 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X6 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X6 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X7 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X7 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X7 1 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "X7 1 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X7 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X7 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X7 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X7 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X7 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X7 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X7 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X7 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X8 1 0": {
+  "choice": "right",
+  "proof": {
+   "sign": 1,
+   "diag": [
+    906747720608,
+    1427768539921,
+    869221941032,
+    284622774422,
+    339167358212,
+    80226242864
+   ]
+  }
+ },
+ "X8 1 1": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "X8 1 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "X8 1 3": {
+  "choice": "left",
+  "proof": {
+   "sign": -1,
+   "diag": [
+    232673982897,
+    291049079591,
+    88848801207,
+    190014200798,
+    650857802358,
+    685941619668
+   ]
+  }
+ },
+ "X8 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X8 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X8 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X8 2 2": {
+  "choice": "both",
+  "proof": "signs"
+ },
+ "X8 2 3": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X8 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 1 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 1 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 1 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 1 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 1 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 1 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 1 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 1 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 1 8": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 2 0": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 2 1": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 2 2": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 2 3": {
+  "choice": "right",
+  "proof": "right"
+ },
+ "X9 2 4": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 2 5": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 2 6": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 2 7": {
+  "choice": "left",
+  "proof": "left"
+ },
+ "X9 2 8": {
+  "choice": "left",
+  "proof": "left"
+ }
+}

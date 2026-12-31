@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>纳米抗体前期研究 · 一项结合读数能代表另一项吗？</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+h1{font-size:clamp(23px,4vw,30px)}h2{font-size:17.5px}.warm{color:#974215}
+.bars{padding:15px 16px 10px;background:#f2f6f6;margin-top:13px}
+.bars>div{display:grid;grid-template-columns:118px 1fr 64px;align-items:center;gap:3px 12px;margin-bottom:11px;font-size:14px;line-height:1.32}
+.bars b{text-align:right;font-variant-numeric:tabular-nums}.bars span{grid-row:span 2}
+.bars i{display:block;background:#006e64;height:8px}.bars .b{background:#bd622a}.bars div div{background:#dce6e7;position:relative}
+.bars div div:after{content:"";position:absolute;top:-6px;bottom:-6px;left:40%;border-left:1.8px solid #162938}
+.bars .chip{display:inline-block;width:10px;height:10px;display:inline-block;background:#006e64;margin:0 4px 0 14px}.chip:first-child{margin-left:0}
+.bars .chip.alt{background:#bd622a}
+.actions input{width:100%;display:block;margin:12px 0 6px}button{border:1px solid #86a8a5;background:white;color:#134e52;padding:5px 11px;cursor:pointer;margin:4px 5px 2px 0;font:inherit;font-size:14px}
+output{font-variant-numeric:tabular-nums}.sweep{background:#f2f6f6;padding:14px 19px;margin:15px 0}.sweep p{line-height:1.6}.sweep b{display:inline-block;color:#0c6158;min-width:83px}
+@media(max-width:590px){.bars>div{grid-template-columns:87px 1fr 50px;gap:6px;font-size:12px}.bars{padding:12px 8px 4px}h2{font-size:16px}th,td{font-size:12.5px}.trio b{font-size:21px}.trio span{font-size:12px}footer a{display:inline-block}.sweep{padding:10px}.sweep b{min-width:0}}
+@media print{td,th{padding:5.5px 10px}article+article h2{margin-top:14px}.sweep{padding:9px 16px;margin:12px 0}.sweep p{margin:4px 0}.note{padding:11px 15px}}
+</style></head>
+<body>
+<article>
+<header><b>纳米抗体　/　前期体外研究　17</b><span>功能换算　 ·　 2026.12.28</span></header>
+<h1>一项结合读数能代表另一项功能吗？</h1>
+<p class="lead">12 个样品标签，同一种多域纳米抗体，两组不同的体外测量。给每个读数留出乘或除以 1.05 的余量，两项功能可以按同一顺序变化，<strong>却仍找不到一个固定换算倍数。</strong></p>
+<div class="trio"><div><b>12 / 12</b><span>表 2 对应的色谱主峰<br>均报为 100%</span></div><div><b>9.39%</b><span>表 2 允许固定换算<br>所需最小乘除余量</span></div><div><b>8.41%</b><span>表 6 允许固定换算<br>所需最小乘除余量</span></div></div>
+<h2>同一潜在量，需要多灵活的曲线才能解释？</h2>
+<p>表 2 比较白蛋白结合与 RANKL 抑制，表 6 比较白蛋白与 RANKL 两项结合初速。每张表单独计算，先按末位舍入放宽，再允许每格读数独立乘除同一上限。</p>
+<div class="bars">
+<p class="small" style="margin:0 0 13px"><i class="chip"></i>表 2　<i class="chip alt"></i>表 6　　 竖线标示 5%　·　横轴从 0 至 12.5%</p>
+<div><span>任意非降响应</span><div><i style="width:37.2019248%"></i></div><b>4.65%</b><div><i class="b" style="width:29.7459888%"></i></div><b>3.72%</b></div>
+<div><span>自由截距直线</span><div><i style="width:59.77336%"></i></div><b>7.47%</b><div><i class="b" style="width:41.12712%"></i></div><b>5.14%</b></div>
+<div><span>自由截距双倒数</span><div><i style="width:57.79504%"></i></div><b>7.22%</b><div><i class="b" style="width:43.00088%"></i></div><b>5.38%</b></div>
+<div><span>固定倍数</span><div><i style="width:75.094288%"></i></div><b>9.39%</b><div><i class="b" style="width:67.269776%"></i></div><b>8.41%</b></div>
+<div><span>双倒数过参照点</span><div><i style="width:94.96624%"></i></div><b>11.87%</b><div><i class="b" style="width:58.02808%"></i></div><b>7.25%</b></div>
+</div>
+<p class="small">条形越短，模型越容易与表值相容。两项功能若各随一个共同量按无背景单一双曲线饱和，则两个倒数之间应当呈直线关系。若同一参照均记为 1，这条直线还要经过 (1, 1)。</p>
+<section class="actions">
+<label for="margin">每格读数乘除余量　<output id="marginValue">5.0%</output></label>
+<input id="margin" type="range" min="0" max="20" step="0.1" value="5">
+<div><button data-n="0">只看舍入</button><button data-n="2">2%</button><button data-n="5">5%</button><button data-n="10">10%</button><button data-n="20">20%</button></div>
+<div id="out" aria-live="polite"></div>
+<p class="small">“至少移出”表示若要剩余各行都能按同一倍数换算，最少需要排除多少行。这里只检验敏感性，分析保留全部标签。</p>
+</section>
+<h2>只去掉一行，能恢复固定换算吗？</h2>
+<p>在 1.05 倍余量下，若坚持用一个倍数换算，表 2 至少要拿掉 3 行，表 6 至少要拿掉 4 行。两个表都只删任意一行时，经过参照点的简单饱和关系也仍然不成立。</p>
+<div class="note"><strong>能说到哪一步</strong>　色谱主峰占比只描述被记录的峰面积。它不能直接给出两项功能各自保留多少。5% 是检验设定，原表没有给出足以确定实际误差的重复测量明细。</div>
+<footer><span>数据取自 <a href="https://patents.google.com/patent/US9265834B2/en">US9265834B2</a>　表 2、3、6 与重复披露的表 54、55</span><span>01 / 03</span></footer>
+</article>
+<article>
+<header><b>纳米抗体　/　前期体外研究　17</b><span>浓度与功能　 ·　 同批次对照</span></header>
+<h1>蛋白浓度的变化能解释功能读数吗？</h1>
+<p class="lead">另一种多域纳米抗体 IL6R304 有同批的七条记录。<strong>固定标尺下，仅靠浓度变化解释不了 IL-6R 抑制读数。</strong>移去共用起点，六个后续标签又都符合这个模型。</p>
+<h2>手算一例　/　表 43 第 3 个月与起点</h2>
+<table><thead><tr><th>原表读数</th><th>共用起点</th><th>第 3 个月</th></tr></thead>
+<tbody><tr><td>A280 浓度，mg/mL</td><td>10.52</td><td>10.29</td></tr>
+<tr><td>IL-6R 抑制 R</td><td>1.256 ± 0.084</td><td>0.959 ± 0.061</td></tr>
+<tr><td>白蛋白结合 H</td><td>1.044 ± 0.094</td><td>0.930 ± 0.103</td></tr>
+<tr><td>三项纯度，%</td><td>99.20 / 100.00 / 93.90</td><td>98.50 / 100.00 / 91.71</td></tr></tbody></table>
+<div class="sweep">
+<p><b>至少 97.72%</b>　浓度之比最低取 10.285 ÷ 10.525。</p>
+<p><b>至多 87.11%</b>　R 之比最高取 1.0205 ÷ 1.1715。</p>
+<p><b>至少 88.14%</b>　若三项纯度真能按同一总体计数，允许异常部分任意重叠，且每份异常部分保留零到全部活性，模型给出的最低比例仍略高于 R 上界。</p>
+</div>
+<p class="small">三项依次是 SEC、cIEF 和 RP 的报告纯度。三者分母未证实可互换。上面给每个中心值末位半格余量，R、H 再各放宽一倍表列 ±。原表未说明这里 ± 的统计定义。</p>
+<h2>结论随哪个假设变化最大？</h2>
+<table><thead><tr><th>要求 R、H 同时成立</th><th>计入浓度</th><th>已校正浓度</th></tr></thead><tbody>
+<tr><td>只允许总量变化</td><td>7.15%</td><td>7.67%</td></tr>
+<tr><td>仅 SEC 主峰贡献活性</td><td>6.02%</td><td>6.91%</td></tr>
+<tr><td>仅三项同时合格者有活性</td><td>3.80%</td><td>5.01%</td></tr>
+<tr><td>其余部分也可保留活性</td><td><b>0.59%</b></td><td>1.76%</td></tr></tbody></table>
+<p class="small">表内为七个标签全部相容所需的额外乘除余量，仅放宽功能读数。两列反映两种可能的浓度归一方式。原表给的是样品浓度，没有给出绝对可溶回收量。</p>
+<div class="note"><strong>一个能推翻强结论的反例</strong>　即使只考虑浓度，只要允许六个后续标签的两项读数共用一个相对于起点的乘数，取约 0.839 就能同时解释全部七行。资料无法判定这个差异来自测量标尺还是样品本身。</div>
+<footer><span>同一来源　表 42–44　·　公开体外汇总值再分析　·　
+</article>
+<article>
+<header><b>纳米抗体　/　前期体外研究　17</b><span>从一个读数推算另一个</span></header>
+<h1>两个系数几乎一样，逐行能算准吗？</h1>
+<p class="lead">从 R 推算白蛋白结合 H，若要求最坏一行的乘除误差尽量小，两个表最合适的固定倍数分别为 <strong>0.8334 和 0.8341</strong>。只看这两个系数，会漏掉很大的逐行偏差。</p>
+<table><thead><tr><th>R 仅允许末位舍入</th><th>表 2</th><th>表 6</th></tr></thead><tbody>
+<tr><td>各自最佳固定倍数，H 所需余量</td><td>19.65%</td><td>17.52%</td></tr>
+<tr><td>任意连续非降曲线，H 所需余量</td><td>6.83%</td><td>17.52%</td></tr></tbody></table>
+<h2>若 R 也有额外误差，H 至少还需放宽多少？</h2>
+<p>下图允许 H 随 R 以任意连续非降方式变化。R 的容差一旦足以改变关键样品的顺序，对 H 的要求就会改变。图中每一级都能构造出相容的曲线。</p>
+<svg viewBox="0 0 700 254" class="fig" role="img" aria-label="横轴为输入余量，纵轴为所需输出余量。表 6 在输入余量百分之二时仍需百分之十三点九四，百分之四时可降到零。"><g font-family="Arial,Microsoft YaHei,sans-serif" font-size="14" fill="#325564"><text x="56" y="16">H 所需最小余量</text><text x="475" y="16" fill="#006e64">━ 表 2</text><text x="566" y="16" fill="#ae511c">━ 表 6</text><path d="M56 205H656" stroke="#cedddc"/><text x="45" y="210" text-anchor="end">0%</text><path d="M56 155H656" stroke="#cedddc"/><text x="45" y="160" text-anchor="end">5%</text><path d="M56 105H656" stroke="#cedddc"/><text x="45" y="110" text-anchor="end">10%</text><path d="M56 55H656" stroke="#cedddc"/><text x="45" y="60" text-anchor="end">15%</text><text x="56" y="225" text-anchor="middle">0%</text><text x="176" y="225" text-anchor="middle">1%</text><text x="296" y="225" text-anchor="middle">2%</text><text x="416" y="225" text-anchor="middle">3%</text><text x="536" y="225" text-anchor="middle">4%</text><text x="656" y="225" text-anchor="middle">5%</text><path d="M296 30V206" stroke="#334958" stroke-dasharray="5 4"/><path d="M56 136.70044438816402 H299.35 V137.40 H454.04 V146.49 H607.63 V158.50 H636.17 V168.49 H656" fill="none" stroke="#006e64" stroke-width="3.5" stroke-linejoin="round"/><path d="M56 29.754900292529186 H56.00 V65.56 H316.30 V73.52 H502.19 V205.00 H656" fill="none" stroke="#bd622a" stroke-width="3.5" stroke-linejoin="round"/><circle cx="56" cy="29.755" r="4" fill="#bd622a"/><circle cx="296" cy="65.56" r="5" fill="#bd622a"/><text x="234" y="49" fill="#974215">13.94%</text><circle cx="296" cy="136.7" r="5" fill="#006e64"/><text x="239" y="124" fill="#006e64">6.83%</text><text x="350" y="248" text-anchor="middle">R 额外乘除余量</text></g></svg>
+<section class="actions"><label for="indep">R 的额外乘除余量　<output id="indepVal">2.00%</output></label><input type="range" min="0" max="5" step="0.01" value="2" id="indep"><p id="predict" aria-live="polite"></p></section>
+<p class="small">左端表 6 的 17.52% 由第 6 和第 1 行决定。两行 R 的舍入区间刚好相接，允许极小额外余量就能调换顺序。因此更值得看的是横轴 2% 处的另一对标签。</p>
+<h2>不依赖这处相接的两行证据</h2>
+<p>表 6 第 9 行和第 2 行的 R 分别为 75.2 和 78.6。即使把较低的往上调、较高的往下调，75.25 × 1.02 仍小于 78.55 ÷ 1.02。但两行的 H 分别为 73.6 和 56.6，顺序恰好相反。</p>
+<div class="note"><strong>这个反例给出精确下限。</strong>要使第一项较低的样品在第二项也不高于另一行，必须有 73.55 ÷ s ≤ 56.65 × s，故 s 至少为 1.13944。全部 12 行在这个界限上可相容。这个量刻画原表现有数据的拟合难度，不能当作新样品的预测精度。</div>
+<footer><span>表 2 与表 6 分开计算　·　事后补充分析　·　所有样品均保留</span><span>03 / 03</span></footer>
+</article>
+<script>
+const steps=[[[1.0331701577684391,1.0676033681442103,[1,2]],[1.0278057904837408,1.0350260025698905,[1,3]],[1.0684168891295829,1.0126292807344002,[1,4]],[1,1.0423355990577488,[1,5]],[1.009901231562987,1.0613094098719438,[1,11]],[1.0046936372630846,1.0307538656723598,[3,2]],[1.0325995031224364,1.023515336046645,[5,2]],[1.0093434291279648,1.017481294745988,[5,11]],[1.0483474813543092,1.0465024062300827,[6,2]],[1.0429043112339877,1.0145689256141266,[6,3]],[1.014690052235589,1.02173404942449,[6,5]],[1.0247367334074329,1.0403328467539936,[6,11]],[1.1544016641569863,1.0365082934444771,[7,2]],[1.1484078455453641,1.004879778020204,[7,3]],[1.1173393419051099,1.0119764747968052,[7,5]],[1.128402377463748,1.0303976533486725,[7,11]],[1.020279545224892,1.068299555611836,[10,2]],[1.0149821078449033,1.0357009462363838,[10,3]],[1.0550865116993067,1.0132896194291192,[10,4]],[1.0224867507147046,1.0051909877894276,[11,2]],[1.0459689247302792,1.0585112643020267,[12,2]],[1.0405381044162725,1.0262113395821895,[12,3]],[1.0816522876544485,1.0040053564861309,[12,4]],[1.01238785970114,1.0334586848517628,[12,5]],[1.0224117463315976,1.0522709076985983,[12,11]]],[[1.0296838611739125,1.0779053277358628,[3,1]],[1.0143050178748907,1.085489627626994,[3,2]],[1.0239438630650506,1.02892350758294,[3,4]],[1.0104237344387865,1.0632017531136215,[3,5]],[1.024583228636603,1.0569554445271008,[3,7]],[1.017528111533197,1.0605112340311715,[3,10]],[1.01236623620195,1.0769684259267274,[3,11]],[1.0049782510534522,1.04677381611606,[4,1]],[1,1.026428996743393,[4,7]],[1.0184084001237739,1.0129707106202097,[5,1]],[1.0031979614731619,1.0200981210268483,[5,2]],[1.0012804102555701,1.0120902491669068,[5,11]],[1,1.1752450997074708,[6,1]],[1.0043519011945075,1.018967206951466,[7,1]],[1.0371824855374525,1.131478541628325,[9,1]],[1.0216916465343184,1.1394397905054545,[9,2]],[1.006622588930355,1.0489158130883984,[9,3]],[1.0314006861619214,1.0800622650715115,[9,4]],[1.0177820978338616,1.1160441813536222,[9,5]],[1.0320447078832231,1.1094874235863308,[9,7]],[1.0249382122208304,1.1132199401802088,[9,10]],[1.0197387457748928,1.130495074652727,[9,11]],[1.0113068920049955,1.0155449732480069,[10,1]],[1.0012755107225417,1.007036146585398,[11,2]]]];
+function predict(){
+ const p=Number(document.getElementById('indep').value);
+ document.getElementById('indepVal').textContent=p.toFixed(2)+'%';
+ document.getElementById('predict').innerHTML=steps.map((arr,i)=>{
+  const [a,b,ij]=arr.filter(z=>z[0]>=1+p/100).sort((u,v)=>v[1]-u[1])[0]||[0,1,null];
+  return '表 '+(i?6:2)+'　H 至少需要 <strong>'+((b-1)*100).toFixed(2)+'%</strong>'+(ij?'　由第 '+ij[0]+' 和第 '+ij[1]+' 行决定。':'　保留舍入余量即可。');
+ }).join('<br>');
+}
+document.getElementById('indep').oninput=predict;predict();
+const values=[{"R2":"0.904","H2":"0.767","R6":"81.0","H6":"57.4"},{"R2":"0.966","H2":"0.672","R6":"78.6","H6":"56.6"},{"R2":"0.956","H2":"0.715","R6":"76.3","H6":"66.8"},{"R2":"1.033","H2":"0.747","R6":"80.1","H6":"63.0"},{"R2":"0.905","H2":"0.705","R6":"78.0","H6":"59.0"},{"R2":"0.878","H2":"0.737","R6":"80.9","H6":"79.4"},{"R2":"0.724","H2":"0.723","R6":"80.2","H6":"59.7"},{"R2":"0.719","H2":"0.670","R6":"73.1","H6":"55.0"},{"R2":"0.692","H2":"0.572","R6":"75.2","H6":"73.6"},{"R2":"0.927","H2":"0.768","R6":"79.1","H6":"59.3"},{"R2":"0.923","H2":"0.680","R6":"78.3","H6":"57.5"},{"R2":"0.882","H2":"0.754","R6":"87.4","H6":"83.4"}];
+function show(){
+ const p=+document.getElementById('margin').value,s=1+p/100;
+ document.getElementById('marginValue').textContent=p.toFixed(1)+'%';
+ let txt='';
+ for(const k of ['2','6']){
+  let h=k==='2'?.0005:.05;
+  let ranges=values.map(z=>[(+z['H'+k]-h)/(+z['R'+k]+h)/s**2,(+z['H'+k]+h)/(+z['R'+k]-h)*s**2]);
+  let size=Math.max(...ranges.map(([a,b])=>ranges.filter(([l,r])=>a>=l-1e-12&&a<=r+1e-12).length));
+  let thresholds=k==='2'?[4.650240623,11.87078]:[3.718248554,7.25351];
+  txt+='<p><b>表 '+k+'</b>　共同顺序'+(p>=thresholds[0]?'可行':'无解')+'，过参照点的双倒数关系'+(p>=thresholds[1]?'可行':'无解')+'。<br><strong>'+(size===12?'固定换算可行。':'固定换算至少移出 '+(12-size)+' 行。')+'</strong></p>';
+ }
+ document.getElementById('out').innerHTML=txt;
+}
+document.getElementById('margin').addEventListener('input',show);
+document.querySelectorAll('button').forEach(el=>el.onclick=()=>{document.getElementById('margin').value=el.dataset.n;show()});show();
+</script>
+</body></html>

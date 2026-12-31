@@ -1,0 +1,106 @@
+[
+  {
+    "n": 548,
+    "references": 62,
+    "species": {
+      "Llama": 287,
+      "Unknown": 20,
+      "Camel": 175,
+      "Alpaca": 35,
+      "Human": 2,
+      "Shark": 29
+    },
+    "by_method": {
+      "nanoDSF": 72,
+      "DSF (SYPRO)": 254,
+      "DSC": 16,
+      "Other": 5,
+      "Circular dichroism": 304,
+      "Refolding (%)": 107
+    }
+  },
+  {
+    "ref": "d21fd99eb23e31c23ee8f9b911a81ad3c5ec525a",
+    "n": 552,
+    "references": 63,
+    "species": {
+      "Llama": 287,
+      "Unknown": 20,
+      "Camel": 179,
+      "Alpaca": 35,
+      "Human": 2,
+      "Shark": 29
+    },
+    "by_method": {
+      "nanoDSF": 72,
+      "DSF (SYPRO)": 254,
+      "DSC": 16,
+      "Other": 5,
+      "Circular dichroism": 304,
+      "Refolding (%)": 107
+    }
+  },
+  {
+    "ref": "d6c5ea6e2d4285a6710f65ed041d3a32614b7584",
+    "n": 552,
+    "references": 63,
+    "species": {
+      "Llama": 287,
+      "Unknown": 20,
+      "Camel": 179,
+      "Alpaca": 35,
+      "Human": 2,
+      "Shark": 29
+    },
+    "by_method": {
+      "nanoDSF": 72,
+      "DSF (SYPRO)": 254,
+      "DSC": 16,
+      "Other": 5,
+      "Circular dichroism": 304,
+      "Refolding (%)": 107
+    }
+  },
+  {
+    "ref": "4b5ea7fb84a0e7b0546773907ab27cb72011e1b0",
+    "n": 548,
+    "references": 62,
+    "species": {
+      "Llama": 287,
+      "Unknown": 20,
+      "Camel": 175,
+      "Alpaca": 35,
+      "Human": 2,
+      "Shark": 29
+    },
+    "by_method": {
+      "nanoDSF": 72,
+      "DSF (SYPRO)": 254,
+      "DSC": 16,
+      "Other": 5,
+      "Circular dichroism": 304,
+      "Refolding (%)": 107
+    }
+  },
+  {
+    "ref": "8d100a0e5880f3fbc339c8d22b86e5cee903cf36",
+    "n": 548,
+    "references": 62,
+    "species": {
+      "Llama": 287,
+      "Unknown": 20,
+      "Camel": 175,
+      "Alpaca": 35,
+      "Human": 2,
+      "Shark": 29
+    },
+    "by_method": {
+      "nanoDSF": 72,
+      "DSF (SYPRO)": 254,
+      "DSC": 16,
+      "Other": 5,
+      "Circular dichroism": 304,
+      "Refolding (%)": 107
+    }
+  }
+]

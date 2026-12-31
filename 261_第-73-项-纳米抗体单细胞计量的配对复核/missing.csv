@@ -1,0 +1,5 @@
+cell,field,E,I,min_span,max_span
+S1,raw,18,5,13,95
+S1,adjusted,34,54,20,66
+S2,raw,16,10,6,90
+S2,adjusted,38,52,14,62

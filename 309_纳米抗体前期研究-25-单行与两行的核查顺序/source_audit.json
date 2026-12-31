@@ -1,0 +1,17 @@
+{
+ "duplicate_series": {
+  "S_T2a_1_B": "A_T2a_1_B",
+  "S_T2a_2_B": "A_T2a_2_B",
+  "S_T2a_3_B": "A_T2a_3_B",
+  "S_D12_1_B": "A_D12_2_B",
+  "S_D12_2_B": "A_D12_1_B",
+  "S_D12_3_B": "A_D12_3_B",
+  "S_T27_1_B": "A_T27_3_B",
+  "S_T27_2_B": "A_T27_1_B",
+  "S_T27_3_B": "A_T27_2_B"
+ },
+ "listed": 60,
+ "distinct": 51,
+ "positions": 481,
+ "B09": 16
+}

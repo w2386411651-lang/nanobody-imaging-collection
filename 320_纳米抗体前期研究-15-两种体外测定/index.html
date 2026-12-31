@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>纳米抗体前期研究 · 两种测定能互换吗？</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+.amber{color:#a2460b}section.chart{margin:15px 0}.key{font-size:14px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.key b{font-weight:600}.band{background:#f1f5f6;padding:9px 12px;margin:11px 0 4px}
+svg{display:block;width:100%;height:auto;font:14px Arial,"Microsoft YaHei",sans-serif}
+output{font-variant-numeric:tabular-nums}button{padding:6px 13px;background:#164751;border-radius:4px;color:white;border:none;cursor:pointer}
+input{vertical-align:middle;max-width:96%;width:175px}#result{margin-top:4px}button:focus-visible{outline:3px solid #c38b47}
+@media(max-width:550px){.key{font-size:12px}svg{font-size:20px}.band{padding:10px 4px}}
+@media print{h1{font-size:30px}h2{margin-top:20px}.note{margin:14px 0}.small{font-size:13.5px}}
+</style></head><body>
+<article>
+<header><b>纳米抗体前期研究　 /　15</b><span>体外功能测量　 ·　 2026 年 12 月 27 日</span></header>
+<h1>同一组样品，换一种测法会改变判断吗？</h1>
+<p class="lead">在一份多域纳米抗体的体外稳定性资料中，按各自初值比较两项功能的相对变化，B 组六行在表中都指向白蛋白结合保留得更多，在图中却都指向另一项保留得更多。</p>
+<div class="note"><b>两种方法测的量有区别。</b> 表 5 用 ELISA 测白蛋白结合效价 H 和 RANKL 抑制效价 R。图 10 用 Biacore 测两个靶标的初始结合速率。R 的含义发生了变化，不能把两种读数直接互换。</div>
+<h2>第 8 周相对第 0 周，哪一项保留得更多？</h2>
+<p>把 H 的保留比例除以 R 的保留比例，记作 <b>Q</b>。等于 1 表示两项变化的比例相同。大于 1 表示 H 相对保留更多，哪怕两项的绝对读数都下降。</p>
+<div class="actions"><label>区块　<select id="group" aria-label="区块"><option>B</option><option>A</option></select></label>
+<label>每个读数另放宽　<output id="eps">0.0%</output>　<input type="range" id="noise" aria-label="额外变动百分比" min="0" max="100" value="0"></label>
+<button id="reset" type="button">还原</button>
+<p class="small">每个表格原值和每根图柱都可独立乘或除以 1 加所选比例。图形自动缩放。打印时恢复 B 组主读法。</p></div>
+<section class="chart"><div class="key"><b id="groupLabel">B 组</b><b class="amber">▰　图 10 · 结合速率</b><strong>▰　表 5 · 相对效价</strong></div>
+<div class="band"><svg id="plot" viewBox="0 0 660 236" role="img" aria-label="六行相对变化比的图表读数区间，虚线为一"></svg></div>
+<p class="small" id="result" aria-live="polite"></p></section>
+<p class="small">每条线代表允许的读数范围。表格保留末位舍入和同格双数，图中使用四种读法的外包再向两侧各放宽 25 个原图像素。范围未经统计标定，六行共用同一套测定，不能算作六次独立复现。</p>
+<h2>六行一致的判断有多脆弱？</h2>
+<p>B 组第 3 行的表格下界仅为 <b>1.0050</b>。表中四个读数各允许额外乘除1.001255，区间就能触及分界。各原值和图柱独立乘除 1.01，仍有五行方向相反。改为 1.05，没有一行必须相反。</p>
+<div class="note"><b>以 B 组第 1 行为例。</b> 表中 H 从 0.825 降到 0.772，保留约 93.6%。R 从 1.096 降到 0.887，保留约 80.9%。两者相除得到 1.156。图中这一比值约在 0.709 到 0.878 之间。</div>
+<footer><span><a href="https://patentimages.storage.googleapis.com/56/94/90/57de53018a696b/US9884117.pdf#page=86">美版表 5</a>　<a href="https://patentimages.storage.googleapis.com/56/94/90/57de53018a696b/US9884117.pdf#page=17">图 10A</a>　<a href="https://patentimages.storage.googleapis.com/56/94/90/57de53018a696b/US9884117.pdf#page=18">图 10B</a>　<a href="https://patentimages.storage.googleapis.com/9d/a8/56/feffcf35c92673/EP2473527B1.pdf#page=43">欧版表 5</a>　<a href="https://patentimages.storage.googleapis.com/9d/a8/56/feffcf35c92673/EP2473527B1.pdf#page=73">欧版图 10</a></span><span>本地审阅　 1 / 2</span></footer>
+</article>
+<article>
+<header><b>纳米抗体前期研究　 /　15</b><span>统一换算的反例　 ·　 证据边界</span></header>
+<h1>一个换算倍数，能让两种结果对上吗？</h1>
+<p class="lead">假设每组都可以选自己的倍数 K，把图中的 Q 乘以 K 后应能与表中的 Q 对上。保持原行序，在主读法下，两组给出不同答案。</p>
+<table><thead><tr><th>区块</th><th>方向相反</th><th>K 下界约为</th><th>K 上界约为</th><th>可行配对数</th></tr></thead>
+<tbody><tr><td>A 组</td><td>2 / 6</td><td>1.726</td><td>1.194</td><td>0 / 720</td></tr>
+<tr><td>B 组</td><td>6 / 6</td><td>1.383</td><td>1.531</td><td>696 / 720</td></tr></tbody></table>
+<p class="small">方向和倍数界限以原行序计算。最后一列另试组内所有可能的行配对，每种配对可重选 K。计数用于检查标签误配的影响，不能当作概率。</p>
+<h2>A 组的差别无法靠统一乘法消除</h2>
+<p>取一组 Q 的最大值除以最小值，所有 Q 乘同一个正数时，这个比值不会改变。表第 1 行大于 1.21944，第 6 行小于 0.77326。即使任意交换标签，图中六行也不够分散。</p>
+<div class="trio"><div><b>≥ 1.577</b><span>表中最大值与最小值之比</span></div><div><b>≤ 1.3632</b><span>图中最大值与最小值之比</span></div><div><b>3.12%</b><span>原行序下可使 K 成立的额外余量</span></div></div>
+<p>允许不同的换算关系后，A 组六行也能相容。例如取图中 Q 为 0.60 加上表中 Q 的 0.08 倍。这个例子只适用于末次读数，不能保持初值 1。</p>
+<h2>B 组的方向反差更整齐，却能找到统一倍数</h2>
+<p>固定表中所有印刷值，双数一律取前一个。把六行表格的 Q 都除以 <strong>1.52</strong>，得到 0.761、0.794、0.722、0.822、0.806 和 0.826。它们都在各自的图形允许范围内。改取后值则无解。</p>
+<div class="note"><b>适用范围很窄。</b> 这个反例仅解释 B 组末次的相对变化比。H 和 R 各自的变化仍无法分别用固定倍数对齐，资料也没有给出独立读数来确定偏差来源。不能据此证明仪器漂移或分子失活。</div>
+<h2>另一份跨日资料提供了多大参照？</h2>
+<p>同名分子另两批的两项效价之比，按日期编号配对后，最大值比最小值分别高 4.96% 和 11.67%。批次不同，不能据此设定本研究的误差上限。结论限于公开体外资料，未评价患者疗效。</p>
+<footer><span><a href="https://patents.google.com/patent/US9884117B2/en">原文 §4.4–4.5</a>　<a href="https://patentimages.storage.googleapis.com/d8/02/fc/13af2e55db17f6/EP3828201A1.pdf#page=23">跨日表 4a、4b</a>　·　
+</article>
+<script>
+const D={"A":[[[1.2194486107364446,1.2436389948064683],[0.8171582450302128,0.9165858836594049],[0.7900213750648907,0.7942882034248999],[0.9491031934964489,0.9540576821992928],[1.0153888307316268,1.0204803190666385],[0.7695182398130055,0.7732589165700345]],[[0.5755395683453237,0.7067082683307332],[0.5933734939759037,0.7307060755336617],[0.6211901306240929,0.7704654895666132],[0.6287425149700598,0.7721311475409836],[0.6460296096904441,0.7833089311859444],[0.6476323119777159,0.7845220030349014]]],"B":[[[1.1536202557562212,1.158878015594746],[1.2035721808789916,1.309274487936145],[1.0050263375337591,1.099596859228777],[1.1360967386252836,1.2566395221334457],[1.1152425907020487,1.2284847211253946],[1.186242708677817,1.265077012616414]],[[0.7087227414330218,0.8782161234991424],[0.6911764705882353,0.8701923076923077],[0.718266253869969,0.8752107925801011],[0.6872246696035242,0.829073482428115],[0.765867418899859,0.9215384615384615],[0.7410179640718563,0.9161073825503355]]]};
+const el=x=>document.getElementById(x);
+function draw(print=false){
+ const g=print?'B':el('group').value, v=print?0:el('noise').value/10,s=1+v/100;
+ el('groupLabel').textContent=g+' 组';el('eps').textContent=v.toFixed(1)+'%';
+ const [T,F]=D[g].map((r,j)=>r.map(([a,b])=>[a/s**(j?2:4),b*s**(j?2:4)]));
+ let lo=Math.min(.6,...T.concat(F).map(x=>x[0])),hi=Math.max(1.4,...T.concat(F).map(x=>x[1]));
+ lo=Math.floor((lo+1e-8)*5)/5;hi=Math.ceil((hi-1e-8)*5)/5;
+ const x=q=>48+(q-lo)*588/(hi-lo);
+ let out='',n=0,sep=0,L=0,U=100;
+ for(let k=Math.round(lo*5);k<=Math.round(hi*5);k++){
+  let u=x(k/5);out+='<path d="M'+u+' 10 V206" stroke="'+(k===5?'#374e5d':'#cfdedf')+'" stroke-dasharray="'+(k===5?'5 3':'0')+'"/><text fill="#344e58" text-anchor="middle" x="'+u+'" y="227">'+(k/5).toFixed(1)+'</text>';
+ }
+ T.forEach(([a,b],i)=>{
+  let [c,d]=F[i],y=24+i*33;
+  n+=Number((a>1&&d<1)||(c>1&&b<1));sep+=Number(a>d||c>b);L=Math.max(L,a/d);U=Math.min(U,b/c);
+  out+='<text fill="#274956" x="5" y="'+(y+5)+'">'+g+(i+1)+'</text>';
+  [[c,d,'#bd5d1d',y-5],[a,b,'#007567',y+5]].forEach(([l,h,color,yy])=>{
+   out+='<path d="M'+x(l)+' '+yy+' H'+x(h)+'" stroke-width="6" stroke="'+color+'"/>';
+  });
+ });
+ el('plot').innerHTML=out;
+ el('result').innerHTML='<strong>'+n+' / 6 行方向相反</strong>　'+sep+' / 6 行区间分开。'+(L>U?'原行序下没有统一换算倍数。':'原行序下允许的换算倍数约为 '+L.toFixed(3)+' 至 '+U.toFixed(3)+'。');
+}
+['group','noise'].forEach(id=>el(id).oninput=()=>draw());
+el('reset').onclick=()=>{el('group').value='B';el('noise').value=0;draw()};
+onbeforeprint=()=>draw(true);onafterprint=()=>draw();draw();
+</script>
+</body></html>

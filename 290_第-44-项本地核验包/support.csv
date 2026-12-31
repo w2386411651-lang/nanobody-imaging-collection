@@ -1,0 +1,9 @@
+﻿mode,kind,sources,eligible_sources,eligible,joint,repeat,any_zero,direct,direct_sources
+base,row,58,58,403,403,403,23,12,5
+base,pair,58,46,2479,1658,579,9,2,1
+labels,row,63,63,638,638,638,23,12,5
+labels,pair,63,51,9940,6902,2466,9,2,1
+doi,row,60,60,619,619,619,22,12,5
+doi,pair,60,49,12998,8997,3250,9,2,1
+study,row,61,61,638,638,638,22,12,5
+study,pair,61,50,13169,9111,3284,9,2,1

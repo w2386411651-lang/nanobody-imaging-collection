@@ -1,0 +1,201 @@
+{
+  "main_A": {
+    "n": 94,
+    "ok": 94,
+    "wide": 94,
+    "median": 42.03030303030238,
+    "pairs": 47,
+    "paired": 47
+  },
+  "main_B": {
+    "n": 94,
+    "ok": 94,
+    "wide": 94,
+    "median": 12.044547410616786,
+    "pairs": 47,
+    "paired": 47
+  },
+  "main_C": {
+    "n": 94,
+    "ok": 94,
+    "wide": 50,
+    "median": 2.229123897677937,
+    "pairs": 22,
+    "paired": 47
+  },
+  "main_O": {
+    "n": 94,
+    "ok": 94,
+    "wide": 94,
+    "median": 12.038634926702002,
+    "pairs": 47,
+    "paired": 47
+  },
+  "main_F": {
+    "n": 94,
+    "ok": 56,
+    "wide": 19,
+    "median": 0.9824364116435618,
+    "pairs": 9,
+    "paired": 25
+  },
+  "main_E": {
+    "n": 94,
+    "ok": 90,
+    "wide": 82,
+    "median": 6.488130352805001,
+    "pairs": 40,
+    "paired": 44
+  },
+  "wide_B": {
+    "n": 94,
+    "ok": 94,
+    "wide": 94,
+    "median": 10.805819359028817,
+    "pairs": 47,
+    "paired": 47
+  },
+  "wide_C": {
+    "n": 94,
+    "ok": 92,
+    "wide": 50,
+    "median": 2.294203188187197,
+    "pairs": 22,
+    "paired": 46
+  },
+  "wide_F": {
+    "n": 94,
+    "ok": 54,
+    "wide": 19,
+    "median": 1.2187171794982987,
+    "pairs": 9,
+    "paired": 24
+  },
+  "wide_E": {
+    "n": 94,
+    "ok": 90,
+    "wide": 82,
+    "median": 5.2228380820865254,
+    "pairs": 40,
+    "paired": 44
+  },
+  "narrow_B": {
+    "n": 94,
+    "ok": 90,
+    "wide": 90,
+    "median": 11.151768562879454,
+    "pairs": 45,
+    "paired": 45
+  },
+  "narrow_C": {
+    "n": 94,
+    "ok": 88,
+    "wide": 50,
+    "median": 2.273065897370003,
+    "pairs": 22,
+    "paired": 44
+  },
+  "narrow_F": {
+    "n": 94,
+    "ok": 53,
+    "wide": 19,
+    "median": 1.4453240785935009,
+    "pairs": 9,
+    "paired": 24
+  },
+  "narrow_E": {
+    "n": 94,
+    "ok": 86,
+    "wide": 80,
+    "median": 5.5441564667075625,
+    "pairs": 39,
+    "paired": 42
+  },
+  "noedge_A": {
+    "n": 92,
+    "ok": 92,
+    "wide": 92,
+    "median": 42.030303030300956,
+    "pairs": 46,
+    "paired": 46
+  },
+  "both_A": {
+    "n": 87,
+    "ok": 87,
+    "wide": 87,
+    "median": 42.03030302688792,
+    "pairs": 43,
+    "paired": 43
+  },
+  "at5_A": {
+    "n": 89,
+    "ok": 89,
+    "wide": 89,
+    "median": 42.03030303028811,
+    "pairs": 44,
+    "paired": 44
+  },
+  "noedge_B": {
+    "n": 92,
+    "ok": 92,
+    "wide": 92,
+    "median": 11.984532716476991,
+    "pairs": 46,
+    "paired": 46
+  },
+  "both_B": {
+    "n": 87,
+    "ok": 87,
+    "wide": 87,
+    "median": 11.556659999170165,
+    "pairs": 43,
+    "paired": 43
+  },
+  "at5_B": {
+    "n": 89,
+    "ok": 89,
+    "wide": 89,
+    "median": 11.61625549034585,
+    "pairs": 44,
+    "paired": 44
+  },
+  "noedge_C": {
+    "n": 92,
+    "ok": 92,
+    "wide": 50,
+    "median": 2.2942031881868274,
+    "pairs": 22,
+    "paired": 46
+  },
+  "both_C": {
+    "n": 87,
+    "ok": 87,
+    "wide": 45,
+    "median": 2.2063731614971402,
+    "pairs": 20,
+    "paired": 43
+  },
+  "at5_C": {
+    "n": 89,
+    "ok": 89,
+    "wide": 45,
+    "median": 2.1435132127607517,
+    "pairs": 20,
+    "paired": 44
+  },
+  "compression": {
+    "total": 855,
+    "median": 10.0,
+    "peak": 14,
+    "empty": 6,
+    "maxinner": 6.585062487829418e-05,
+    "maxdual": 5.762052524005412e-08,
+    "maxresolve": 3.6476421882980503e-10,
+    "uniform": 0.6154647811862048,
+    "uniform_ok": 6,
+    "uniform_above1": 29,
+    "uniform_max": 10.818918973308314,
+    "points": 35281,
+    "median_points": 400.0
+  }
+}

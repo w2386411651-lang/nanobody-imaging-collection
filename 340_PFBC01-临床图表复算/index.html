@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>一致到哪个部位？｜PFBC01 与 FDG</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4ee;color:#142c3b;font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1010px;margin:auto;padding:20px 34px}
+header,nav,.flex,.row,footer,.top,.groups{display:flex;align-items:center;justify-content:space-between;gap:9px}
+header{font-size:13px;letter-spacing:.4px;color:#41606b;border-bottom:1px solid #bfcdce;padding-bottom:12px}
+p,h2,h1{margin:0}
+h1{font:700 clamp(26px,3.6vw,40px)/1.25 "SimSun",serif;margin:20px 0 7px}
+h2{font-size:18px}
+.small,.caption,footer{font-size:13px;color:#506270}
+.intro{margin-bottom:18px}
+section{background:white;padding:20px 24px;border:1px solid #d2dede;border-radius:12px;margin-top:12px}
+nav,.groups{flex-wrap:wrap;justify-content:start;gap:6px}
+button{font:inherit;font-size:14px;cursor:pointer;padding:6px 13px;border-radius:7px;background:#fff;border:1px solid #c2d4d4;color:#134556}
+button[aria-pressed=true]{background:#14445a;border-color:#14445a;color:white;font-weight:600}
+button:hover{box-shadow:0 0 0 2px #418b9050}
+button:focus-visible{outline:3px solid #c15e2d;outline-offset:3px}
+.grid{display:grid;gap:28px;grid-template-columns:1.06fr 1fr;margin:13px 0}
+.grid>div+div{border-left:1px solid #d6e0df;padding-left:25px}
+.n,.f{height:13px;border-radius:3px}
+.n{background:#008379}.f{background:#be5a28}
+.row{font-size:14px;display:grid;grid-template-columns:64px 1fr 62px;margin:8px 0}
+.row b{text-align:right}
+.track{border-radius:3px;background:#edf0ef}
+.msg{background:#e5f4f1;color:#0b5b56;padding:9px 12px;border-radius:6px;font-size:16px;font-weight:bold;margin-bottom:6px}
+.bad{background:#fff0e3;color:#904016}
+.num{font:600 36px/1.2 Georgia,serif;color:#00756d}
+.ex{padding-top:10px;border-top:1px solid #d4e0df}
+.k{padding:6px 14px}
+.ranks{display:flex;gap:2px;align-items:center;flex-wrap:wrap}
+footer{margin-top:14px;flex-wrap:wrap} a{color:#005d69;text-underline-offset:3px}
+@media(max-width:700px){main{padding:15px}header{font-size:11px}.grid{grid-template-columns:1fr;gap:12px}.grid>div+div{border:0;padding:0}section{padding:16px}.top{align-items:flex-start;flex-direction:column}.row{grid-template-columns:58px 1fr 60px}button{padding:6px 9px}.k{padding:6px 10px}footer{justify-content:start;gap:12px}.groups{gap:4px}h2{font-size:17px}}
+</style>
+<main>
+<header><b>PFBC01　/　多发性骨髓瘤影像</b><span>本地审阅　2026.12.24</span></header>
+<h1>判断同一根骨头，读者意见一致吗？</h1>
+<p class="intro">三位读者中只要一人意见不同，就记一次分歧。下图分开比较读者一致性与影像排序。两项指标都不能直接衡量治疗获益。</p>
+<section>
+<div class="top"><h2>01　整骨与局部的分歧次数</h2><nav aria-label="骨骼"><button id="fem">股骨</button><button id="hum">肱骨</button></nav></div>
+<div class="grid">
+<div>
+<div class="groups" id="region" role="group" aria-label="部位"></div>
+<div id="bars"></div>
+<p class="small">条长为分歧占比，右侧为分歧次数 / 总检查次数。</p>
+</div>
+<div aria-live="polite"><p class="msg" id="diff"></p><p id="explain"></p></div>
+</div>
+<div class="ex" id="joint"></div>
+<p class="caption">假设表内每个连续 14 行的固定循环对应一次检查。整骨的判断与头部或骨体任一阳性即判阳性相符。部分人有重复检查。</p>
+</section>
+<section>
+<div class="top"><h2>02　哪种影像更符合骨髓浆细胞比例的排序？</h2></div>
+<p class="small">每边保留相同条数，要求两组中每个骨髓百分比的出现次数相同。选择保留的条数，查看最不利的组合。</p>
+<div class="grid">
+<div>
+<div class="groups" id="sizes" role="group" aria-label="每边保留条数"></div>
+<div class="flex" style="margin:13px 0 4px"><span>PFBC01 最少净多排对</span><span class="num" id="gain"></span></div>
+<p class="caption" id="possible"></p>
+</div>
+<div aria-live="polite"><p class="msg" id="outcome"></p><p id="counts"></p></div>
+</div>
+<p class="ex">公开数据不能确认有多少条记录真正配对。34 条是这张表在指定条件下的分界，不是临床样本量要求。相同骨髓比例的比较不计分，同一条记录可参与多次比较。</p>
+</section>
+<footer><span>探索性二次分析　·　合成的选择情景</span><a href="研究结果.md">完整中文报告</a><a href="README.md">方法与证明</a><a href="results.json">数值结果</a><a href="https://www.jci.org/articles/view/207391">期刊原文 ↗</a></footer>
+</main>
+<script>
+const get=id=>document.getElementById(id), put=(id,s)=>get(id).textContent=s
+const data=[[[10,19,-19,-8],[28,8,7,21],[14,18,-17,-3]],[[13,14,-14,0],[20,9,-2,12],[15,11,-9,5]]]
+const hidden=[[23,20,6,9,0,0],[17,10,3,6,3,1]]
+let bone=0,site=0
+function choose(id,name,fn){let b=document.createElement('button');b.textContent=name;b.onclick=fn;get(id).append(b)}
+function mark(el,state){el.setAttribute('aria-pressed',state)}
+const sign=x=>x>0?'+'+x:String(x).replace('-','−')
+function show(){
+ const name=bone?'肱骨':'股骨'
+ mark(get('fem'),!bone);mark(get('hum'),bone)
+ get('region').replaceChildren()
+ ;['整根'+name,name+'头',name+'体'].forEach((s,i)=>choose('region',s,()=>{site=i;show()}))
+ mark(get('region').children[site],true)
+ const [p,f,lo,hi]=data[bone][site]
+ get('bars').replaceChildren()
+ for(let [t,a,n,c] of [['PFBC01',p,53,'n'],['FDG',f,41,'f']]){
+   const row=document.createElement('div');row.className='row'
+   row.innerHTML='<span>'+t+'</span><div class="track"><div class="'+c+'" style="width:'+a/n*100+'%"></div></div><b>'+a+' / '+n+'</b>'
+   get('bars').append(row)
+ }
+ put('diff',hi<0?'PFBC01 至少少 '+(-hi)+' 次分歧':lo>0?'PFBC01 至少多 '+lo+' 次分歧':hi===0?'PFBC01 分歧次数至多持平':'分歧次数的方向可能变化')
+ get('diff').className='msg'+(lo>0?' bad':'')
+ put('explain','两边分别任取 40 次，PFBC01 减 FDG 的分歧次数差为 '+sign(lo)+' 至 '+sign(hi)+'。这个范围不依赖跨表行序。')
+ const [a,b,c,d,e,f0]=hidden[bone]
+ put('joint',name+'整体获三票阳性的 '+a+' 次 PFBC01 检查里，'+b+' 次在局部有分歧，'+c+' 次找不到三人共同肯定的同一分区。FDG 对应为 '+d+'、'+e+'、'+f0+' 次。')
+}
+get('fem').onclick=()=>{bone=0;show()};get('hum').onclick=()=>{bone=1;show()};show()
+const cases=[[38,1,480,415,673],[37,19,450,407,639],[36,182,421,392,606],[35,1172,399,382,573],[34,5707,377,372,541],[33,22408,354,360,509]]
+function rank(i){
+ Array.from(get('sizes').children).forEach((b,j)=>mark(b,i===j))
+ const [n,k,p,f,d]=cases[i]
+ put('gain',sign(p-f)+' 对');get('gain').style.color=p>f?'#00756d':'#a74622'
+ put('possible','各留 '+n+' 条，共检查 '+k.toLocaleString('en-US')+' 种相容的频数分布。')
+ put('outcome',p>f?'所有相容选择中，PFBC01 均领先':'存在 FDG 领先的相容选择')
+ get('outcome').className='msg'+(p>f?'':' bad')
+ put('counts','达到最小净差的一种情况有 '+d+' 对可比。PFBC01 排对 '+p+' 对，FDG 排对 '+f+' 对。')
+}
+cases.forEach(([n],i)=>choose('sizes',String(n),()=>rank(i)));rank(4)
+</script>
+</html>

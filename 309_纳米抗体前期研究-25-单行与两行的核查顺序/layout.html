@@ -1,0 +1,143 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>核查一个点，还是两个点？ · 纳米抗体前期研究 25</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+.matrix td,.matrix th{text-align:center}.matrix td:first-child,.matrix th:first-child{text-align:left}
+.matrix td{padding:8px}.matrix td:nth-child(5){border-left:2px solid #87a7a8}
+.m,.s,.ms{font-weight:600}.m{background:#d6eee4;color:#005648}.s{background:#fce6d4;color:#994115}.ms{background:#234753;color:white}.off{color:#8fa6ac}
+.res{color:#914117}.muted{font-size:13px;color:#4c6974}.legend{display:flex;gap:10px;flex-wrap:wrap;color:#38535b;font-size:13px}.legend span{padding:4px 9px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:15px}.duo p{padding:14px 16px;background:#eff6f4}
+.trio b{font-size:31px}.trio>div{padding:10px 14px}
+#chart{display:block;width:100%;margin-top:8px}#current{display:block;color:#153d4a;font-size:16px;margin-top:14px}
+label{max-width:100%}select{max-width:100%}.actions label{margin:0 6px 5px 0}
+@media screen and (max-width:600px){.matrix td,.matrix th{font-size:12px;padding:5px 3px}table td,table th{font-size:12px}.scroll{overflow:auto}#chart{min-width:535px}.duo{grid-template-columns:1fr;gap:0}.trio b{font-size:24px}.trio>div{padding:8px}.legend{gap:5px}}
+@media print{td,th{padding-top:7px;padding-bottom:7px}.matrix td,.matrix th{padding-top:6.5px;padding-bottom:6.5px}.duo p{font-size:14px}article:nth-of-type(2) #chart{max-height:350px}.trio{margin:14px 0}}
+</style></head><body>
+<article><header><b>纳米抗体　/　前期体外研究　25</b><span>2026.12.28　·　新资料检验</span></header>
+<h1>两个模型都找出 5 条曲线，只有 1 条重合</h1>
+<p class="lead">给定一张结合读数表，如果只能先核查一个浓度，下次再多核查一个，第一次的最佳选择还能保留吗？在另一团队的 CFTR 纳米抗体原表中，我们找到了明确的反例，也看到了模型选择带来的差异。</p>
+<div class="trio"><div><b>36</b><span>正文图 1 的曲线<br>6 个标识 × 2 种读出 × 3 块</span></div><div><b>5 / 36</b><span>允许固定非负混合时<br>两步最优选择严格错开</span></div><div><b>1 / 36</b><span>混合与纯单条模型<br>均出现错开的曲线</span></div></div>
+<h2>每格是一条独立计算的曲线</h2>
+<table class="matrix"><thead><tr><th>标识</th><th colspan="3">2PT-NBD1</th><th colspan="3">F508del-2PT-NBD1</th></tr>
+<tr><th>实验块</th><th>1</th><th>2</th><th>3</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody>%%matrix%%</tbody></table>
+<div class="legend"><span class="m">仅混合</span><span class="s">仅单条</span><span class="ms">两者</span><span>—　两种模型都可保留首选</span></div>
+<h2>怎样判断“错开”？</h2>
+<p>每个浓度用原表两个孔的吸光度构成一个区间。暂时不对一个或两个浓度施加限制，问其余区间还要向两端扩大多少，才能让同一条曲线全部穿过。全部观测均保留在原表中。</p>
+<div class="note">只有当<strong>所有</strong>最优单点都不在<strong>任何</strong>最优两点组合中，才记为严格错开。若存在并列，任何一条能同时达到两步最优的路径都足以否定错开。</div>
+<p>六个标识、两种读出组成 12 组。混合模型的 5 个例子分属 5 组，每组都只在三个实验块之一出现。因此不能据此把某个纳米抗体归为特别容易产生冲突的类型。</p>
+<p class="small">来源为 <a href="https://www.nature.com/articles/s41467-019-10714-y">Sigoillot 等，Nature Communications 2019，图 1 原表</a>。实验块指表内 Data1 至 Data3。与上一轮开发论文未发现同名作者。共用样本、标识或实验块的多条曲线不可当作独立研究。</p>
+<footer><span>按原始表格计算　·　未外发</span><span>主要结果　　01 / 04</span></footer></article>
+<article><header><b>02　/　读表工具</b><span>比较首选与联合选择</span></header>
+<h1>如果核查数量会变，先看哪一行？</h1>
+<p>对每种首选，比较只核查一行和接着核查两行时，各自比该步最优值多付出的偏差。两项中较大的一个就是这条路径的最坏额外代价。选择它最小的首行，能兼顾两种情况。</p>
+<div class="actions"><label>分析条件<br><select id="mode"></select></label><label>曲线与实验块<br><select id="item"></select></label>
+<p class="muted">主表浓度单位为 M，流式与热泳为 nM。已见资料沿用各表刻度。B 和 C 分别指每块的前后两组读出。选择不同模型可核对同一条曲线。每个条形的长度按本组反应跨度换算。</p></div>
+<output id="current" aria-live="polite"></output>
+<div class="scroll"><svg id="chart" role="img" aria-label="各工作表行作为首选时，两步各自的额外偏差"></svg></div>
+<div class="legend"><span class="m">只核查一行</span><span class="s">核查两行，首选固定</span><span>单位为本组原始读数跨度的百分比</span></div>
+<p class="small" id="route"></p><p class="small web" id="err"></p>
+<div class="web"><details><summary>查看每种首选的数值与第二行候选</summary><div class="scroll"><table><thead><tr><th>原表行</th><th>横轴值</th><th>一步偏差</th><th>两步偏差</th><th>可接行号</th></tr></thead><tbody id="every"></tbody></table></div></details></div>
+<h2>主表实例　T27，第 1 块，2PT-NBD1</h2>
+<table><thead><tr><th>核查路径</th><th>只核查一行</th><th>再核查一行</th><th>最坏额外代价</th></tr></thead>
+<tbody><tr><td>从第 38 行开始，再看第 33 行</td><td>0.039301</td><td>0.019091</td><td class="res">0.019091</td></tr>
+<tr><td>从第 37 行开始，再看第 33 行</td><td>0.040951</td><td>0</td><td><b>0.001649</b></td></tr></tbody></table>
+<div class="note">若只核查一行，第 38 行最好。如果核查数量可能改变，先看第 37 行让第一步多付出 0.001649，却能在第二步达到零偏差。此例的最坏额外代价下降约 91.4%。</div>
+<p class="small">表中单位为 450 nm 吸光度。这个例子在主表五条错开曲线中改善最大，具有事后选择性。其余四条的改善约为 7.7%、0、57.1% 和 0。选择路径用于判断读数与模型的相容性，不据此剔除任何读数。</p>
+<footer><span>曲线与原表行号可在离线版切换</span><span>核查顺序　　02 / 04</span></footer></article>
+<article><header><b>03　/　精度与迁移</b><span>主表　·　新增对照　·　已见资料</span></header>
+<h1>把小数点后看不见的差异也算进去</h1>
+<p>主表所有读数都贴近三位小数。作为事后检验，允许每个读数分别上下变化 0.0005。即使所有读数都朝最不利的方向移动，原有五条中的四条仍必然错开。</p>
+<table><thead><tr><th>系列与块</th><th>首选行</th><th>联合最优行</th><th>锁定损失</th><th>取整压力测试</th></tr></thead><tbody>%%round%%</tbody></table>
+<p class="small">行号对应图 1 工作表，B 表示 2PT-NBD1，C 表示 F508del-2PT-NBD1。锁定损失是坚持最优首选后第二步多出的吸光度偏差。变动范围仅用于模拟取整，不代表仪器精度或实验波动。</p>
+<div class="duo"><p><strong>四条有保证</strong><br>三条由两步代价的下界直接保证。另一条利用两个候选共用的同一行，同步检查该行上下移动的极端情况。</p><p><b class="res">一条可改变</b><br>T4 第 1 块 C 的部分双孔值移动 0.00049 后，按三位小数显示完全相同，首选却由第 47 行变为第 49 行，正好接上原最优组合。</p></div>
+<h2>采用其他读数或模型时，结论并不统一</h2>
+<table><thead><tr><th>资料与处理</th><th>曲线数</th><th>错开数</th><th>与主表五条重合</th></tr></thead><tbody>
+<tr><td>正文，双孔区间，任意混合</td><td>36</td><td>5</td><td>5</td></tr>
+<tr><td>正文，双孔均值，任意混合</td><td>36</td><td>9</td><td>2</td></tr>
+<tr><td>正文，双孔区间，非负截距</td><td>36</td><td>4</td><td>4</td></tr>
+<tr><td>正文，双孔区间，纯单条</td><td>36</td><td>5</td><td>1</td></tr>
+<tr><td>同文其他读数，去除重复，任意混合</td><td>15</td><td>1</td><td>另表</td></tr>
+<tr><td>另外两篇流式读出与一份热泳数据，任意混合</td><td>7</td><td>0</td><td>另表</td></tr></tbody></table>
+<p>四种主表分析没有共同的错开曲线。补图的 9 条完整重复已按浓度和双孔值核对，不重复计数。其他读出中还包括一个对照组，不能从这些计数估计总体发生率。</p>
+<p class="small">其他来源为 <a href="https://doi.org/10.1038/s41467-026-68339-x">Laboute 等</a>、<a href="https://doi.org/10.1038/s41467-026-70640-8">Shen 等</a>和 <a href="https://mbdb-data.org/mst/5s81t-w6s49">MBDB 的 B09 数据</a>。流式阳性细胞比例与热泳信号均不可直接解释成分子占有率。</p>
+<footer><span>端点扰动与实验不确定性分开解释</span><span>稳定性　　03 / 04</span></footer></article>
+<article><header><b>04　/　数学结果</b><span>确定性证明与实验读数分开报告</span></header>
+<h1>逐点选择可能差多少？没有固定倍数保证</h1>
+<p>即便读数严格递增、曲线越往后越平缓，第一步选得最优，第二步的偏差仍可能比联合选择大任意倍。这个结果适用于零背景的一条饱和曲线，也适用于允许任意固定非负混合的模型。</p>
+<p>单条曲线写作 a + A x/(x+K)，A≥0，K&gt;0。混合模型允许不同 K 对应的成分按固定非负权重相加，并可带一项非负斜率的线性背景。主分析中截距 a 自由。</p><h2>一个可以逐项复查的六点构造</h2>
+<p>令 t 依次为 0、4、4.5、5、6、7，横轴取 x=1/(8−t)。前四个读数取 2555.24x/(x+0.002)，第一个读数再增加 ε。后两个读数取 2544 和 2547.9。这里 0&lt;ε&lt;0.001。全部读数和偏差可同时除以 26，使读数落在 0 和 100 之间。</p>
+<div class="note">在缩放前，单独放宽时首点唯一最优。联合放宽末两点时，最小偏差严格大于零且不超过 ε。若坚持首点，放宽两点后仍需至少 0.025 的偏差。因此两者之比至少为 <strong>1/(40ε)</strong>。</div>
+<table><thead><tr><th>合成扰动 ε</th><th>坚持首选的偏差下界</th><th>联合偏差上界</th><th>比值下界</th></tr></thead><tbody>
+<tr><td>0.0001</td><td>0.025</td><td>0.0001</td><td>250 倍</td></tr>
+<tr><td>0.000001</td><td>0.025</td><td>0.000001</td><td>25,000 倍</td></tr>
+</tbody></table>
+<p class="small">这些数字来自合成证明。极大的倍数可以来自很小的分母，不能用来描述实际纳米抗体的测量误差。</p>
+<h2>如何处理无法预先确定的核查数量？</h2>
+<p>在每个候选首点上，分别计算它在两步中偏离各自最优值的程度。取较大偏离，再在所有首点中取最小值 H。<strong>H 大于零等价于严格错开。</strong> 若每个读数改变不超过 r，H 至多改变 2r。这个判据允许最优选择并列。</p>
+<h2>怎样排除遗漏的参数？</h2><p>一条具体曲线给出偏差上界。反向核验时，对保留行做加权求和，要求所有允许的曲线都满足同一不等式。通分后用多项式的符号检查全部正参数。上下界夹住最优偏差，无需假设试过的参数已经足够多。</p><h2>证据到哪里为止</h2>
+<p>4 份新增原表中共有 58 条不重复列示的曲线或对照。另有已见资料 13 条，单独列出。每组均核查所有一行和两行组合。共 10,444 个模型与行集合的上下界通过分数计算复核。</p>
+<p class="small">已有研究说明逐点法在其他目标上也可能失败，例如 <a href="https://arxiv.org/abs/2606.05919">Konrad 与 Kuschnig 的预印本</a>。本次给出了具体饱和模型下的构造与公开原表核查。未经外部团队复现，尚未核实首创性。不能据此断定结合机制、疗效或原作者读数有误。</p>
+<nav class="web"><a href="研究结果.md">完整报告</a>　<a href="overview.csv">逐组数值</a>　<a href="prior.md">数学证明</a>　<a href="README.md">复核</a>　<a href="output/pdf/nanobody_joint_zh.pdf">四页简报</a></nav>
+<footer><span>探索性方法研究　·　供本地审阅</span><span>原理与局限　　04 / 04</span></footer></article>
+<script>
+const D=%%data%%,el=id=>document.getElementById(id);
+const label={main_raw:'正文 · 区间',main_mean:'正文 · 均值',main_base:'正文 · 截距非负',extra_raw:'同文补充',journal_raw:'Laboute · 流式',shen_raw:'Shen · 流式',repo_raw:'B09 · 热泳',old_raw:'已见资料'};
+function tag(k){return label[k.slice(0,k.lastIndexOf('_'))]+(k.endsWith('single')?' · 纯单条':' · 混合')}
+function choices(prev){
+ const t=el('item'),g=D[el('mode').value];t.replaceChildren(...g.map((v,i)=>new Option(v.name+(v.state==='split'?'　错开':''),''+i)));let i=g.findIndex(v=>v.name===prev);t.value=i>=0?''+i:'0';paint();
+}
+function paint(){
+ const k=el('mode').value,d=D[k][Number(el('item').value)],v=d.series,n=v.length;
+ const pair=ids=>ids.map(i=>v[i].sheet).join('、'),fmt=x=>x===0?'0':Number(x.toPrecision(6)).toString();
+ el('current').textContent=d.name+'　·　'+(d.state==='split'?'两步错开':'存在同时最优的路径')+'　·　H 占跨度 '+fmt(d.percent)+'%';
+ const m=Math.max(...v.map(s=>s.h/d.span*100),1e-7);
+ const step=n>10?22:29,b=step*n+38;
+ let h='<g fill="#315761" font-size="13"><text x="5" y="19">表行</text><text x="69" y="19">额外偏差（越短越好）</text><text x="520" y="19">第一步</text><text x="608" y="19">第二步</text></g>';
+ let tbody='';
+ v.forEach((s,i)=>{
+ let y=step*i+42;
+ if(d.both.includes(i))h+='<rect x="1" y="'+(y-13)+'" width="675" height="'+(step-1)+'" fill="#e5f1ed"/>';
+ h+='<text x="14" y="'+(y+3)+'" font-size="14" fill="#193845">'+s.sheet+'</text>';
+ [s.p-d.one,s.q-d.two].forEach((raw,j)=>{
+ let w=Math.max(0,raw/d.span*100),color=j?'#b95c30':'#007563';
+ if(w<1e-6)w=0;
+ h+='<rect x="69" y="'+(y-9+j*9)+'" width="'+(414*w/m)+'" height="6.2" fill="'+color+'"/><text x="'+(570+j*91)+'" y="'+(y+4)+'" font-size="13" text-anchor="end" fill="'+color+'">'+w.toFixed(3)+'%</text>';
+ });
+ tbody+='<tr><td>'+s.sheet+'</td><td>'+fmt(s.x)+'</td><td>'+fmt(s.p)+'</td><td>'+fmt(s.q)+'</td><td>'+pair(s.companions)+'</td></tr>'
+ });
+ el('chart').setAttribute('viewBox','0 0 680 '+b);el('chart').innerHTML=h;
+ let msg='单行候选为第 '+pair(d.first)+' 行。浅绿底为兼顾两步的首选候选，第 '+pair(d.both)+' 行。';
+ if(d.pair.length<=3)msg+='联合候选为 '+d.pair.map(p=>pair(p)).join(' 或 ')+' 行。';
+ else msg+='有 '+d.pair.length+' 套联合候选，逐行详情见下表。';
+ el('route').textContent=msg+'候选保留所有未被精确界排除的组合。';
+ el('every').innerHTML=tbody;el('err').textContent='原表响应单位下，锁定首选比联合最优多出的偏差约为 '+fmt(d.gap)+'，兼顾两步的代价 H 约为 '+fmt(d.H)+'。条形图按显示精度取舍，分类使用完整分数界。';
+}
+el('mode').replaceChildren(...Object.keys(D).map(k=>new Option(tag(k),k)));
+el('mode').onchange=()=>choices(el('item').selectedOptions[0].text.split('　')[0]);el('item').onchange=paint;
+choices('A_T27_1_B');
+</script></body></html>

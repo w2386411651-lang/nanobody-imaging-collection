@@ -1,0 +1,18 @@
+{
+ "full": true,
+ "python": "3.12.14",
+ "outputs": {
+  "anchor.json": "70632c741cb821a81af91b56b102a1f2957967787efbea5e4b2af08210357418",
+  "anchors.csv": "e5822202193708ac6335518de1466575f3e6f496af84c127872bbd55879b5b6a",
+  "audit.json": "5f85e57c547100c73ea06627b4212bfb19f61f6fc9d561aff369f3d853c80f18",
+  "boundary.csv": "410d9f5b050a4660aa2e20560cb83f7f55ba10a699c1c46f1b1882a52acb19d6",
+  "counts.csv": "46a178f3c8505bb54df5f98db375a02f8003e216ad98d22be1e93b6c380e089f",
+  "independent.json": "d455605569794ace21d6ce92c14fd320dff43f2f9294171c6949ff5d62c12311",
+  "locations.csv": "82872aa003684a6b1b6b0fb58413f2a77d7c342696d4fd88bc8f9dfccb07b418",
+  "locked.csv": "b828d17a5514b6dfa62a0603a3b270ebe477ae99f5c4d2009cdfe5fd455ee69c",
+  "locked.json": "dc60724945da67ee063ac773b26e4f9c0ebdcc1de6f317ce4a3295dfdc673327",
+  "panels.json": "7685eeb63a17566a730cb6c82d14950761891cd1c030b9b5bc37b2dd6cbac101",
+  "ranges.csv": "1d4c93df60823b13ea8af58007e2331f6de0888c2aae59dc1eb292ff007e512e",
+  "results.json": "b6fa8bd386cf9721bd0983a847e56ed460993c99eafa65c7cf981bb19c13e706"
+ }
+}

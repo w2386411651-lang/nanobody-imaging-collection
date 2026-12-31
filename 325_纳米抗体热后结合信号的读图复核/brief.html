@@ -1,0 +1,75 @@
+<!doctype html><html lang="zh-CN">
+<meta charset="utf-8"><title>纳米抗体热后结合曲线 · 测量读数核查</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;color:#173443;background:#eee;font:15.2px/1.8 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{height:296.7mm;width:210mm;background:white;margin:auto;padding:40px 51px 35px;position:relative;break-after:page}article:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:18px;font-size:12.5px;letter-spacing:.04em}
+header{padding-bottom:12px;color:#006458;border-bottom:1.5px solid #174350}footer{left:51px;right:51px;position:absolute;bottom:31px;border-top:1px solid #78918e;padding-top:9px;color:#3d565e}
+h1{font:bold 32px/1.45 SimSun,serif;margin:22px 0 10px}h2{font-size:18px;line-height:1.5;margin:21px 0 7px}
+p{margin:5px 0}.info{font-size:16px;line-height:1.8}
+strong{color:#00635a}.purple{color:#832575}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:18px;border-top:1px solid #c8d7d0;border-bottom:1px solid #c8d7d0;padding:14px 0;margin:17px 0}
+.g div{border-left:4px solid #088574;padding:3px 15px;font-size:14px}.g div:last-child{border-color:#8a3586}
+.g b{font:700 39px/1.2 Georgia;color:#01685d;margin-right:10px}.g div:last-child b{color:#832575}
+.plot{display:grid;grid-template-columns:355px 1fr;gap:15px;align-items:center}svg{width:100%;display:block}
+table{border-collapse:collapse;width:100%;font-size:14.3px;font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-bottom:1px solid #c7d6d2;padding:6px 7px}
+th{font-weight:600;color:#21594e;background:#edf5f2}th:first-child,td:first-child{text-align:left}tr.mark{color:#832575;font-weight:bold}
+.em{margin-top:16px;background:#e9f3ef;padding:14px 18px;font-size:15px}
+.source{font-size:12.5px;line-height:1.7;color:#405a64;margin-top:12px}
+a{color:#006455;text-decoration:underline;text-underline-offset:2px}.source a{word-break:break-all}
+.rule{border-top:1px solid #c6d4d1;padding-top:13px}
+</style>
+<body><article>
+<header><b>纳米抗体　/　前期体外研究</b><span>测量读数核查　　2026.12.27</span></header>
+<h1>同一组曲线，为什么能读出两成和八成？</h1>
+<p class="info">同一份热后材料与参照相比，吸光度之比在曲线的不同位置明显变化。单取一个位置的信号比，不能直接解释为仍有结合活性的分子比例。</p>
+<div class="g"><div><b>20.6%</b>第 3 点的信号比</div><div><b>80.3%</b>第 6 点的信号比</div></div>
+<h2>从同一张图中读取五个完整内点</h2>
+<p>原始资料来自 Ikeuchi 等 2021 年的白蛋白结合模型。在原图 2B 中，沿横轴从左到右编号，取同一位置的<span class="purple">紫线</span>读数除以红线参照读数。两个边界点的标志不完整，主分析保留中间五个位置。</p>
+<div class="plot">
+<svg viewBox="609 -6 570 422" xmlns="http://www.w3.org/2000/svg">
+<image width="1181" height="855" href="figure2.png"/>
+<g stroke="#006d5f" stroke-width="2" stroke-dasharray="5 5"><path d="M893 103 V287 M1087 103 V287"/></g>
+<g fill="#006d5f"><rect x="855" y="77" width="76" height="25" rx="5"/><rect x="1049" y="77" width="76" height="25" rx="5"/></g>
+<g fill="#fff" font-size="17" text-anchor="middle"><text x="893" y="96">第 3 点</text><text x="1087" y="96">第 6 点</text></g>
+</svg>
+<table><thead><tr><th>位置</th><th>中心估计</th><th>读图范围</th></tr></thead>
+<tbody><tr><td>2</td><td>12.8%</td><td>0.0% 至 32.3%</td></tr>
+<tr class="mark"><td>3</td><td>20.6%</td><td>12.0% 至 31.5%</td></tr>
+<tr><td>4</td><td>47.6%</td><td>39.6% 至 56.3%</td></tr>
+<tr><td>5</td><td>68.6%</td><td>60.3% 至 77.5%</td></tr>
+<tr class="mark"><td>6</td><td>80.3%</td><td>66.8% 至 96.2%</td></tr>
+</tbody></table>
+</div>
+<p class="source">图 2B 局部，另加编号和虚线。横轴为浓度，纵轴为结合检测吸光度。五个位置共用同一组曲线。中心和范围由本次复读得到，原作者未将单点比报告为恢复率。</p>
+<div class="em">保留图上完整标志与可见误差线，额外考虑图像偏差后，第 3 点最高约为 31.54%，第 6 点最低约为 66.80%。按未取整读数，两者仍至少相差 <strong>35.25 个百分点</strong>。</div>
+<h2>读图范围怎样确定？</h2>
+<p>原图误差线为三次重复的标准差。完整标志与可见误差线的上下边界各扩 2.5 像素，零轴上下各放宽 1 像素。以可见边界中点估算中心。读图范围没有统计置信水平。</p>
+<p class="source rule">图源为 E. Ikeuchi、D. Kuroda、M. Nakakido、A. Murakami 与 K. Tsumoto，Scientific Reports 11, 20624 (2021)。<br><a href="https://doi.org/10.1038/s41598-021-98977-8">原文及图注</a>　© The Author(s) 2021，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。本次标注和定量分析</p>
+<footer><span>公开体外测量再分析　·　本地审阅稿</span><b>01 / 02</b></footer>
+</article>
+<article>
+<header><b>纳米抗体　/　前期体外研究</b><span>对照检验与证据边界　　2026.12.27</span></header>
+<h1>扣掉背景，两个位置的差距还在吗？</h1>
+<p class="info">扣除共同的非负背景，且扣除后信号非负，两点的信号比仍至少相差 <strong>35.77 个百分点</strong>。共同零点不能在两个位置向相反方向移动，因此这项下限略高于第一页的保守值。</p>
+<h2>误差越宽，能确定的差距越小</h2>
+<p>以原图可见范围的中点为中心，成倍放宽标志和误差线，其他读图容差保持不变。下表给出五个内点中相隔最远的两个区间。放大倍数是敏感性假设。</p>
+<table><thead><tr><th>图示范围</th><th>最远的两个位置</th><th>间隔下限</th><th>共同信号比</th></tr></thead>
+<tbody>
+<tr><td>1 倍</td><td>6 与 3</td><td>35.25 个百分点</td><td>排除</td></tr>
+<tr><td>2 倍</td><td>6 与 3</td><td>18.82 个百分点</td><td>排除</td></tr>
+<tr><td>3 倍</td><td>5 与 3</td><td>1.31 个百分点</td><td>排除</td></tr>
+<tr><td>4 倍</td><td>区间全部相交</td><td>0 个百分点</td><td>仍有可能</td></tr>
+</tbody></table>
+<h2>三种对照给出的不同答案</h2>
+<p><strong>删除单点。</strong> 原读图范围内，轮流删除任意一个内点，余下四个位置中仍至少有两个区间相隔 28.78 个百分点。换用同图的网页版本，五个内点的最大间隔下限约为 30.78 个百分点。</p>
+<p><strong>允许两个不同的固定背景。</strong> 若扣除背景后信号成比例，原始两列读数应能由同一条直线联系起来。五点要求斜率至少为 1.238，又至多为 0.815。删除较弱的第 2 点后，直线解释重新成为可能。</p>
+<p><strong>改为水平平移。</strong> 固定横坐标时，两条曲线无法用同一条不减曲线水平平移来解释。但每个位置允许偏移 1 个像素就能找到相容的解释。因此不能排除相对有效量恒定的可能性。</p>
+<div class="em"><strong>读数的含义取决于标定。</strong> 即使处理后与参照的有效量之比固定，非线性检测信号的比值仍可随位置变化。要解释一个百分数，至少需要参照、取值位置和汇总定义。</div>
+<h2>能否推广到其他纳米抗体？</h2>
+<p>同文图 2A 是另一份材料。其可辨认的两个内点没有排除共同信号比。本轮只复读了公开曲线，未新增实验。资料不足以独立复验其他样品的温度、结构及功能三项换算误差。</p>
+<p class="source rule">依据包括<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8523659/#Fig2">原文图 2</a>和<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3134169/">相对效力的统计定义</a>。完整区间推导、数据及复算程序随本地材料交付。</p>
+<footer><span>公开体外测量再分析　·　本地审阅稿</span><b>02 / 02</b></footer>
+</article></body></html>

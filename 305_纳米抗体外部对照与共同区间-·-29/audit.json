@@ -1,0 +1,13 @@
+{
+ "exact_LP_cases": 36,
+ "exact_LP_cells": 2212,
+ "checked_W_extrema": 1528,
+ "max_W_error": 2.220446049250313e-16,
+ "max_LP_error": 4.440892098500626e-16,
+ "witnesses": 758,
+ "order_cells": 27406,
+ "threshold_checks": {
+  "e": 66,
+  "k": 30
+ }
+}

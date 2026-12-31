@@ -1,0 +1,26 @@
+{
+  "primary": {
+    "url": "https://orbi.uliege.be/bitstream/2268/22269/1/Dumoulin_2002.pdf",
+    "page": 11,
+    "table": 5,
+    "sha256": "c915b739485c50f516d67176cfb43d9f55a16f2468eaaaa4f08526db67666ad0"
+  },
+  "other": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0005109812004785",
+      "scope": "SPR identifiability background"
+    },
+    {
+      "url": "https://doi.org/10.1002/prot.20378",
+      "scope": "Change of state on binding, different conditions"
+    },
+    {
+      "url": "https://academic.oup.com/intimm/article/34/8/421/6605847",
+      "scope": "Figure 4, different readouts and histories"
+    },
+    {
+      "url": "https://plueckthun.bioc.uzh.ch/wp-content/uploads/Publications/APpub0219.pdf",
+      "scope": "Table 1 and text, different readouts"
+    }
+  ]
+}

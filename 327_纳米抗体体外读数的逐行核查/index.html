@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>六行数据，两种配对 · 纳米抗体前期研究</title>
+<style>
+:root{--bg:#f6f5f0;--ink:#17323d;--accent:#00695d;--dim:#49616b;--rule:#c8d6d2;--pale:#e6f1ed;--hot:#a3421f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:22px 32px 38px}
+header,nav,.switch,.head{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap}
+header{font-size:14px;letter-spacing:.04em;border-bottom:1px solid var(--ink);padding-bottom:12px;color:#0e625a}
+h1{font-size:clamp(29px,3.6vw,43px);line-height:1.35;margin:28px 0 10px;font-family:Georgia,"Songti SC",SimSun,serif}
+p{margin:.5em 0}.intro{max-width:880px;font-size:17px}h2{font-size:20px;margin:0 0 6px;line-height:1.5}
+.switch{margin:22px 0 14px;justify-content:flex-start;gap:8px}
+button{border:1px solid #9aafaa;border-radius:5px;background:#fff;font:inherit;font-weight:600;padding:8px 18px;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+button:focus-visible,a:focus-visible{outline:3px solid #d5851b;outline-offset:4px}
+#panel{background:white;border:1px solid var(--rule);display:grid;grid-template-columns:1.15fr 1fr;gap:18px;padding:22px}
+#panel[data-mode=join]{--accent:var(--hot);--pale:#f8eae1}
+.head{border-bottom:1px solid var(--rule);padding-bottom:9px}#r{font: bold 29px/1.25 Georgia,serif;color:var(--accent)}
+figure{margin:0;min-width:0}svg{width:100%;display:block;max-height:342px;color:var(--ink);font:15px system-ui,"Microsoft YaHei",sans-serif}
+figcaption,.note,footer{font-size:14px;color:var(--dim)}
+svg text[font-weight]{paint-order:stroke;stroke:white;stroke-width:3px;stroke-linejoin:round}
+@media(max-width:500px){svg{font-size:17px}}
+section{min-width:0}table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:right;padding:7px 6px;border-bottom:1px solid #dce3e1}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:13px;font-weight:500;color:var(--dim)}
+td.selected,th.selected{color:var(--accent);background:var(--pale);font-weight:700}
+tbody tr[data-diff=true] th:after{content:' •';color:var(--hot)}
+.note{margin:12px 0 0}.callout{padding:11px 15px;background:#e6efeb;margin:12px 0 20px;color:#1a5048}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px}
+.two section{border-top:2px solid var(--ink);padding:15px 0 20px}
+.two strong{color:#00695d}
+nav{justify-content:flex-start;margin:12px 0 6px}
+a{color:#006659;text-decoration-thickness:1px;text-underline-offset:4px}
+footer{border-top:1px solid var(--rule);padding-top:11px}
+@media(max-width:800px){main{padding:17px}#panel,.two{grid-template-columns:1fr;gap:14px}#panel{padding:14px}.two section{padding-bottom:6px}.two{margin-bottom:20px}button{padding:7px 10px;font-size:15px}td,th{padding:6px 4px}header{font-size:12px}.intro{font-size:16px}}
+@media(max-width:400px){.switch{display:grid;grid-template-columns:1fr 1fr}.switch button{font-size:14px;padding:7px 3px}th,td{padding:6px 2px}thead th{font-size:12px}.head{gap:4px}#r{font-size:25px}}
+</style>
+</head>
+<body><main>
+<header><strong>纳米抗体　/　体外数据复核</strong><span>本地审阅　·　2026.12.27</span></header>
+<h1>同样六个温度，为什么相关方向会反过来？</h1>
+<p class="intro">原论文给出了每份样品的熔解温度和冷却后的光谱恢复率。数据库保留了六个温度，但其中四个与样品名称对不上。切换下方两种配对，观察同一批恢复率对应的温度怎么变。</p>
+<div class="switch" role="group" aria-label="切换六行读数的配对方式">
+<button id="paper" aria-pressed="true">按原表成对读取</button>
+<button id="join" aria-pressed="false">保留库温度，按名补值</button>
+</div>
+<div id="panel" data-mode="paper">
+<figure>
+<div class="head"><strong>六行的 Pearson 相关</strong><output aria-live="polite" id="r"></output></div>
+<svg id="plot" viewBox="0 0 482 314" role="img" aria-label="六行温度与圆二色谱信号恢复率的散点图"></svg>
+<figcaption>虚线表示六行的线性趋势。字母对应表中的匿名行号。切换后，两列各自的均值与分布保持不变。</figcaption>
+</figure>
+<section>
+<h2>到底哪几行不同？</h2>
+<table aria-label="按数据库行序排列的温度和原表恢复率"><thead><tr><th>行</th><th>原表行号</th><th>原表 °C</th><th>库中 °C</th><th>恢复率</th></tr></thead>
+<tbody id="data"></tbody></table>
+<p class="note">橙点标出有差异的行。深色数字是当前使用的温度。两张原表里样品的顺序一致，按名称在数据库里找到的顺序为 1、4、5、3、2、6。最大差值为 14°C。</p>
+</section></div>
+<p class="callout" id="why" aria-live="polite"></p>
+<div class="two">
+<section><h2>扩大到已有成对读数的记录</h2>
+<p>原库有 279 条骆驼科圆二色谱温度，其中 88 条有恢复率，相关为 <strong>+0.600</strong>。只补入两条名称与温度均一致的读数，得到 90 条，相关为 <strong>+0.579</strong>。</p>
+<p id="all"></p><p class="note">六条原本均无恢复率，补入后仍有 185 条缺少配对。不能由此确定全部 279 条的方向。</p>
+</section>
+<section><h2>追到 640 条公开评测数据</h2>
+<p>两条直接引用的温度有差异，一条合并温度可能受影响。保留固定预测，前两条按原表替换、第三条维持等权平均，平均绝对误差的变化不会超过 <strong>0.033°C</strong>。</p>
+<p>56 列公开预测的实际变化在 <strong>−0.0164 至 +0.0306°C</strong> 之间，27 列降低，29 列升高。</p><p class="note">这项试算只改变评测标签。未重新训练，不能据此推断模型重新训练后的表现。</p>
+</section></div>
+<footer>来源包括 Dumoulin 等 2002 年表 1、表 5，NbThermo 公开版本和 NanoMelt 数据表。复性率为圆二色谱信号的恢复比例，不能视为结合功能恢复比例。
+<nav><a href="研究结果.md">中文报告</a><a href="证据与复算.md">来源和计算</a><a href="trace.csv">逐行对照</a><a href="README.md">复算说明</a></nav>
+</footer>
+</main>
+<script>
+const $=s=>document.getElementById(s);
+const records=[['A',1,62,62,90],['B',4,68,78,30],['C',5,76,62,77],['D',3,62,68,20],['E',2,78,76,91],['F',6,60,60,80]];
+const avg=arr=>arr.reduce((s,x)=>s+x,0)/arr.length;
+const x=v=>54+(v-58)*18.2,y=v=>264-(v-10)*2.38;
+function show(mode){
+ const original=mode==='paper', col=original?2:3;
+ $('panel').dataset.mode=mode;
+ for(const id of ['paper','join'])$(id).setAttribute('aria-pressed',String(mode===id));
+ const X=records.map(r=>r[col]),Y=records.map(r=>r[4]),a=avg(X),b=avg(Y);
+ const cov=(A,B)=>avg(A.map((z,i)=>(z-avg(A))*(B[i]-avg(B))));
+ const rho=cov(X,Y)/Math.sqrt(cov(X,X)*cov(Y,Y));
+ $('r').textContent=(rho>=0?'+':'−')+Math.abs(rho).toFixed(3);
+ const fit=v=>b+cov(X,Y)/cov(X,X)*(v-a);
+ let out='<text x="16" y="19">光谱恢复率 (%)</text>';
+ for(const t of [20,40,60,80,100]){
+   out+='<path d="M54 '+y(t)+' H455" stroke="#d4dfdc"/><text x="42" y="'+(y(t)+5)+'" text-anchor="end">'+t+'</text>';
+ }
+ for(const t of [60,65,70,75,80])out+='<text x="'+x(t)+'" y="282" text-anchor="middle">'+t+'</text>';
+ out+='<text x="254" y="309" text-anchor="middle">熔解温度 (°C)</text><path d="M54 37 V264 H455" stroke="#648281" fill="none"/>';
+ out+='<path d="M'+x(60)+' '+y(fit(60))+' L'+x(78)+' '+y(fit(78))+'" stroke="var(--accent)" stroke-width="2" stroke-dasharray="6 5"/>';
+ $('data').innerHTML='';
+ records.forEach((row,i)=>{
+   const px=x(X[i]), py=y(Y[i]);
+   const left=row[0]==='F';
+   out+='<circle cx="'+px+'" cy="'+py+'" r="6.8" fill="var(--accent)" stroke="white" stroke-width="1.8"/><text x="'+(px+(left?-22:11))+'" y="'+(py+5)+'" font-weight="700">'+row[0]+'</text>';
+   const tr=document.createElement('tr');
+   tr.dataset.diff=String(row[2]!==row[3]);
+   row.forEach((v,k)=>{const el=document.createElement(k?'td':'th');el.textContent=v+(k===4?'%':'');if(k===col)el.className='selected';tr.appendChild(el)});
+   $('data').appendChild(tr);
+ });
+ $('plot').innerHTML=out;
+ $('why').textContent=original?'按原文读，C 行是 76°C 和 77%，B 行是 68°C 和 30%。切换后，两行在横轴上的左右顺序互换。':'只按名称补值，C 行变成 62°C 和 77%，B 行变成 78°C 和 30%。库中原本没有这六个恢复率，负相关只出现在这次模拟拼接中。';
+ $('all').textContent=original?'按原表补入整组六行，94 条的相关为 +0.582，仍为正。':'若只按名称补回六个百分数，94 条的相关为 +0.551，仍为正。';
+}
+for(const mode of ['paper','join'])$(mode).addEventListener('click',()=>show(mode));
+show('paper');
+</script></body></html>

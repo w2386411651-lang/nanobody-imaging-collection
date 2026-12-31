@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline';script-src 'unsafe-inline';img-src 'self' file: data:">
+<title>同一份样品，为什么会读出两成和八成？</title>
+<style>
+:root{--ink:#182f3e;--dim:#475f69;--teal:#056a5b;--mist:#e2efea;--rule:#c7d5d1;--red:#b2344a;--purple:#8b288f;--focus:#ae5012}
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;color:var(--ink);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;margin:auto;padding:23px 34px 37px}header,.flex,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 16px}
+header{border-bottom:1px solid var(--ink);padding-bottom:12px;color:var(--teal);font-size:14px;letter-spacing:.04em}
+h1{font:700 clamp(29px,4.1vw,44px)/1.35 Georgia,SimSun,serif;margin:25px 0 9px}
+h2{font-size:20px;line-height:1.45;margin:0 0 7px}p{margin:.38em 0}.lead{max-width:980px;font-size:17px}
+.panels,.detail,.controls{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panels{margin:20px 0 0;gap:0;background:white;border:1px solid var(--rule)}
+.panel{padding:17px 20px;min-width:0}.panel+.panel{border-left:1px solid var(--rule)}
+.sm,figcaption,footer{font-size:14px;color:var(--dim)}
+figure{margin:0}svg{display:block;width:100%;margin:6px 0}b.red{color:var(--red)}b.purple{color:var(--purple)}
+.graph{display:grid;gap:10px;margin:18px 0 14px}.axis,.row{display:grid;grid-template-columns:3.6em 1fr 8.2em;gap:12px;align-items:center;font-size:14px}
+.axis{font-size:13px;color:var(--dim);grid-template-columns:3.88em 1fr 8.83em}
+.ticks{display:flex;justify-content:space-between}
+.track{height:24px;position:relative;background:linear-gradient(to right,#e7eceb 1px,transparent 1px) 0 0/25% 100%;border-right:1px solid #e7eceb}
+.bar,.mid{position:absolute}.bar{height:10px;top:7px;background:#bad7cd;border-radius:2px}
+.mid{width:12px;height:12px;border-radius:100%;background:var(--teal);border:2px solid white;top:6px;transform:translateX(-50%);box-shadow:0 0 0 1px var(--teal)}
+.row strong{color:var(--teal)}.row.em .bar{background:#bb8abc}.row.em .mid{background:var(--purple);box-shadow:0 0 0 1px var(--purple)}
+.row.em strong{color:var(--purple)}.range{text-align:right;line-height:1.35}.range small{white-space:nowrap;font-size:13px;color:var(--dim);display:block}
+.controls{padding:17px 20px;border:1px solid var(--rule);border-top:0;align-items:center;background:#eef4f1}
+input{width:100%;accent-color:var(--teal);margin:14px 0 2px}button,select{background:#fff;border:1px solid #92aaa3;color:#105746;font:inherit;font-size:14px;border-radius:5px;padding:4px 10px;cursor:pointer}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #df9430;outline-offset:3px}
+.num{font:700 clamp(36px,5vw,53px)/1.1 Georgia,serif;letter-spacing:-1px;color:var(--teal);display:inline-block;margin:5px 4px 5px 0}
+#note{font-size:15px;min-height:3.4em}label{font-size:15px;font-weight:600}#read{font-weight:700;color:var(--teal)}
+.detail{margin:22px 0 16px}.detail section{border-top:2px solid var(--ink);padding-top:15px}
+footer{border-top:1px solid var(--ink);padding-top:10px}nav{justify-content:flex-start;margin:9px 0 5px}
+a{color:var(--teal);text-underline-offset:4px}
+@media(max-width:860px){main{padding:17px}.panels,.detail,.controls{grid-template-columns:1fr}.panel+.panel{border-left:0;border-top:1px solid var(--rule)}.controls{gap:16px}header{font-size:12px}.lead{font-size:16px}.detail{gap:14px}.panel,.controls{padding:15px}.axis,.row{column-gap:6px}}
+@media(max-width:475px){.axis,.row{grid-template-columns:41px 1fr 94px;font-size:13px;column-gap:5px}.ticks span:nth-child(even){display:none}.track{background-size:50% 100%}.range small{font-size:11px}.axis{font-size:11px}.row{line-height:1.3}.panel,.controls{padding:11px}select{font-size:13px;padding:4px}h2{font-size:18px}}
+</style></head>
+<body><main>
+<header><strong>纳米抗体　/　体外数据复核</strong><span>本地审阅　·　2026.12.27</span></header>
+<h1>同一份样品，为什么会读出两成和八成？</h1>
+<p class="lead">在同一组热处理与参照曲线上，把同位置的<b class="purple">紫线</b>读数除以<b class="red">红线</b>读数。按图中点估算，第 3 个位置约为 <strong>20.6%</strong>，第 6 个位置约为 <strong>80.3%</strong>。变化的是信号比。单靠这张图，不能把任何一个比值当成仍有活性的分子占比。</p>
+<div class="panels">
+<section class="panel"><h2>01　原图中的两个位置</h2>
+<figure>
+<svg viewBox="609 -19 570 438" role="img" aria-label="原图2B，多点结合信号，标记第3和第6位置">
+<image href="figure2.png" width="1181" height="855" x="0" y="0"/>
+<g stroke="#006b5c" stroke-width="1.6" stroke-dasharray="5 5" opacity=".76"><path d="M893 102 V287"/><path d="M1087 102 V287"/></g>
+<g fill="#006b5c"><rect x="855" y="77" width="76" height="25" rx="5"/><rect x="1049" y="77" width="76" height="25" rx="5"/></g>
+<g fill="#fff" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle"><text x="893" y="96">第 3 点</text><text x="1087" y="96">第 6 点</text></g>
+</svg>
+<figcaption>Ikeuchi 等（2021）图 2B 局部，加虚线和编号。测量点从左向右数，包含左右边界。纵轴是结合检测的吸光度，原图误差线为标准差。</figcaption>
+</figure></section>
+<section class="panel">
+<h2>02　五个完整内点的信号比</h2>
+<p class="sm">圆点是按图估算的中心，色带为读数范围。边界处标志不完整，暂不纳入。</p>
+<div class="graph">
+<div class="axis"><span>位置</span><div class="ticks"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></div><span style="text-align:right">中心与范围</span></div>
+<div id="rows" style="display:contents"></div>
+</div>
+<p class="sm">所有区间均保留完整标志和可见误差线，另放宽零轴与读图边界。图带显示至 100%，超过部分以右侧文字为准。</p>
+</section>
+</div>
+<div class="controls">
+<section>
+<div class="flex"><label for="pad">额外读图偏差</label><output id="read" for="pad"></output></div>
+<input type="range" min="0" max="16" step="0.25" value="2" id="pad">
+<div class="flex"><label for="mult">图示范围放大</label><select id="mult"><option value="1">1 倍</option><option value="2">2 倍</option><option value="3">3 倍</option><option value="4">4 倍</option></select><button id="reset">还原</button></div>
+<p class="sm">每个点以中心向两侧放大原图范围，再另加半个像素和滑块偏差。零轴上下各留 1 像素。试算区间不具有统计置信水平。</p>
+</section>
+<section aria-live="polite"><strong>最分开的两个区间至少相差</strong><div><output id="gap" class="num"></output>个百分点</div><div id="note"></div></section>
+</div>
+<div class="detail">
+<section><h2>扣掉背景能解释差异吗？</h2><p>在默认范围内，共同扣掉一个非负背景，并要求扣除后的信号非负，第 3 和第 6 点仍至少相差 <strong>35.77 个百分点</strong>。即使允许两条曲线有不同的固定背景，五个内点也无法共用同一条直线关系。</p><p class="sm">这一更宽松的直线检验对弱信号敏感。去掉第 2 点后，剩下四点可以与某条直线相容。信号比随位置变化的结论仍保留。</p></section>
+<section><h2>能否据此说真实活性随位置变化？</h2><p>不能。原文展示了多点响应。把两个吸光度相除是本次检验的简化读法。即使两份材料的有效量之比固定，检测信号的非线性也可能让信号比随位置改变。</p><p class="sm">另一份样品的可读内点未排除共同信号比。换用横轴平移解释时，横向读图偏差只需 1 像素就可能改变结论。</p></section>
+</div>
+<footer>图源为 E. Ikeuchi 等，Scientific Reports 11, 20624 (2021)，<a href="https://doi.org/10.1038/s41598-021-98977-8">原文</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="图源.md">完整署名与改动</a>。其余为公开测量的再分析。
+<nav><a href="研究结果.md">中文报告</a><a href="证据与计算.md">证明与限制</a><a href="figure2.png">完整原图</a><a href="pixels.csv">像素表</a><a href="README.md">复算说明</a></nav>
+</footer></main>
+<script>
+const $=id=>document.getElementById(id);
+const measurements=[[2,231,241,268,272],[3,181,199,255,260],[4,159,166,218,225],[5,153,158,189,197],[6,150,167,176,187]];
+const cap=v=>Math.min(100,Math.max(0,v));
+function render(){
+ const d=Number($('pad').value)+.5,k=Number($('mult').value);
+ $('read').textContent='±'+(d-.5).toFixed(2)+' 像素';
+ let last=-Infinity,first=Infinity,p,q;
+ $('rows').replaceChildren();
+ for(const [i,a,b,c,e] of measurements){
+ const x=(a+b)/2,y=(c+e)/2,sx=(b-a)*k/2+d,sy=(e-c)*k/2+d;
+ const ratios=[];
+ for(const base of [274,276]){
+  ratios.push(Math.max(0,base-y-sy)/(base-x+sx)*100);
+  ratios.push((base-y+sy)/(base-x-sx)*100);
+ }
+ const lo=Math.min(...ratios),hi=Math.max(...ratios),mid=(275-y)/(275-x)*100;
+ if(lo>last){last=lo;p=i}if(hi<first){first=hi;q=i}
+ const row=document.createElement('div');row.className='row'+([3,6].includes(i)?' em':'');
+ row.innerHTML='<span>第 '+i+' 点</span><div class="track"><span class="bar" style="left:'+cap(lo)+'%;width:'+(cap(hi)-cap(lo))+'%"></span><span class="mid" style="left:'+cap(mid)+'%"></span></div><div class="range"><strong>'+mid.toFixed(1)+'%</strong><small>'+lo.toFixed(1)+'–'+hi.toFixed(1)+'%</small></div>';
+ $('rows').appendChild(row);
+ }
+ $('gap').textContent=Math.max(0,last-first).toFixed(2);
+ $('note').textContent=last>first?'第 '+p+' 点最低为 '+last.toFixed(2)+'%，第 '+q+' 点最高为 '+first.toFixed(2)+'%。在这些范围内，一个比例无法覆盖所有内点。':'放宽后的区间已经相交，单凭这些区间无法排除共同的信号比。';
+}
+$('pad').oninput=render;$('mult').onchange=render;$('reset').onclick=()=>{$('pad').value=2;$('mult').value=1;render()};render();
+</script></body></html>

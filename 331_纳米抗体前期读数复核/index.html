@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>纳米抗体 · 结合比例的分母</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f1;font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif;color:#173a3c;font-variant-numeric:tabular-nums}main{max-width:1050px;padding:26px 32px;margin:auto}header,nav,.row,.labels,.switch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.row,.labels{justify-content:space-between}header{font-size:14px;color:#075953;letter-spacing:.06em;border-bottom:1px solid #497469;padding-bottom:12px}
+h1{font:700 clamp(28px,4.2vw,43px)/1.32 Georgia,SimSun,serif;letter-spacing:-.02em;margin:23px 0 9px}h2{font-size:21px;line-height:1.4;margin:16px 0 8px}p{margin:8px 0 13px}b{font-weight:650}nav{gap:0;border-bottom:1px solid #92aaa3;margin:21px 0 17px}button{font:inherit;color:inherit;font-weight:550;border:1px solid #9cb3aa;border-radius:4px;background:white;padding:6px 12px;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ba5a25;outline-offset:3px}button[aria-pressed=true]{background:#135850;color:white;border-color:#135850}nav button{border:0;border-radius:0;padding:10px 20px;background:none}
+.hero{display:grid;grid-template-columns:1.18fr 1fr;gap:26px;align-items:start}.box{background:#fff;padding:18px 20px 20px;border:1px solid #cedbd4}.box h2,aside h2{margin-top:0}.note,small,footer{color:#415f5a;font-size:14px}.title{font-size:14px;color:#47645f;margin:0 0 7px}.bar{display:flex;background:#e6e8e1;height:35px;overflow:hidden;margin:7px 0 6px}.bar i,.m{display:block;background:#167266}.bar i:nth-child(2),.r{background:#c36134}.bar i:nth-child(3){background:#b9c4c2}.bar.invert i:first-child{background:#c36134}
+.labels{font-size:14px;gap:5px}.labels b{color:#aa421a}.charthead{margin-bottom:6px}.values{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 0 8px}.values div{border-top:1px solid #9bb6ad;padding-top:7px}
+.values strong{display:block;color:#0b5f55;font:500 clamp(29px,4.1vw,39px)/1.33 Georgia,serif}.values div:last-child strong{color:#a13d18}
+.hint{padding:12px 15px;background:#e6efea;border-left:3px solid #126459;margin:14px 0}.caution{border-color:#bd5b2f;background:#f3ece2}
+.rule{border-top:1px solid #c0cfc7;margin:19px 0}table{width:100%;border-collapse:collapse;text-align:right;font-size:15px}td,th{border-bottom:1px solid #cdd9d4;padding:8px 3px}td:first-child,th:first-child{text-align:left}.switch{gap:7px;font-size:14px;margin:15px 0}
+input[type=range]{accent-color:#106354;width:100%;margin:16px 0 9px;cursor:pointer}output{font-weight:bold;color:#944321}
+footer{border-top:1px solid #b4c6bc;padding-top:14px;margin-top:20px}a{color:#075f57;text-decoration-thickness:1px;text-underline-offset:3px}#read{font-size:15px}.slab{font-size:14px;display:grid;grid-template-columns:98px 1fr 63px;gap:10px;align-items:center;margin:16px 0}.slab span:last-child{text-align:right}.gauge{background:#ecede9;height:22px;position:relative}.gauge i{height:100%;min-width:1px;display:block}
+[hidden]{display:none!important}@media(max-width:760px){main{padding:14px;max-width:635px}.hero{grid-template-columns:1fr;gap:16px}header{gap:0;font-size:12px}.box{padding:14px}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav button{font-size:14px;padding:10px 3px}.labels,td,th{font-size:13px}.switch button{padding:6px 9px}h2{font-size:19px}.slab{gap:5px;grid-template-columns:87px 1fr 57px;font-size:13px}}
+.values div{display:flex;flex-direction:column;justify-content:space-between}
+</style></head>
+<body><main><header><b>纳米抗体　/　体外测量</b><span>证据复核　·　2026.12.27</span></header>
+<h1>分母变小，未结合比例怎么也变小了？</h1>
+<p>同一张色谱图，先统计全部峰，再只看结合峰与未结合峰。只要两峰的面积不变，未结合峰占的份额就不可能减少。这条规则对同样本、同权重的平均值也成立。</p>
+<nav id="tabs" aria-label="问题切换"><button aria-pressed="true">原文读数</button><button aria-pressed="false">换权重试算</button><button aria-pressed="false">可溶与活性</button></nav>
+<section id="panel0">
+<div class="hero"><div class="box"><h2>论文中两套百分数</h2><div class="title">全部峰面积为 100%</div>
+<div class="bar" aria-hidden="true"><i style="width:87.33%"></i><i style="width:3.72%"></i><i style="width:8.95%"></i></div>
+<div class="labels"><span>结合 87.33%</span><b>未结合 3.72%</b><span>其他 8.95%</span></div>
+<div class="rule"></div><div class="title">只保留结合与未结合两峰，合计 100%</div>
+<div class="bar" aria-hidden="true"><i style="width:97.55%"></i><i style="width:2.45%"></i></div>
+<div class="labels"><span>结合 97.55%</span><b>未结合 2.45%</b></div>
+<div class="rule"></div><div class="title">放大未结合峰的份额　量程 0 至 5%</div>
+<div class="slab"><span>占全部峰</span><div class="gauge"><i class="r" style="width:74.4%"></i></div><span>3.72%</span></div>
+<div class="slab"><span>占两峰</span><div class="gauge"><i class="r" style="width:49%"></i></div><span>2.45%</span></div>
+<div class="slab"><span>用均值相除</span><div class="gauge"><i class="m" style="width:81.7133%"></i></div><span>4.09%</span></div>
+<small>最后一行用 3.72 除以 87.33 与 3.72 之和，展示另一种汇总方式，不能当作原始结果的更正值。</small></div>
+<aside><h2>两峰中的结合比例最高能有多大？</h2>
+<div class="values"><div><small id="caplabel">同权重上限</small><strong id="cap"></strong></div><div><small>原文报告</small><strong>97.55%</strong></div></div>
+<div id="caps" class="switch"><button>只用均值</button><button>再用标准差</button><button>计入舍入</button></div>
+<p id="why" aria-live="polite"></p>
+<p class="hint caution">关键缺口是每条记录的积分和权重。如果汇总范围、权重或扣除背景的方式发生改变，两个百分数就可能同时成立。</p>
+<p class="note">上限只约束这篇论文的两套汇总。不能用它代表起始材料中具有活性的单体比例。</p>
+<button id="go">查看能重现原文的反例 →</button>
+</aside></div></section>
+<section id="panel1" hidden>
+<div class="hero"><div class="box"><h2>两条虚构记录，分两次汇总</h2>
+<p class="note">表中前两列的分母为全部峰。末列只算这两个峰。</p>
+<table><thead><tr><th>示例</th><th>结合 %</th><th>未结合 %</th><th>两峰中未结合 %</th></tr></thead><tbody id="samples"></tbody></table>
+<p class="hint">两条记录各自的未结合比例都变大了。现在固定第一次汇总时甲的权重为 22.04%，只改变第二次汇总的权重。</p>
+<label for="weight" class="row">第二次汇总时甲的权重 <output id="wp"></output></label>
+<input type="range" min="0" max="10000" value="2204" id="weight" aria-label="第二次汇总时甲的权重">
+<div class="labels"><span>全用乙</span><span>全用甲</span></div>
+<div class="switch"><button id="same">两次权重相同</button><button id="change">重现论文汇总</button></div></div>
+<aside><h2>只观察未结合比例</h2>
+<div class="values"><div><small>全部峰中</small><strong>3.72%</strong></div><div><small>两峰中</small><strong id="reduced"></strong></div></div>
+<div class="slab"><span>占全部峰</span><div class="gauge"><i class="m" style="width:74.4%"></i></div><span>3.72%</span></div>
+<div class="slab"><span>占两峰</span><div class="gauge"><i id="fill" class="r"></i></div><span id="short"></span></div>
+<p id="msg" class="hint" aria-live="polite"></p>
+<table id="read"><thead><tr><th>示例汇总</th><th>结合 %</th><th>未结合 %</th></tr></thead><tbody>
+<tr><td>全部峰</td><td>87.33 ± 4.14</td><td>3.72 ± 1.06</td></tr>
+<tr><td>两峰</td><td id="b2"></td><td id="u2"></td></tr></tbody></table>
+<p class="note">这里的 ± 为加权总体标准差。这个构造只证明换权重足以产生这些数字，无法说明原作者实际采用的计算方式。</p></aside></div></section>
+<section id="panel2" hidden><div class="hero"><div class="box">
+<h2>换一篇论文，换一个分母</h2><p>2019 年的研究列出三份纳米抗体材料。选择一行，查看可溶部分的活性浓度比，换算到本次复溶的起始基准后还剩多少。</p>
+<div class="switch" id="lots"><button>表 5 第 1 行</button><button>第 2 行</button><button>第 3 行</button></div>
+<div class="values"><div><small>可溶部分中的活性浓度比</small><strong id="sol"></strong></div><div><small>相对起始量的活性当量</small><strong id="all"></strong></div></div>
+<div class="bar" id="parts"><i></i><i></i><i></i></div>
+<div class="labels"><span id="sa"></span><b id="su"></b><span id="sn"></span></div>
+<p class="hint" id="math"></p>
+<small>图中将可溶总量与活性浓度按同一基准换算。橙色只代表两种读数的差额，不能据此确认具体分子已经失活。</small></div>
+<aside><h2>能把它解释成活性单体比例吗？</h2>
+<p>目前不能。可溶部分可能包含多种形态，结合活性浓度也来自仪器模型。只有知道分子形态和结合状态如何逐一对应，才能确定两者的交集。</p>
+<p class="hint caution">另一篇研究的对照行报告了 155% 的活性比。浓度读数允许这种现象，分子概率不可能超过 100%。</p>
+<p>三个来源分别检验了面积分母、复溶分母和活性浓度的解释。没有把不同研究的样品合并。</p>
+</aside></div></section>
+<footer>来源　<a href="https://doi.org/10.1186/s41181-026-00469-5">McAdoo 等正文</a>　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6739820/#pro3712-tbl-0005">Hartmann 等表 5</a>　<a href="https://ojs.wiserpub.com/index.php/NAT/article/download/3482/1594#page=13">Ramos 等表 2</a><br>
+<a href="研究结果.md">中文报告</a>　<a href="数学核查.md">证明与反例</a>　<a href="ratios.csv">浓度复算表</a>　<a href="README.md">文件说明</a></footer>
+</main><script id="local" type="application/json">{"raw":{"peak":{"separate_main":["92.04","4.14"],"total_bound":["87.33","4.14"],"total_free":["3.72","1.06"],"two_bound":["97.55","0.83"],"two_free":["2.45","0.83"]},"controls":{"Tab1":[["97.5","2.5"],["96.9","6.2"],["95.7","4.3"],["98.5","1.5"],["98.8","1.2"]],"Tab2":[["97.5","2.5"],["0","100"],["0","100"],["0","100"],["0","100"]]},"Tab1_average":["97.4","2.6"],"H":[["100","1.20E-04","1.02E-04","85","32","0.85","a"],["100","1.90E-05","1.88E-05","99","62","0.96","c"],["18","7.70E-06","7.39E-06","96","100","0.99","b"]],"R":[["5.0E-04","7.8E-04","155"],["1.3E-04","1.0E-04","80"],["1.9E-04","1.9E-04","100"],["1.4E-05","5.9E-06","41"]]},"areas":{"mean_range":[87.33,96.28],"mean_rounded":[87.325,96.285],"gap":1.27,"gap_after_rounding":1.26,"other":8.95,"by_ratio":95.91433278418451,"ratio_range":[95.90884129599121,95.91982427237781],"max_bound_sd":95.97975701445014,"sd_example":[[0.07509691217751638,72.80094339622642,0.0],[0.9249030878224836,88.50967741935484,4.0220430107526886]],"rounded_max_bound_sd":95.9856750768035,"rounded_sd_example":[[0.07594180289177761,72.87615023474179,0.0],[0.9240581971082223,88.52327052489906,4.020309555854643]],"covariance_need":148.9275,"covariance_cap":4.316,"relaxed_sd_bound":[95.86693025809994,95.96173531026908],"relaxed_sd_round":[95.86106150466776,95.96760406370126],"weight_cv_min":1.1981132075471699,"weight_cv_round":1.1830985915492958,"swap":{"b":[79.54,89.53],"u":[1.727,4.284],"unbound":[2.1250938265224506,4.566482614535144],"first_weights":[0.2204,0.8667],"summaries":[[87.328204,4.141018765277936],[3.7204372,1.0599184166982665],[97.54946904803546,0.829824816838706],[2.450530951964543,0.829824816838706]]},"fixed_b_required_u":2.1933213736545363,"totals":{"Tab1":[100.0,103.1,100.0,100.0,100.0],"Tab2":[100.0,100.0,100.0,100.0,100.0]},"ctrlavg":[97.48,3.14],"avg_display":[97.4,2.6]},"activity":{"rows":[{"value":0.85,"display":0.85,"rounded_conc":[0.8423236514522822,0.8577405857740585],"joint":[0.845,0.855],"error_to_unit":[0,0],"soluble":1.0,"parts":[0.0,0.15,0.85],"relative_range":[0.840775,0.855],"panel":"a","nominal":1.0,"nominal_range":[0.9883040935672515,1.0118343195266273],"state":{"x":0.32,"central":[0.53,0.68],"rounded":[0.52,0.685],"stress":{"0":[0.52,0.52],"5":[0.47775,0.43952380952380954],"15":[0.39325,0.2995652173913044],"30":[0.2665,0.13]},"ratio_needed":2.6,"axis_shift":0.26,"relative_response_cap":0.08831908831908832}},{"value":0.9894736842105263,"display":0.99,"rounded_conc":[0.984251968503937,0.9947229551451188],"joint":[0.985,0.9947229551451188],"error_to_unit":[0,0],"soluble":1.0,"parts":[0.0,0.010526315789473684,0.9894736842105263],"relative_range":[0.980075,0.9947229551451188],"panel":"c","nominal":0.9702127659574468,"nominal_range":[0.9600663129973475,0.9796954314720813],"state":{"x":0.62,"central":[0.36947368421052634,0.38],"rounded":[0.36,0.385],"stress":{"0":[0.36,0.36],"5":[0.31075,0.2661904761904762],"15":[0.21225,0.10304347826086957],"30":[0.0645,0]},"ratio_needed":1.576,"axis_shift":0.18,"relative_response_cap":0.025380710659898477}},{"value":0.9597402597402598,"display":0.96,"rounded_conc":[0.9584685269305646,0.9610136452241715],"joint":[0.9584685269305646,0.9610136452241715],"error_to_unit":[0,0],"soluble":0.18,"parts":[0.82,0.007246753246753247,0.17275324675324674],"relative_range":[0.1677319922128488,0.17778752436647174],"panel":"b","nominal":1.0315290933694181,"nominal_range":[1.0249594320486815,1.0381144211238997],"state":{"x":1.0,"central":[0,0.0],"rounded":[0,0.005],"stress":{"0":[0,0],"5":[0,0],"15":[0,0],"30":[0,0]},"ratio_needed":0.9584685269305646,"axis_shift":0}}],"combined":{"low":0.985,"high":0.855,"ratio":1.152046783625731,"one":0.07065217391304347,"both":0.03537028189929694},"conc_only":{"low":0.984251968503937,"high":0.8577405857740585,"ratio":1.147493758402151,"one":0.06868181005186907,"both":0.03438149897954561},"leave_out":[{"low":0.985,"high":0.9610136452241715,"ratio":1.0249594320486815,"one":0.012325892387596977,"both":0.006163180292023502},{"low":0.9584685269305646,"high":0.855,"ratio":1.1210158209714205,"one":0.057055595613612904,"both":0.02855105260077044},{"low":0.985,"high":0.855,"ratio":1.152046783625731,"one":0.07065217391304347,"both":0.03537028189929694}],"nominal_common":{"low":1.0249594320486815,"high":0.9796954314720813,"ratio":1.046202114578188,"one":0.022579448163512518,"both":0.011291163412870373},"needed_nominal_offset":0.02495943204868154,"form_test":{"t":0.4411764705882353,"gap":0.09105886373688231,"minimum":0.047020854021847074,"alpha":1.0,"beta":0.8485600794438928,"fit":[0.8970208540218471,0.9424528301886792,1.0]},"comparisons":[{"value":1.56,"display":1.55,"rounded_conc":[1.5346534653465347,1.5858585858585859],"joint":[1.545,1.555],"error_to_unit":[0.35275080906148865,0.21414538310412573]},{"value":0.7692307692307693,"display":0.8,"rounded_conc":[0.7037037037037037,0.84],"joint":[0.795,0.805],"error_to_unit":[0,0]},{"value":1.0,"display":1.0,"rounded_conc":[0.9487179487179487,1.054054054054054],"joint":[0.995,1.005],"error_to_unit":[0,0]},{"value":0.42142857142857143,"display":0.41,"rounded_conc":[0.40344827586206894,0.44074074074074077],"joint":[0.405,0.415],"error_to_unit":[0,0]}]}}</script><script>
+const $=id=>document.getElementById(id), set=(k,v)=>$(k).textContent=v
+const q=JSON.parse($('local').textContent),a=q.areas,s=a.swap,f=x=>x.toFixed(2)+'%', pct=x=>f(100*x)
+function group(name,fn,start){
+ const list=[...$(name).children]
+ function choose(i){list.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));fn(i)}
+ list.forEach((b,i)=>b.onclick=()=>choose(i));choose(start);return choose
+}
+const pick=group('tabs',i=>{for(let j=0;j<3;j++)$('panel'+j).hidden=j!==i},0)
+group('caps',i=>{
+ set('caplabel',['同权重上限','加标准差的上限','只用均值并计入舍入'][i])
+ set('cap',[f(a.mean_range[1]),f(a.max_bound_sd),a.mean_rounded[1].toFixed(3)+'%'][i])
+ set('why',['未结合比例至少为 3.72%，因此结合比例最多是 100% 减 3.72%。这里不需要知道重复次数或误差分布。','假设原文的 ± 是标准差。只用全部峰中两项均值与标准差就可收紧这个界限。该值按中心读数推算，保留两位小数。','原文保留两位小数。把两边都往最有利于相容的方向移动 0.005 个百分点，仍至少差 1.26 个百分点。'][i])
+},0)
+$('samples').innerHTML=s.b.map((b,i)=>'<tr><td>'+['甲','乙'][i]+'</td><td>'+b.toFixed(2)+'</td><td>'+s.u[i].toFixed(3)+'</td><td>'+s.unbound[i].toFixed(3)+'</td></tr>').join('')
+function weight(x){
+ $('weight').value=x
+ let w=x/10000,y=w*s.unbound[0]+(1-w)*s.unbound[1],sd=Math.sqrt(w*(1-w))*Math.abs(s.unbound[0]-s.unbound[1])
+ set('wp',pct(w));$('weight').setAttribute('aria-valuetext',pct(w))
+ set('reduced',f(y));set('short',f(y));$('fill').style.width=(20*y)+'%'
+ set('b2',(100-y).toFixed(2)+' ± '+sd.toFixed(2));set('u2',y.toFixed(2)+' ± '+sd.toFixed(2))
+ set('msg',x===8667?'现在四项均值和四项标准差都能按原文精度重现。':x===2204?'同权重时，未结合比例随分母缩小而上升。':y<s.summaries[1][0]?'第二次汇总更偏向甲，平均值已降到原先的比例之下。':'在这组权重下，第二次的平均值仍不低于第一次。')
+ for(let [k,id] of [[2204,'same'],[8667,'change']])$(id).setAttribute('aria-pressed',k===x)
+}
+$('weight').oninput=e=>weight(+e.target.value);$('same').onclick=()=>weight(2204);$('change').onclick=()=>weight(8667)
+$('go').onclick=()=>{pick(1);weight(8667);$('weight').focus()};weight(2204)
+group('lots',i=>{
+ const z=q.activity.rows[i],[n,u,v]=z.parts
+ set('sol',pct(z.value));set('all',pct(v));set('sa','活性当量 '+pct(v));set('su','差额 '+pct(u));set('sn','不溶 '+pct(n))
+ set('math','可溶比例 '+pct(z.soluble)+' × 活性浓度比 '+pct(z.value)+' ≈ '+pct(v))
+ ;[...$('parts').children].forEach((el,j)=>el.style.width=100*[v,u,n][j]+'%')
+},2)
+</script></body></html>

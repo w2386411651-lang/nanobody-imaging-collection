@@ -1,0 +1,152 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>Tm 与热后结合半值温度｜纳米抗体前期研究 65</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+</style><style>
+.stage{display:flex;gap:26px;background:#123849;color:#eaf6f3;align-items:center;padding:17px 21px;border-radius:5px;margin:18px 0}.stage p{font-size:15.6px;line-height:1.78;margin:0}.stage b{display:block;color:#a9f1d9;font:600 37px/1.32 Arial;white-space:nowrap}.stage span{display:block;font-size:13px;color:#d0e4e5;white-space:nowrap}.stage strong{color:#a9f1d9}
+.zone{background:#f0f6f5;border-radius:4px;padding:15px 18px;margin:15px 0}.zone svg{max-height:214px}.zone p{margin:6px 0 0}
+button{font:inherit;font-size:14px;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 7px;font-size:14px}input[type=range]{width:100%;margin:9px 0;display:block}.zone label{display:block}
+.lbl{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}.lbl b{font-weight:600}.statline{display:flex;gap:9px;margin-top:12px}.statline div{flex:1;background:white;padding:9px 12px;font-size:13px}.statline b{display:block;font:600 23px/1.4 Arial;color:#006658}
+.neg,.statline .neg{color:#a34724}.muted{color:#627982}h1{font-size:30px}.refs{font-size:13.5px;line-height:1.8;margin:10px 0}.refs a{margin-right:10px}.small b{color:#123849}
+svg text{font:15px Arial,'Microsoft YaHei',sans-serif;fill:#415c69}#places text{font-size:16px}#places{max-height:255px}
+.twocol{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;margin:12px 0}.twocol td,.twocol th{text-align:center}.twocol table{margin:0}.twocol p{font-size:14.8px}#tietable th,#tietable td{padding-inline:6px}.hi{background:#d7eee8}.warm{background:#f6e3d4}
+@media(max-width:630px){.stage{display:block;padding:13px}.stage p{margin:8px 0 0;font-size:14px}.stage b{font-size:29px}.small,.lbl,.statline div{font-size:12px}button{padding:5px 8px;font-size:13px}.zone{padding:11px 8px}.statline{gap:5px}.statline div{padding:6px}.statline b{font-size:16px}.lbl{flex-wrap:wrap;gap:6px}.twocol{display:block}.twocol table{margin-top:11px}svg text,#places text{font-size:19px}h1{font-size:24px}.refs{font-size:12.3px}td,th{font-size:11.6px;overflow-wrap:anywhere}.tabs{gap:5px}.note{padding:10px 13px}}
+@media print{.tabs,.web{display:none!important}body{font-size:15.8px;line-height:1.78}h1{font-size:28px}.stage{margin:16px 0}.zone{margin:15px 0}.small{font-size:13.8px}.zone svg{max-height:198px}#places{max-height:248px}td,th{padding:8px 9px}.note{margin:16px 0;padding:13px 15px}h2{margin:19px 0 8px}.stage p{font-size:15.4px}article{padding:37px 49px}.stage b{font-size:35px}}
+@media print{article:first-child .zone{margin:12px 0;padding-block:11px}article:first-child .note{margin:12px 0;padding-block:10px}article:first-child #curve{max-height:161px}article:first-child table td{padding-block:7px}article:first-child .stage{margin:13px 0}article:nth-child(4) td{padding-block:7px}article:nth-child(4) .note{margin-bottom:12px}}svg{display:block;width:100%;height:auto}
+.panelhead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:14px}.badge{border:1px solid #34776b;border-radius:3px;padding:1px 8px;font-size:12px;color:#165c55}.stage div{flex:none}.zone p{font-size:14px}.slim td,.slim th{padding:7px}.statline b{font-size:21px}.key{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px} .key i{display:inline-block;height:3px;width:20px;background:#006f63}.key i.rus{background:#ab4b23}
+@media print{.zone p{font-size:14px}.zone #axis{max-height:207px}.stage{padding:15px 19px}article h1{font-size:27px}article .note{padding-block:11px}article:nth-child(3) .zone svg{max-height:165px}article:nth-child(2) .zone svg{max-height:175px}.slim td{padding-block:6px}}
+@media(max-width:630px){.panelhead{font-size:12px}.badge{font-size:10px;padding:2px 3px}.slim td,.slim th,th,td{padding:6px 3px;font-size:11.5px}.zone p,.statline div{font-size:12px}.statline b{font-size:15px}.key{font-size:11px}.key i{width:11px}.stage b{font-size:27px}.zone svg{max-height:230px}article header{font-size:11px}}
+</style></head><body><article><header><b>纳米抗体前期研究　/　65</b><span>结构与热后结合　·　2026.12.31</span></header>
+
+<h1>纳米抗体的 Tm 能换算成热后结合半值温度吗？</h1>
+<p class="lead">升温时，结构在哪个温度附近发生转变？经过加热，结合信号在哪一档首次降到参照的一半或更低？前者记作 Tm，后者用相邻两次测量夹出的区间表示。</p>
+<div class="stage"><div><b>20°C</b><span>主组的最小最大误差</span></div><p>三篇体外研究共 8 条曲线。即使让换算曲线任意弯曲，只要求 Tm 越高，预测值就不能越低，仍有<strong>至少一条</strong>与对应区间相差 20°C 或更多。</p></div>
+<div class="zone"><div class="panelhead"><b>决定下限的两对记录</b><span class="badge">横轴为温度 °C</span></div>
+<div class="key"><i style="height:9px;width:9px;border-radius:50%;background:#193c52"></i> 报告的 Tm <i></i> 主组的半值区间 <i class="rus"></i> 加入 Y 后的另一对</div>
+<svg id="axis" viewBox="0 0 640 212" role="img" aria-label="第一对记录的 Tm 为 46 和 50.74 度，半值区间分别为 90 至 95 与 37 至 50 度。第二对在 100 度仍未过半和在 80 至 85 度之间过半。"></svg>
+<p class="small">每对上行的 Tm 更低，热后信号却更晚才降到一半。箭头表示测到最高温仍高于一半。J2 的 95°C 点不可辨，85°C 已低于一半。</p></div>
+<h2>为什么至少差 20°C？</h2>
+<p>J4 的 Tm 为 46°C，半值区间从 90°C 开始。C2 的 Tm 为 50.74°C，半值区间最远到 50°C。两条记录的顺序反过来了。把两条都预测为 70°C，才能把 40°C 的间隔平分。其余六条也能满足这个误差要求。</p>
+<div class="note"><b>这个数字对读图精度敏感。</b> C2 在 50°C 时已很接近一半。给每处信号额外放宽 1 个百分点，下限降至 15°C。按图中误差线等信息放宽，降至 10°C。去掉 J 整篇，主组下限为零。</div>
+<p class="small">各论文的标定方式与热处理条件不同。这里检验已发表读数能否共用一个换算关系，无法区分实验条件与材料本身分别造成多少差异。</p>
+<footer><span>本地审阅　/　两种温度</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　65</b><span>结构与热后结合　·　2026.12.31</span></header>
+
+<h1>每篇论文各自校正，能挽回多少误差？</h1>
+<p class="lead">在共同的非降曲线之外，允许每篇论文把所有预测值一起上移或下移。把最大与最小校正量之差记作 D，仍需容纳的最坏误差记作 E。两者均以 °C 计。</p>
+<div class="stage"><div><b>35°C</b><span>加上 Y 后所需的校正跨度</span></div><p>若要让所有记录的误差都不超过 5°C，主组三篇至少需要 30°C 的校正跨度。加入 Yang 等人的一条单侧记录后，这个下限升到 <strong>35°C</strong>。</p></div>
+<div class="zone"><div class="panelhead"><b>允许的校正跨度与剩余误差</b><span class="badge">纵轴为 E</span></div>
+<div class="key"><i></i> 主组 J、C、H <i class="rus"></i> 主组加 Y（重合段显示橙色）</div>
+<svg id="front" viewBox="0 0 640 176" role="img" aria-label="共同曲线的误差从20度降至2.5度，主组三篇和加入Y后所需的校正跨度分别为35和45度。"></svg>
+<label for="span" class="web">调整各论文之间允许的最大校正差</label><input class="web" id="span" type="range" min="0" max="60" value="35">
+<div class="statline" aria-live="polite"><div>校正跨度 D<b id="dv"></b></div><div>主组误差 E<b id="ev"></b></div><div>加 Y 后 E<b class="neg" id="ey"></b></div></div></div>
+<h2>两对记录通过同一篇论文连在一起</h2>
+<table class="slim"><thead><tr><th>按 Tm 由低到高</th><th>半值区间的最小反向间隔</th><th>当 E 为 5°C 时</th></tr></thead><tbody>
+<tr><td>J4 → C2</td><td>90 − 50 = 40°C</td><td>J 比 C 至少多调 30°C</td></tr>
+<tr><td>Y1 → J2</td><td>100 − 85 = 15°C</td><td>Y 比 J 至少多调 5°C</td></tr>
+<tr class="hi"><td>两条同时满足</td><td>D + 4E ≥ 55°C</td><td>Y 比 C 至少多调 35°C</td></tr>
+</tbody></table>
+<p>例如把 C 调低 35°C，J 调低 5°C，H 与 Y 保持原位，就有一条共同曲线能达到 E = 5°C。J 论文内部还有一对相距 5°C 的反向记录，所以校正幅度再大，E 也无法低于 2.5°C。</p>
+<p class="small">校正只是检验兼容性时给模型的自由度。35°C 并非实测仪器偏差。5°C 是说明用的容许误差。所有结果都允许在区间内作最有利的选择。</p>
+<footer><span>本地审阅　/　校正跨度</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　65</b><span>结构与热后结合　·　2026.12.31</span></header>
+
+<h1>接近一半的那根柱子，会把结论改变多少？</h1>
+<p class="lead">C 论文用各条曲线首个温度的光密度作参照。按 C2 的柱顶和读图余量，50°C 处最高约为参照的 49.24%。只要再放宽约 0.76 个百分点，首次过半的位置就可能移到下一档。</p>
+<table class="slim"><thead><tr><th>半值判断的变化</th><th>主组 E</th><th>加 Y 后 E</th><th>加 Y 后要达 E ≤ 5°C 的 D</th></tr></thead><tbody>
+<tr><td>按原图读数范围</td><td>20°C</td><td>20°C</td><td>35°C</td></tr>
+<tr><td>再放宽 1 个百分点</td><td>15°C</td><td>15°C</td><td>25°C</td></tr>
+<tr><td>再放宽 2 个百分点</td><td>10°C</td><td>10°C</td><td>15°C</td></tr>
+<tr class="hi"><td>再放宽 5 个百分点</td><td>2.5°C</td><td>7.5°C</td><td>5°C</td></tr>
+<tr><td>另按误差线等放宽</td><td>10°C</td><td>10°C</td><td>15°C</td></tr>
+</tbody></table><p class="small">中间两列使用共同曲线，D = 0。各行均从原图重新出发。宽范围考察读数的不确定性，不能当作统计置信区间。</p>
+<div class="zone"><div class="panelhead"><b>如果关心其他信号比例</b><span class="badge">纵轴为 E，单位 °C</span></div>
+<div class="key"><i></i> 主组 <i class="rus"></i> 加 Y 后（重合段显示橙色）</div>
+<svg id="sweep" viewBox="0 0 640 166" role="img" aria-label="相对信号阈值从30%到90%，兼容误差随观测点跳变。"></svg>
+<label class="web" for="level">选择相对于各自参照的信号阈值</label><input class="web" id="level" type="range" min="30" max="90" value="50">
+<div class="statline" aria-live="polite"><div>信号阈值<b id="pc"></b></div><div>主组误差<b id="ec"></b></div><div>加 Y 后误差<b class="neg" id="eh"></b></div></div>
+<p>此图改变“过线”的定义，沿用原读数范围。每个点代表一个整数阈值。跳变来自相邻测点的切换。</p></div>
+<div class="note"><b>两个不确定性可以叠加。</b> 加 Y 后，给信号额外放宽 5 个百分点，Y1 与 J2 仍能保证 7.5°C。再给每个 Tm 各放宽 0.75°C，两者的先后次序不再确定，下限降到 2.5°C。</div>
+<footer><span>本地审阅　/　读图敏感性</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　65</b><span>结构与热后结合　·　2026.12.31</span></header>
+
+<h1>哪些结论能带到另一篇论文？</h1>
+<p class="lead">每次留出一篇，只用另外两篇找最合适的固定温差，再把同一温差加到留出论文的 Tm 上。即使允许各记录在图示范围内选择最有利的值，结果仍高度依赖留出的是哪篇论文。</p>
+<table><thead><tr><th>留出研究</th><th>用其余论文得到的校正量</th><th>留出篇的最坏误差</th></tr></thead><tbody>
+<tr><td>J　4 条</td><td>+2.71°C</td><td>40.79°C</td></tr>
+<tr><td>C　2 条</td><td>+27.50°C</td><td>28.24°C</td></tr>
+<tr><td>H　2 条</td><td>+21.38°C</td><td>5.13°C</td></tr>
+</tbody></table><p class="small">这一项只检验固定加法，限制比前面的任意非降曲线更严格。样本少且为回顾性选取，不能据此估算新论文的平均预测误差。</p>
+<h2>复杂的换算曲线增加了多少解释力？</h2>
+<p>主组三篇合在一起，直接照搬 Tm 的最坏误差至少为 43.5°C。总是给出同一温度可降到 22.5°C，统一加一个温差可降到 22.12°C，任意非降曲线为 20°C。换算曲线比常数只改善 2.5°C。这些数值来自同一批记录的最优拟合。</p>
+<h2>三项能削弱结论的检查</h2>
+<p><b>只比较实际共有温度。</b> J、C、Y 只保留共同的 50、60、70°C，沿用各自分母。共同曲线的最小最大误差降为 10°C。再把读数放宽到误差线等范围，这三处已无法排除零误差。</p>
+<p><b>删掉一篇或一条。</b> 主组去掉 J 或只去掉 J4，误差下限均为零。加 Y 后，想把误差降到 5°C 以内，至少要删两条记录，若按整篇删，删去 J 就够。两对冲突共用同一篇论文。</p>
+<p><b>限制证据类型。</b> Tsukahara 等的正文只够给出很宽的区间，加入后未收紧下限。H 论文的两条融合形式单列。把它们与同文单域形式合并，会把该篇内部的下限从 0 推到 10°C。</p>
+<div class="note"><b>对前期研究的含义</b>　汇总公开数据时，Tm 与热后结合信号的半值区间应分栏记录，同时保留原参照和测量范围。要判断 Tm 在统一条件下有没有预测价值，仍缺按同一口径成对测量、独立留出的新资料。</div>
+<div class="refs">原始研究　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4882646/#mvv082-F7">J · Akazawa-Ogawa</a><a href="https://doi.org/10.3390/ijms20174187">C · Cheng</a><a href="https://doi.org/10.3390/bios16120686">H · Huang</a><a href="https://doi.org/10.1016/j.jhazmat.2023.131958">Y · Yang</a><a href="https://doi.org/10.1093/intimm/dxac022">T · Tsukahara</a></div>
+<p class="web small"><a href="output/pdf/nanobody_midpoints_zh.pdf">四页简报</a> <a href="研究结果.md">完整报告</a> <a href="sources.md">原始证据</a> <a href="methods.md">数学证明</a> <a href="records.csv">全表</a> <a href="README.md">离线复算</a></p>
+<footer><span>本地审阅　/　跨论文检验</span><span>04　/　04</span></footer></article>
+<script>
+const db={"front":[[20.0,19.5,19.0,18.5,18.0,17.5,17.0,16.5,16.0,15.5,15.0,14.5,14.0,13.5,13.0,12.5,12.0,11.5,11.0,10.5,10.0,9.5,9.0,8.5,8.0,7.5,7.0,6.5,6.0,5.5,5.0,4.5,4.0,3.5,3.0,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5],[20.0,19.5,19.0,18.5,18.0,17.5,17.0,16.5,16.0,15.5,15.0,14.5,14.0,13.5,13.0,12.5,12.0,11.5,11.0,10.5,10.0,9.5,9.0,8.5,8.0,7.5,7.25,7.0,6.75,6.5,6.25,6.0,5.75,5.5,5.25,5.0,4.75,4.5,4.25,4.0,3.75,3.5,3.25,3.0,2.75,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5]],"sweep":[[2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,0.0,0.0,0.0,2.5,2.5,10.0,10.0,15.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,26.5,26.5,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,21.5,27.5,27.5,27.5,27.5,27.5,27.5,27.5],[5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,7.5,7.5,10.0,10.0,15.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,26.5,26.5,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,24.0,21.5,27.5,27.5,27.5,27.5,27.5,27.5,27.5]]}, el=k=>document.getElementById(k), put=(k,v)=>el(k).textContent=v, format=x=>(+x>0?'+':+x<0?'−':'')+Math.abs(x).toFixed(4)
+const G='#006f63',B='#193c52',R='#ab4b23',L='#bacfce',f=(x,y,s,a="middle",c=B)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" style="fill:'+c+'">'+s+'</text>',
+ln=(x,y,a,b,c=L,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" '+d+'/>',
+dot=(x,y,c,r=4)=>'<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>',
+path=(a,X,Y,c=G)=>'<polyline fill="none" stroke-width="3" stroke="'+c+'" points="'+a.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'
+
+
+function draw(){
+ const X=t=>72+(t-30)*7.25
+ let o=''
+ for(let t=30;t<=100;t+=10)o+=ln(X(t),12,X(t),183,'#cbdad8')+f(X(t),204,t)
+ const rows=[['J4',46,90,95],['C2',50.74,37,50],['Y1',72,100,104],['J2',74,80,85]]
+ rows.forEach(([id,x,l,h],i)=>{
+ let y=34+i*42,c=i<2?G:R
+ o+=f(17,y+5,id,'start',c)+ln(X(l),y,X(h),y,c,'stroke-width="7" stroke-linecap="round"')+dot(X(x),y,B,5.3)
+ if(id==='Y1')o+=ln(X(h)-8,y-9,X(h)+3,y,c,'stroke-width="4"')+ln(X(h)-8,y+9,X(h)+3,y,c,'stroke-width="4"')
+ o+=f(X(x)-6,y-11,x,'end');o+=id==='J2'?f(X(h)+10,y+6,'80–85','start',c):f(X(l)-9,y+6,id==='Y1'?'≥ 100':l+'–'+h,'end',c)
+ });el('axis').innerHTML=o
+}
+function panel(id,input,a,b,low,unit,keys,cap){
+ const x=i=>48+i*9.35,y=v=>136-v*121/cap
+ let t=+el(input).value,j=t-low,o=''
+ for(let k=0;k<=cap;k+=cap/4)o+=ln(48,y(k),609,y(k),'#c9d9d8')+f(36,y(k)+5,k,'end')
+ for(let i=0;i<=60;i+=10)o+=f(x(i),161,(i+low)+(unit==='%'?'%':''))
+ o+=ln(x(j),7,x(j),140,B,'stroke-dasharray="4 3"')
+ for(let [vals,c]of [[a,G],[b,R]]){
+  if(id==='front')o+=path(vals,x,y,c)
+  else for(let i=0;i<=60;i++)o+=dot(x(i),y(vals[i]),c,3.1)
+  o+=dot(x(j),y(vals[j]),'white',7)+dot(x(j),y(vals[j]),c,4.7)
+ }
+ el(id).innerHTML=o;put(keys[0],t+unit);put(keys[1],a[j]+'°C');put(keys[2],b[j]+'°C')
+}
+function update(){
+ panel("front","span",db.front[0],db.front[1],0,'°C',['dv','ev','ey'],20)
+ panel("sweep","level",db.sweep[0],db.sweep[1],30,'%',['pc','ec','eh'],32)
+}
+draw();update()
+for(let id of ['level','span'])el(id).addEventListener('input',update)
+</script></body></html>

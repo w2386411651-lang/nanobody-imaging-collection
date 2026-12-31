@@ -1,0 +1,162 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'"><title>纳米抗体温度预测的误差从哪里降低？｜纳米抗体前期研究 67</title>
+<style>@page{size:A4;margin:0}*{box-sizing:border-box}
+body{margin:0;background:#e8eeed;color:#173441;font:16px/1.78 "Microsoft YaHei",sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+article{margin:25px auto;background:white;padding:40px 52px;max-width:840px;position:relative}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:#43636b}
+header{padding-bottom:12px;border-bottom:2px solid #193743}header b{color:#00685e}
+footer{padding-top:10px;margin-top:24px;border-top:1px solid #89a19f}a{color:#006357;text-underline-offset:3px}
+h1{font:bold 32px/1.4 SimSun,serif;margin:24px 0 11px}p{margin:7px 0}h2{font-size:18px;line-height:1.45;margin:22px 0 8px}
+strong,output{color:#006655;font-weight:bold}.lead{font-size:16.5px}
+.note{padding:13px 17px;background:#eaf5f1;border-left:4px solid #007765;margin:15px 0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.trio>div{border-top:1px solid #8bb3aa;background:#f0f7f5;padding:12px 16px;line-height:1.58}
+.trio b{color:#006458;display:block;font:600 33px/1.26 Arial, sans-serif;letter-spacing:-.015em}
+.trio span{color:#31555b;font-size:13px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14.5px;line-height:1.52;margin:10px 0}
+th,td{padding:9px 10px;border-bottom:1px solid #cfdbdc;text-align:right}
+td:first-child,th:first-child{text-align:left}
+th{font-size:13.5px;background:#183e4b;color:white;font-weight:500}
+td b{color:#006655}.small{font-size:13.5px;color:#425f65;line-height:1.75}
+.actions{border:1px solid #97b6b5;padding:16px;margin-top:18px;background:#fafcfb}
+select{background:white;color:#163941;border:1px solid #709590;padding:5px;font:inherit}label{display:inline-block;margin:4px 14px 4px 0;font-size:14px}
+input{accent-color:#00675d}
+.actions p{margin-bottom:0}.fig{display:block;width:100%;height:auto;margin:16px 0 9px}
+@media(max-width:630px){article{margin:0 auto 18px;padding:24px 16px}h1{font-size:25px}h2{font-size:17px}.trio{gap:7px}.trio>div{padding:9px 7px}.trio b{font-size:24px}.trio span,th,.small{font-size:12px}th,td{padding:7px 4px}td{font-size:13px}footer,header{font-size:11px}.lead,body{font-size:15px}}
+@media print{body{font-size:15.2px;line-height:1.76;background:white}article{margin:0 auto;width:210mm;height:296.7mm;padding:40px 50px 34px;break-after:page}article:last-of-type{break-after:auto}footer{position:absolute;bottom:31px;left:50px;right:50px}.actions{display:none}}
+
+@media print{body{font-size:15px;line-height:1.75}header,footer{font-size:12px}h1{font-size:29px;margin:18px 0 12px}h2{margin:16px 0 8px}.note{padding:11px 14px;margin:12px 0}.web{display:none}.small{font-size:13px;line-height:1.65}}
+</style><style>
+.stage{display:flex;gap:26px;background:#123849;color:#eaf6f3;align-items:center;padding:17px 21px;border-radius:5px;margin:18px 0}.stage p{font-size:15.6px;line-height:1.78;margin:0}.stage b{display:block;color:#a9f1d9;font:600 37px/1.32 Arial;white-space:nowrap}.stage span{display:block;font-size:13px;color:#d0e4e5;white-space:nowrap}.stage strong{color:#a9f1d9}
+.zone{background:#f0f6f5;border-radius:4px;padding:15px 18px;margin:15px 0}.zone svg{max-height:214px}.zone p{margin:6px 0 0}
+button{font:inherit;font-size:14px;color:#125650;background:white;border:1px solid #34796d;cursor:pointer;border-radius:5px;padding:6px 14px}button[aria-pressed=true]{background:#00675b;color:white}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 7px;font-size:14px}input[type=range]{width:100%;margin:9px 0;display:block}.zone label{display:block}
+.lbl{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}.lbl b{font-weight:600}.statline{display:flex;gap:9px;margin-top:12px}.statline div{flex:1;background:white;padding:9px 12px;font-size:13px}.statline b{display:block;font:600 23px/1.4 Arial;color:#006658}
+.neg,.statline .neg{color:#a34724}.muted{color:#627982}h1{font-size:30px}.refs{font-size:13.5px;line-height:1.8;margin:10px 0}.refs a{margin-right:10px}.small b{color:#123849}
+svg text{font:15px Arial,'Microsoft YaHei',sans-serif;fill:#415c69}#places text{font-size:16px}#places{max-height:255px}
+.twocol{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:22px;margin:12px 0}.twocol td,.twocol th{text-align:center}.twocol table{margin:0}.twocol p{font-size:14.8px}#tietable th,#tietable td{padding-inline:6px}.hi{background:#d7eee8}.warm{background:#f6e3d4}
+@media(max-width:630px){.stage{display:block;padding:13px}.stage p{margin:8px 0 0;font-size:14px}.stage b{font-size:29px}.small,.lbl,.statline div{font-size:12px}button{padding:5px 8px;font-size:13px}.zone{padding:11px 8px}.statline{gap:5px}.statline div{padding:6px}.statline b{font-size:16px}.lbl{flex-wrap:wrap;gap:6px}.twocol{display:block}.twocol table{margin-top:11px}svg text,#places text{font-size:19px}h1{font-size:24px}.refs{font-size:12.3px}td,th{font-size:11.6px;overflow-wrap:anywhere}.tabs{gap:5px}.note{padding:10px 13px}}
+@media print{.tabs,.web{display:none!important}body{font-size:15.8px;line-height:1.78}h1{font-size:28px}.stage{margin:16px 0}.zone{margin:15px 0}.small{font-size:13.8px}.zone svg{max-height:198px}#places{max-height:248px}td,th{padding:8px 9px}.note{margin:16px 0;padding:13px 15px}h2{margin:19px 0 8px}.stage p{font-size:15.4px}article{padding:37px 49px}.stage b{font-size:35px}}
+@media print{article:first-child .zone{margin:12px 0;padding-block:11px}article:first-child .note{margin:12px 0;padding-block:10px}article:first-child #curve{max-height:161px}article:first-child table td{padding-block:7px}article:first-child .stage{margin:13px 0}article:nth-child(4) td{padding-block:7px}article:nth-child(4) .note{margin-bottom:12px}}svg{display:block;width:100%;height:auto}
+.panelhead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:14px}.badge{border:1px solid #34776b;border-radius:3px;padding:1px 8px;font-size:12px;color:#165c55}.stage div{flex:none}.zone p{font-size:14px}.slim td,.slim th{padding:7px}.statline b{font-size:21px}.key{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px} .key i{display:inline-block;height:3px;width:20px;background:#006f63}.key i.rus{background:#ab4b23}
+@media print{.zone p{font-size:14px}.zone #axis{max-height:207px}.stage{padding:15px 19px}article h1{font-size:27px}article .note{padding-block:11px}article:nth-child(3) .zone svg{max-height:165px}article:nth-child(2) .zone svg{max-height:175px}.slim td{padding-block:6px}}
+@media(max-width:630px){.panelhead{font-size:12px}.badge{font-size:10px;padding:2px 3px}.slim td,.slim th,th,td{padding:6px 3px;font-size:11.5px}.zone p,.statline div{font-size:12px}.statline b{font-size:15px}.key{font-size:11px}.key i{width:11px}.stage b{font-size:27px}.zone svg{max-height:230px}article header{font-size:11px}}
+article h1{letter-spacing:.01em}.zone #points{max-height:206px}.zone #box{max-height:184px}.stage p{font-size:15.8px}.stage span{font-size:13.3px}.stage b{font-size:34px}.aside{background:#f8f0e6;padding:10px 14px;font-size:14px;line-height:1.72}.small{line-height:1.72}.zone p{font-size:14px}.tabs{align-items:center}button{min-width:56px}#challenge{font-size:14px}#plotsummary{min-height:1.75em}article:nth-child(4) .statline div{padding-inline:9px}
+@media print{article .stage p{font-size:15.4px}.zone #bandplot{max-height:155px}.zone #limits{max-height:161px}.stage b{font-size:33px}article h2{margin:16px 0 7px}.zone{margin-block:13px}.statline div{padding:7px 11px}.statline b{font-size:20px}article .note{padding-block:10px;margin-block:13px}article h1{font-size:27px}}
+@media(max-width:630px){.stage b{font-size:27px}.stage p,.stage span{font-size:13px}.badge{white-space:nowrap}.tabs button{font-size:12px;min-width:42px}.key{line-height:1.4}.statline b{font-size:15px}.statline div{min-width:0}.aside,.zone p,#challenge{font-size:12px}.statline{gap:4px}.zone #points,.zone #box{max-height:215px}svg#points text{font-size:19px}}
+#terms,#bands{max-height:226px}#limitplot{max-height:204px}#ranks{max-height:244px}.key{margin:6px 0}.tabs select{font-size:14px;max-width:100%}.small em{font-style:normal;color:#91461e}.statline b{font-size:22px}h2{color:#163d4b}.stage span{white-space:normal}.stage .strong{font-size:36px}
+@media print{#terms,#bands{max-height:211px}#limitplot{max-height:191px}#ranks{max-height:242px}article .zone svg text{font-size:15.5px}article h1{font-size:28px}article .stage .strong{font-size:34px}}
+@media(max-width:630px){.stage .strong{font-size:27px}.statline b{font-size:16px}svg text{font-size:19px}.tabs select{font-size:13px}article .stage span{font-size:12px}} </style></head><body><article><header><b>纳米抗体前期研究　/　67</b><span>温度预测误差　·　2026.12.31</span></header>
+<h1>纳米抗体的温度预测更准了，哪一步起了作用？</h1>
+<p class="lead">两份 NBsTem 公开预测表给出了相同记录的热转变温度（Tm）预测。选取能追溯至同一文献编号且有多条记录的来源，共 9 篇、65 条。按行等权，平均绝对误差从 5.957°C 降到 4.765°C。</p>
+<div class="stage"><div><b class="strong">1.08 / 1.19°C</b><span>测法之间的分配项 / 总降幅</span></div><p>把两版的数值和高低次序分别互换，降幅最大的一项是<strong>高低预测值分到了哪种测量方法</strong>。同一篇论文里谁排在前面，平均只对应 0.064°C 的降幅。</p></div>
+<div class="zone"><div class="panelhead"><b>把平均误差的降幅拆成四项</b><span class="badge" id="head">65 行等权</span></div>
+<div class="tabs"><select id="scope" aria-label="选择资料范围"></select><select id="wt" aria-label="选择权重"><option value="rows">每条记录等权</option><option value="papers">每篇论文等权</option></select></div>
+<svg id="terms" viewBox="0 0 640 205" role="img" aria-label="四项贡献和路径范围，绿色代表误差降低，橙色代表误差增加"></svg>
+<p>圆点表示 24 种替换顺序和所有并列处理的均值。横线表示最低到最高贡献。正值使误差降低，负值使误差升高。单位为 °C。</p>
+<div class="statline"><div>误差总降幅<b id="total"></b></div><div>测法间分配项<b id="method"></b></div><div>篇内次序项<b id="order"></b></div></div></div>
+<h2>若每篇论文同样重要</h2>
+<p>在原先指定的篇等权比较中，误差从 5.307°C 降到 4.301°C。按四项拆分，测法间分配项为 0.910°C，篇内次序项为 0.180°C。测法项在每一种替换顺序下都为正。</p>
+<div class="note"><b>证据限于这两张表。</b> 四项拆分由初步结果启发。尚未查明两版为何不同，也没有用同一批样品交叉测量四种方法。不能据此断言模型学会了辨认测法。</div>
+<p class="small">资料来自 Mao 等早期 Tm83 表、论文补表 S12 及 Ramon 等的来源名册。没有重新训练模型，未核实每条记录是否都独立于训练资料。</p>
+<footer><span>本地审阅　/　误差分解</span><span>01　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　67</b><span>温度预测误差　·　2026.12.31</span></header>
+<h1>论文之间的差异，能与测量方法分开吗？</h1>
+<p class="lead">先不分测量方法，把预测拆为全表数值、分到各篇的高低名次、篇内次序三项。按行等权，第二项贡献 1.052°C。若随机换掉论文标签，这个数还会有这么大吗？</p>
+<div class="zone"><div class="panelhead"><b>两种随机分组，各做 20,000 次</b><span class="badge">65 条记录保持不变</span></div>
+<svg id="bands" viewBox="0 0 640 181" role="img" aria-label="只保留组大小时 4 次达到观察值，同时保留方法时有 8042 次达到"></svg>
+<div class="key"><i></i>随机分组中间 95% 的范围及中位数　<i class="rus"></i>按论文分组的实际值</div>
+<p>只保留每组人数，有 4 次达到或超过实值。只在同种测法内打乱，有 8,042 次达到或超过。绿线描述随机参照分布。</p></div>
+<h2>四种测法的资料构成很不均衡</h2>
+<table><thead><tr><th>测量方法</th><th>篇数</th><th>行数</th><th>早期误差</th><th>正式误差</th><th>降幅 °C</th></tr></thead><tbody>
+<tr><td>CD</td><td>4</td><td>24</td><td>5.997</td><td>4.595</td><td>1.401</td></tr>
+<tr class="hi"><td>DSC</td><td>2</td><td>11</td><td>7.461</td><td>4.448</td><td>3.013</td></tr>
+<tr><td>DSF</td><td>2</td><td>27</td><td>5.765</td><td>5.378</td><td>0.387</td></tr>
+<tr><td>nanoDSF</td><td>1</td><td>3</td><td>1.863</td><td>1.767</td><td>0.097</td></tr></tbody></table>
+<p class="small">每个数单独舍入。CD 为圆二色谱，DSC 为差示扫描量热法，DSF 与 nanoDSF 为两类差示扫描荧光法。沿用原名册标签。</p>
+<div class="note"><b>两条筛选规则删的是同一批记录。</b> 排除两条预印本引文，同时删掉了全部 DSC 数据。剩下 7 篇 54 行，总误差仍下降 0.821°C，但四项分解的篇内次序项平均为 −0.116°C，所有路径都小于零。</div>
+<p class="small">以上均按行等权。随机重分组只说明在规定条件下哪些数据构成可以产生类似结果，不能将次数当作测量方法导致差异的概率。</p>
+<footer><span>本地审阅　/　分组检验</span><span>02　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　67</b><span>温度预测误差　·　2026.12.31</span></header>
+<h1>怎样直接检验同篇记录的高低次序？</h1>
+<p class="lead">取同一篇里实测温度不同的任意两条记录。预测的高低方向正确计一分，并列计半分。每篇先算命中率，再平均，早期为 57.39%，正式版为 75.84%。</p>
+<div class="zone"><div class="panelhead"><b>改变平均方式，哪一版更高？</b><span class="badge">篇内温度方向命中率</span></div>
+<div class="key"><i style="background:#81949f"></i>早期表　<i></i>正式表</div>
+<svg id="ranks" viewBox="0 0 640 214" role="img" aria-label="按篇和按对等权的结果，去掉 DSC 后按对等权的方向发生反转。"></svg>
+<p>9 篇共有 283 对可比记录，其中一篇占 115 对。去掉 DSC，剩下 252 对。按对等权，正式版的命中率从略高于早期变成低于早期。</p></div>
+<h2>按篇评估有进步，次序对绝对误差的贡献却不稳定</h2>
+<p>保留每篇早期预测值，只换成正式表的篇内次序，按篇等权的误差<strong class="neg">增加 0.072°C</strong>。换成正式表的数值后，再改用正式表的次序，误差则<strong>降低 0.374°C</strong>。两条路径平均降低 0.151°C。</p>
+<div class="aside"><b>为什么次序变了也能同分？</b> 如果所有预测都在同一篇的全部实测温度之上，平均绝对误差只取决于两个均值的差。全部偏低也一样。D06 和 D08 的两版数据都满足这类条件。D09 则有 9 对次序改变，两组预测值的范围都与实测重叠，但两次换序恰好同分。</div>
+<div class="note"><b>温差也值得单独报告。</b> 按篇等权，预测两条记录间温差的平均绝对误差从 5.593°C 降到 4.521°C。若总是预测没有温差，误差为 7.475°C。篇内信息有改善的证据，但指标和权重会改变结论。</div>
+<p class="small">同一行可能出现在多对比较中。283 对不能当作 283 次独立验证。命中率看方向，温差误差看数值。</p>
+<footer><span>本地审阅　/　篇内次序</span><span>03　/　04</span></footer></article>
+<article><header><b>纳米抗体前期研究　/　67</b><span>温度预测误差　·　2026.12.31</span></header>
+<h1>旧表只靠重新配对，能追上正式表吗？</h1>
+<p class="lead">允许提前看见实测答案，把旧表的预测数值在每篇内部按最有利的次序重新安排。再给两种额外自由度，或者任意改动几个数值，或者保持数值不变、让几条预测跨论文移动。</p>
+<div class="zone"><div class="panelhead"><b>按行等权可达到的最低误差</b><span class="badge">正式表为 4.765°C</span></div>
+<div class="key"><i></i>任意改数　<i style="background:#193c52"></i>跨篇移动　<i class="rus"></i>正式表误差</div>
+<svg id="limitplot" viewBox="0 0 640 198" role="img" aria-label="按行等权两种限制均须三个改动才能达到正式表误差"></svg>
+<label class="web" for="budget">允许改动或跨篇的条数　<output id="n"></output></label><input class="web" type="range" min="0" max="3" step="1" value="2" id="budget">
+<div class="statline"><div id="budgettext">改 2 个数值<b id="rv"></b></div><div>跨篇移动 <span id="moves">2</span> 条<b id="cv"></b></div><div>能否追上正式表<b id="outcome"></b></div></div></div>
+<p>按行等权，两种方式都至少要 3 条。按篇等权，允许改数的下限变为 2 条，跨篇移动仍需 3 条。这些下限来自最有利的事后安排，不能反推出真实改动过程。</p>
+<h2>共同错配也能给出很大的误差降幅</h2>
+<p>固定两列预测，并在每篇内同步重排实测温度。按行等权，全部排列中约 2.45% 能达到或超过原来 1.192°C 的降幅。即使限制每行温度都必须改变，最大降幅仍可达 1.639°C。</p>
+<div class="aside"><b>这项检验如何理解？</b> 它问的是，单靠误差降幅能否证明每行都对应正确。这里没有证据表明两版预测真的发生过这样的错配，2.45% 也无法估计原表出错的概率。</div><div class="note"><b>评测时建议一起给出三项信息。</b> 公开每条记录的对应依据。把分测法、分论文和整表的误差并列。再报告篇内高低命中率、温差误差及各自的权重。</div>
+<p class="refs">原始资料　<a href="https://doi.org/10.1021/acsami.5c19073.s003">Mao 等表 S12</a><a href="https://github.com/jourmore/NBsTem/blob/ca7d2476f9f254e838c071893688c3c2d0cdad59/FASTA_CSV/Tm83.csv">早期表</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11730357/">Ramon 等</a>　统计复核，未做新实验。</p>
+<p class="web refs"><a href="研究结果.md">中文全文</a><a href="methods.md">数学方法</a><a href="sources.md">来源</a><a href="README.md">离线复算</a></p>
+<footer><span>本地审阅　/　改动下限</span><span>04　/　04</span></footer></article>
+<script>
+const db={"labels":{"main":"\u5168\u90e8 9 \u7bc7","no_preprints":"\u6392\u9664\u4e24\u6761\u9884\u5370\u672c\u5f15\u7528","no_link":"\u672a\u4e0e Tm118 \u5bf9\u5e94","linked":"\u4e0e Tm118 \u5bf9\u5e94","omit_D03":"\u53bb\u6389 D03","omit_D04":"\u53bb\u6389 D04","omit_D06":"\u53bb\u6389 D06","omit_D08":"\u53bb\u6389 D08","omit_D09":"\u53bb\u6389 D09","omit_D10":"\u53bb\u6389 D10","omit_D12":"\u53bb\u6389 D12","omit_D13":"\u53bb\u6389 D13","omit_D14":"\u53bb\u6389 D14","without_CD":"\u53bb\u6389 CD","without_DSC":"\u53bb\u6389 DSC","without_DSF":"\u53bb\u6389 DSF","without_nanoDSF":"\u53bb\u6389 nanoDSF"},"scenarios":{"main":{"rows":[65,9,1.1923076923,[0.10517948718,-0.059384615385,0.28984615385],[1.0794358974,0.74523076923,1.3793846154],[-0.056051282051,-0.15938461538,0.037846153846],[0.063743589744,-0.12646153846,0.272]],"papers":[65,9,1.0066127946,[-0.00011181257015,-0.16889983165,0.18074915825],[0.9095162037,0.52104461279,1.2907727273],[-0.082846871493,-0.17370580808,0.027175925926],[0.18005527497,-0.072133838384,0.44270622896]]},"no_preprints":{"rows":[54,7,0.82148148148,[0.28037037037,0.2137037037,0.35481481481],[0.75154320988,0.62111111111,0.83740740741],[-0.094135802469,-0.17814814815,-0.0092592592593],[-0.1162962963,-0.27222222222,-0.029259259259]],"papers":[54,7,0.63308549784,[0.095239808802,0.03906547619,0.142504329],[0.66056908369,0.57609794372,0.76563798701],[-0.052338113276,-0.12649080087,0.020373376623],[-0.070385281385,-0.18522727273,0.0043127705628]]},"no_link":{"rows":[22,5,1.8936363636,[1.2136742424,0.62181818182,1.6118181818],[0.22753787879,-0.050909090909,0.48545454545],[0.063295454545,-0.039090909091,0.34636363636],[0.38912878788,-0.0027272727273,0.98818181818]],"papers":[22,5,1.1019166667,[0.55863194444,0.12583333333,0.93241666667],[0.22847916667,-0.0084166666667,0.41925],[-0.054527777778,-0.13858333333,0.063416666667],[0.36933333333,0.0585,0.77883333333]]},"linked":{"rows":[43,5,0.83348837209,[0.3407751938,0.26139534884,0.40976744186],[0.72449612403,0.62651162791,0.77674418605],[-0.077054263566,-0.19023255814,0.014418604651],[-0.15472868217,-0.35209302326,-0.028372093023]],"papers":[43,5,0.57818838384,[0.15439212963,0.083422727273,0.24445505051],[0.5538013468,0.43388611111,0.64783510101],[-0.00098842592593,-0.11080555556,0.083736111111],[-0.12901666667,-0.32905555556,-0.00785]]},"omit_D03":{"rows":[62,8,1.2453225806,[0.094556451613,-0.089838709677,0.36596774194],[1.1377553763,0.75903225806,1.5064516129],[-0.055981182796,-0.16709677419,0.039677419355],[0.068991935484,-0.13258064516,0.28516129032]],"papers":[62,8,1.1203560606,[-0.058865451389,-0.285828125,0.20641429924],[1.0612383207,0.56678030303,1.584891572],[-0.090982875631,-0.19541903409,0.030572916667],[0.20896606692,-0.081150568182,0.50797253788]]},"omit_D04":{"rows":[54,8,1.4118518519,[0.024336419753,-0.15,0.23074074074],[1.2014660494,0.91111111111,1.5262962963],[0.00069444444444,-0.053703703704,0.18444444444],[0.18535493827,0.034074074074,0.47777777778]],"papers":[54,8,1.1181212121,[-0.011298847854,-0.17741051136,0.18148910985],[0.93691548295,0.59257433712,1.3048347538],[-0.075783617424,-0.14415719697,0.085828598485],[0.26828819444,0.03265625,0.58463541667]]},"omit_D06":{"rows":[63,8,1.2749206349,[0.15328042328,-0.016507936508,0.34380952381],[1.1137037037,0.76888888889,1.4231746032],[-0.057830687831,-0.16444444444,0.039047619048],[0.065767195767,-0.13047619048,0.28063492063]],"papers":[63,8,1.3086893939,[0.17612421086,-0.013762310606,0.37959280303],[1.0232057292,0.58617518939,1.4521193182],[-0.093202730429,-0.19541903409,0.030572916667],[0.20256218434,-0.081150568182,0.49804450758]]},"omit_D08":{"rows":[60,8,1.141,[0.2435,0.10133333333,0.37533333333],[0.88688888889,0.658,1.0926666667],[-0.061722222222,-0.17266666667,0.041],[0.072333333333,-0.137,0.29466666667]],"papers":[60,8,0.90643939394,[0.22766335227,0.098302556818,0.3723342803],[0.53901041667,0.25114820076,0.82824573864],[-0.083796559343,-0.19541903409,0.030572916667],[0.22356218434,-0.081150568182,0.49804450758]]},"omit_D09":{"rows":[54,8,1.1125925926,[0.32577160494,0.10333333333,0.55592592593],[0.7612654321,0.43518518519,1.097037037],[-0.046388888889,-0.15407407407,0.017037037037],[0.071944444444,-0.15222222222,0.24259259259]],"papers":[54,8,0.93448484848,[0.11770920139,-0.17162689394,0.41971354167],[0.70144673295,0.26352604167,1.1323394886],[-0.071142676768,-0.15500236742,0.02359375],[0.18647159091,-0.081150568182,0.42111268939]]},"omit_D10":{"rows":[49,8,1.3942857143,[0.29773809524,0.017142857143,0.56530612245],[1.0128741497,0.50653061224,1.4583673469],[0.01018707483,-0.059183673469,0.20326530612],[0.073486394558,-0.26040816327,0.54326530612]],"papers":[49,8,1.0607206439,[0.072956991793,-0.23778787879,0.24560227273],[0.88710132576,0.44970643939,1.2161022727],[-0.071591303662,-0.15743844697,0.085828598485],[0.17225363005,-0.079119318182,0.59033143939]]},"omit_D12":{"rows":[59,8,1.1442372881,[-0.0044350282486,-0.13033898305,0.15542372881],[1.1095762712,0.84915254237,1.42],[-0.032796610169,-0.14101694915,0.084406779661],[0.071892655367,-0.1393220339,0.24]],"papers":[59,8,0.92431439394,[-0.14747506313,-0.29863589015,0.085591856061],[0.93434367109,0.55858522727,1.3691600379],[-0.064837042298,-0.15500236742,0.039254261364],[0.20228282828,-0.081150568182,0.48186458333]]},"omit_D13":{"rows":[62,8,1.2124193548,[0.1147311828,-0.12725806452,0.35241935484],[1.1980107527,0.88903225806,1.5096774194],[-0.081989247312,-0.15516129032,-0.008064516129],[-0.018333333333,-0.18387096774,0.083870967742]],"papers":[62,8,1.0353560606,[-0.027548690025,-0.21119981061,0.18294554924],[1.0897993213,0.82085984848,1.3582840909],[-0.045328282828,-0.11067945076,0.013636363636],[0.018433712121,-0.11051136364,0.13855208333]]},"omit_D14":{"rows":[57,8,0.81912280702,[0.16391812865,0.097368421053,0.21736842105],[0.78994152047,0.62771929825,0.9498245614],[-0.092923976608,-0.16877192982,-0.0045614035088],[-0.041812865497,-0.25789473684,0.11403508772]],"papers":[57,8,0.65103314394,[-0.0023324652778,-0.090353219697,0.066613162879],[0.5975011048,0.32680160985,0.89155208333],[-0.04840948548,-0.11067945076,0.010149147727],[0.1042739899,-0.16207386364,0.34044034091]]},"without_CD":{"rows":[41,5,1.07,[0.68967479675,0.51,0.95390243902],[0.31487804878,0.12146341463,0.6443902439],[-0.054227642276,-0.20292682927,0.098536585366],[0.11967479675,-0.20048780488,0.32682926829]],"papers":[41,5,1.0825757576,[0.82528282828,0.66141287879,1.1912916667],[-0.012840277778,-0.32347727273,0.51510606061],[-0.092642045455,-0.24800378788,0.06665530303],[0.36277525253,-0.12984090909,0.70540151515]]},"without_DSC":{"rows":[54,7,0.82148148148,[0.28037037037,0.2137037037,0.35481481481],[0.75154320988,0.62111111111,0.83740740741],[-0.094135802469,-0.17814814815,-0.0092592592593],[-0.1162962963,-0.27222222222,-0.029259259259]],"papers":[54,7,0.63308549784,[0.095239808802,0.03906547619,0.142504329],[0.66056908369,0.57609794372,0.76563798701],[-0.052338113276,-0.12649080087,0.020373376623],[-0.070385281385,-0.18522727273,0.0043127705628]]},"without_DSF":{"rows":[38,7,1.7647368421,[0.62129385965,0.35473684211,0.86947368421],[0.86888157895,0.63789473684,1.1589473684],[0.0018201754386,-0.10105263158,0.26210526316],[0.27274122807,0.061578947368,0.70578947368]],"papers":[38,7,1.1958885281,[0.24917613636,0.001803030303,0.44675324675],[0.74015909091,0.52771212121,0.93615151515],[-0.084912968975,-0.22722402597,0.09808982684],[0.29146626984,0.041785714286,0.67726190476]]},"without_nanoDSF":{"rows":[62,8,1.2453225806,[0.094556451613,-0.089838709677,0.36596774194],[1.1377553763,0.75903225806,1.5064516129],[-0.055981182796,-0.16709677419,0.039677419355],[0.068991935484,-0.13258064516,0.28516129032]],"papers":[62,8,1.1203560606,[-0.058865451389,-0.285828125,0.20641429924],[1.0612383207,0.56678030303,1.584891572],[-0.090982875631,-0.19541903409,0.030572916667],[0.20896606692,-0.081150568182,0.50797253788]]}},"part":[[1.0516923077,0.11902564103,0.43533333333,0.772,4.0],[1.0516923077,0.91384615385,1.0348205128,1.1858461538,8042.0]],"dir":[[0.573909674151111,0.7583898566988889],[0.7190812720859717,0.7349823321550176],[0.6086321660857142,0.7420794756185715],[0.7400793650805556,0.7103174603164286]],"limits":[[5.5663076923,5.106,4.7947692308,4.5273846154],[5.5663076923,5.5663076923,4.9438461538,4.7355384615]]}, el=k=>document.getElementById(k), put=(k,v)=>el(k).textContent=v, format=x=>(+x>0?'+':+x<0?'−':'')+Math.abs(x).toFixed(4)
+const G='#006f63',B='#193c52',R='#ab4b23',L='#bacfce',f=(x,y,s,a="middle",c=B)=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" style="fill:'+c+'">'+s+'</text>',
+ln=(x,y,a,b,c=L,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" '+d+'/>',
+dot=(x,y,c,r=4)=>'<circle cx="'+x+'" cy="'+y+'" fill="'+c+'" r="'+r+'"/>',
+path=(a,X,Y,c=G)=>'<polyline fill="none" stroke-width="3" stroke="'+c+'" points="'+a.map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>'
+
+
+
+const num=(x,n=2)=>((Math.abs(x)<1e-8)?0:x+Math.sign(x)*1e-9).toFixed(n).replace('-','−')
+
+const scopes=el("scope")
+for(let [k,v] of Object.entries(db.labels))scopes.add(new Option(v,k))
+function draw(){
+ const x=db.scenarios[scopes.value][el("wt").value], a=x.slice(3), lo=Math.min(-.18,...a.map(q=>q[1]))-.08,hi=Math.max(...a.map(q=>q[2]))+.1, X=u=>178+(u-lo)/(hi-lo)*367
+ put("head",x[0]+" 行 · "+x[1]+" 篇")
+ let s=ln(X(0),7,X(0),178,L,'stroke-width="1.5"')+f(X(0),199,'0')
+ for(let i=0;i<4;i++){
+ let [v,l,h]=a[i],y=23+i*45,c=v<0?R:G
+ s+=f(0,y+6,['全部预测数值','测法之间分配','同测法各篇分配','篇内记录次序'][i],'start')+ln(X(l),y,X(h),y,'#99b6b4','stroke-width="5" stroke-linecap="round"')+dot(X(v),y,c,7)+f(638,y+6,num(v,3),'end',c)
+ }
+ el("terms").innerHTML=s
+ put('total',num(x[2],3));put('method',num(a[1][0],3));put('order',num(a[3][0],3));el('order').className=a[3][0]<0?'neg':''
+}
+el('wt').onchange=scopes.onchange=draw;draw()
+{
+ let X=x=>145+365*x/1.3,s=''
+ for(let t of [0,.3,.6,.9,1.2])s+=ln(X(t),34,X(t),147,'#cfdddd')+f(X(t),172,t)
+ db.part.forEach(([obs,l,m,h,n],i)=>{
+ let y=64+i*55
+ s+=f(0,y+5,['保留人数','再保留测法'][i],'start')+ln(X(l),y,X(h),y,G,'stroke-width="6" stroke-linecap="round"')+dot(X(m),y,G,9)+f(637,y+5,n.toLocaleString('en-US')+' 次','end',B)
+ })
+ s+=ln(X(db.part[0][0]),29,X(db.part[0][0]),145,R,'stroke-width="2.5" stroke-dasharray="5 3"')+f(X(db.part[0][0]),19,'实值 1.052°C','middle',R)
+ el('bands').innerHTML=s
+}
+{
+ let X=x=>172+302*(x-.5)/.32,s=''
+ for(let t of [.5,.6,.7,.8])s+=ln(X(t),8,X(t),179,'#d6e2e0')+f(X(t),205,Math.round(t*100)+'%')
+ db.dir.forEach(([a,b],i)=>{
+ let y=23+i*44
+ s+=f(0,y+5,['9 篇 · 篇等权','9 篇 · 对等权','7 篇 · 篇等权','7 篇 · 对等权'][i],'start')+ln(X(a),y,X(b),y,L,'stroke-width="5"')+dot(X(a),y,'#81949f',7)+dot(X(b),y,G,7)+f(638,y+5,num(a*100,1)+' → '+num(b*100,1)+'%','end',B)
+ })
+ el('ranks').innerHTML=s
+}
+function budget(){
+ const k=+el('budget').value,X=x=>81+171*x,Y=x=>150-(x-4.5)*116, [p,q]=db.limits
+ let s='<rect fill="#dbebe8" x="'+(X(k)-29)+'" y="4" width="58" height="159"/>'
+ for(let t of [4.5,5,5.5])s+=ln(52,Y(t),628,Y(t),'#cddad9')+f(40,Y(t)+5,num(t,1),'end')
+ s+=ln(49,Y(4.765077),630,Y(4.765077),R,'stroke-dasharray="6 4" stroke-width="2"')
+ s+=path(q,X,Y,B)+path(p,X,Y,G)
+ for(let i=0;i<4;i++)s+=f(X(i),189,i+" 条")+dot(X(i),Y(q[i]),B,7)+dot(X(i),Y(p[i]),G,i===0?4:7)
+ el('limitplot').innerHTML=s;put('n',k);put('moves',k)
+ el("budgettext").firstChild.nodeValue='改 '+k+' 个数值'
+ put('rv',num(p[k],3)+'°C');put('cv',num(q[k],3)+'°C');put('outcome',k===3?'都能':'都不能')
+}
+el('budget').oninput=budget;budget()
+</script></body></html>
